@@ -9,7 +9,7 @@
 :root{
   --ground:#0d1117; --ink:#d8dee9; --muted:#9aa7bb; --tert:#7a8699; --line:#232c3a;
   --serif:Georgia,Gelasio,serif; --sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-  --act1:#4fd8eb; --act2:#c6ff3d; --onto:#a48bff; /* each act's own colour; the Ontology's is its Blueprint's purple */
+  --act1:#4fd8eb; --act2:#c6ff3d; --onto:#7f8cff; /* each act's own colour; the Ontology's is its film's violet */
 }
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%;background:var(--ground);color:var(--ink)}
@@ -44,12 +44,10 @@ a.choice:hover,a.choice:focus-visible{border-color:var(--glow);box-shadow:0 0 0 
 .act1{--glow:var(--act1)}
 .act2{--glow:var(--act2)}
 .onto{--glow:var(--onto)}
-.onto{opacity:.62}
 /* Large titles, centred in the card, on two lines with "Journey" on the second (his note, 2026-11-30). The first line is at most about
    9 em wide, so the size eases down with the card (11cqi) to keep it on one line, and never goes below 1.4rem. */
 .choice h2{margin:0;font:400 clamp(1.4rem,11cqi,2.05rem)/1.15 var(--serif);text-align:center}
 .go{margin-top:28px;font:600 11px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--glow)}
-.onto .go{color:var(--tert)}
 .note{margin:40px 0 0;font-size:.82rem;color:var(--tert);text-align:center}
 @media (max-width:860px){.choices{grid-template-columns:1fr;max-width:460px}.choice{min-height:150px}}
 @media (prefers-reduced-motion:reduce){.choice{transition:none}a.choice:hover,a.choice:focus-visible{transform:none}}
@@ -67,10 +65,10 @@ a.choice:hover,a.choice:focus-visible{border-color:var(--glow);box-shadow:0 0 0 
     <div><h2>AI Data Lifecycle<br>Journey</h2></div>
     <div class="go">Watch the film</div>
   </a></li>
-  <li><div class="choice onto" aria-disabled="true">
+  <li><a class="choice onto" href="ontology-journey/">
     <div><h2>Enterprise Ontology<br>Journey</h2></div>
-    <div class="go">Coming soon</div>
-  </div></li>
+    <div class="go">Watch the film</div>
+  </a></li>
 </ul>
 <p class="note">The films need a window at least 1280 by 600. All data is synthetic.</p>
 </body>
