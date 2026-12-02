@@ -105,7 +105,7 @@ body.text #nogl{display:none!important}   /* the floor's line already says the j
   body.text .dock{bottom:12px}
 }
 </style>
-<style id="frame">.brand{pointer-events:auto;text-decoration:none}.brand b{font-size:15px;color:var(--accent)}.brand span{font-size:17px;color:var(--ink)}.brand:hover b,.brand:focus-visible b{color:#fff}.hint{color:var(--accent)}.act-title{position:fixed;left:16px;bottom:20px;white-space:nowrap;pointer-events:none}.act-title span{display:block;font:700 10px var(--sans);letter-spacing:.3em;color:var(--accent)}.act-title b{display:block;margin-top:8px;font:400 22px/1.15 var(--serif);color:#fff}body.text .act-title{display:none}@media (max-width:820px){.act-title{display:none}}</style>
+<style id="frame">.brand{pointer-events:auto;text-decoration:none}.brand b{font-size:15px;color:var(--accent)}.brand span{font-size:17px;color:var(--ink)}.brand:hover b,.brand:focus-visible b{color:#fff}.hint{color:var(--accent)}.act-title{position:fixed;left:16px;bottom:20px;white-space:nowrap;pointer-events:none}.act-title span{display:block;font:700 10px var(--sans);letter-spacing:.3em;color:var(--accent)}.act-title b{display:block;margin-top:8px;font:400 22px/1.15 var(--serif);color:#fff}body.text .act-title{display:none}@media (max-width:820px){.act-title{display:none}}.why{position:fixed;right:16px;bottom:20px;width:360px;pointer-events:none;transition:opacity .3s ease}.why.out{opacity:0}.why span{display:block;font:700 10px var(--sans);letter-spacing:.3em;color:var(--accent)}.why p{margin:8px 0 0;font:15px/1.5 var(--serif);color:var(--ink)}body.text .why{display:none}@media (max-width:1599px){.why{display:none}}</style>
 </head>
 <body>
 <canvas id="gl"></canvas>
@@ -117,6 +117,7 @@ body.text #nogl{display:none!important}   /* the floor's line already says the j
 <a class="brand" href="/data-central/"><b>DATA CENTRAL</b><span>Tamsworth Health</span></a>
 <div class="hint">Scroll to move · ↑ ↓ to step</div>
 <div class="act-title"><span>ACT 1</span><b>Data Across the Lifecycle</b></div>
+<div class="why out" id="why" aria-live="polite"><span>WHY IT MATTERS</span><p id="why-p"></p></div>
 <nav class="rail" id="rail" aria-label="The eight lifecycle stages"></nav>
 
 <div class="copy" id="copy" aria-live="polite">
@@ -2726,5 +2727,6 @@ startJourney(STAGE_LIST, ROUTE);
 
 })();
 </script>
+<script>(function(){var W={"1": "Every later stage trusts this row as it was first written. A mistake made here travels all the way to the decision, so the five fields that name the patient are flagged now.", "2": "One source never tells the whole story, so vital signs arrive with lab results and patient feedback. Data lost on the way in cannot be rebuilt, so the raw copy is kept untouched.", "3": "Raw parts carry repeats, mixed date formats and gaps. Every number later depends on this cleanup, so a row that fails its test is stopped here, before anyone can use it.", "4": "The row will be kept for years, and it must stay findable, private and intact the whole time. A damaged or exposed copy cannot be taken back, so protection comes before use.", "5": "Without these rules, the same number can mean different things to different people, and nobody can show who saw a patient\u2019s record. This work runs beside every stage.", "6": "Everything before this stage made the rows ready to count. The answer to whether patients wait too long is trusted only because each number traces back to its readings.", "7": "The operations director needs the key number at a glance, and the alert catches a problem without waiting for the next report.", "8": "The whole lifecycle exists for this decision, and a person makes it. Kept past its need, the row only adds cost and risk, so its end is planned from the start."};var box=document.getElementById('why'),p=document.getElementById('why-p'),eb=document.getElementById('c-eyebrow'),cur=null;function key(t){var m=/^\s*stage\s+(\d+)\s+of/i.exec(t);if(m)return m[1];if(/^\s*years later/i.test(t))return 'end';if(/^\s*act 3\s*$/i.test(t))return 'close';return null}function set(){var n=key(eb.textContent||'');if(!n||n===cur)return;if(n==='close'){cur=n;box.classList.add('out');return}if(!W[n])return;cur=n;box.classList.add('out');setTimeout(function(){p.textContent=W[n];box.classList.remove('out');},300)}new MutationObserver(set).observe(eb,{childList:true,characterData:true,subtree:true});set();})();</script>
 </body>
 </html>

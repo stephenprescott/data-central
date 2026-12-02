@@ -109,7 +109,7 @@ body.text #nogl{display:none!important}   /* the floor's line already says the j
   body.text .dock{bottom:12px}
 }
 </style>
-<style id="frame">.brand{pointer-events:auto;text-decoration:none}.brand b{font-size:15px;color:var(--accent)}.brand span{font-size:17px;color:var(--ink)}.brand:hover b,.brand:focus-visible b{color:#fff}.hint{color:var(--accent)}.act-title{position:fixed;left:16px;bottom:20px;white-space:nowrap;pointer-events:none}.act-title span{display:block;font:700 10px var(--sans);letter-spacing:.3em;color:var(--accent)}.act-title b{display:block;margin-top:8px;font:400 22px/1.15 var(--serif);color:#fff}body.text .act-title{display:none}@media (max-width:820px){.act-title{display:none}}</style>
+<style id="frame">.brand{pointer-events:auto;text-decoration:none}.brand b{font-size:15px;color:var(--accent)}.brand span{font-size:17px;color:var(--ink)}.brand:hover b,.brand:focus-visible b{color:#fff}.hint{color:var(--accent)}.act-title{position:fixed;left:16px;bottom:20px;white-space:nowrap;pointer-events:none}.act-title span{display:block;font:700 10px var(--sans);letter-spacing:.3em;color:var(--accent)}.act-title b{display:block;margin-top:8px;font:400 22px/1.15 var(--serif);color:#fff}body.text .act-title{display:none}@media (max-width:820px){.act-title{display:none}}.why{position:fixed;right:16px;bottom:20px;width:360px;pointer-events:none;transition:opacity .3s ease}.why.out{opacity:0}.why span{display:block;font:700 10px var(--sans);letter-spacing:.3em;color:var(--accent)}.why p{margin:8px 0 0;font:15px/1.5 var(--serif);color:var(--ink)}body.text .why{display:none}@media (max-width:1599px){.why{display:none}}</style>
 </head>
 <body>
 <canvas id="gl"></canvas>
@@ -121,6 +121,7 @@ body.text #nogl{display:none!important}   /* the floor's line already says the j
 <a class="brand" href="/data-central/"><b>DATA CENTRAL</b><span>Tamsworth Health</span></a>
 <div class="hint">Scroll to move · ↑ ↓ to step</div>
 <div class="act-title"><span>ACT 3</span><b>Ontology Across the Lifecycle</b></div>
+<div class="why out" id="why" aria-live="polite"><span>WHY IT MATTERS</span><p id="why-p"></p></div>
 <nav class="rail" id="rail" aria-label="The eight lifecycle stages"></nav>
 
 <div class="copy" id="copy" aria-live="polite">
@@ -2885,5 +2886,6 @@ startJourney(STAGE_LIST, ROUTE);
 
 })();
 </script>
+<script>(function(){var W={"1": "Every thing an ontology holds later rests on rows like this one. A bad reading here stays bad there.", "2": "An ontology sits on top of the lifecycle. Collecting the data and keeping the raw copy are the same work as before, and the ontology depends on both.", "3": "An ontology needs to know which records are the same patient, but it does not work that out itself. Get the match wrong here and the thing it builds stands for the wrong person.", "4": "Because each thing points to a stored row, the ontology is only as current and correct as the data underneath it. Keeping that data right is still the job of the stages before.", "5": "One rule on the visit covers every person and every AI tool that asks about it. Without a named owner, nobody answers when that rule is wrong or out of date.", "6": "Writing a definition down once, on the thing itself, turns a guess about a column into an agreement people made. When the definition is wrong, they fix it in one place.", "7": "When a dashboard and an analysis read different tables, the same question can get two answers, and people stop trusting both.", "8": "Here the ontology sends a change back into the systems where care happens. A change like that is only safe when it is defined in advance."};var box=document.getElementById('why'),p=document.getElementById('why-p'),eb=document.getElementById('c-eyebrow'),cur=null;function key(t){var m=/^\s*stage\s+(\d+)\s+of/i.exec(t);if(m)return m[1];if(/^\s*years later/i.test(t))return 'end';if(/^\s*act 3\s*$/i.test(t))return 'close';return null}function set(){var n=key(eb.textContent||'');if(!n||n===cur)return;if(n==='close'){cur=n;box.classList.add('out');return}if(!W[n])return;cur=n;box.classList.add('out');setTimeout(function(){p.textContent=W[n];box.classList.remove('out');},300)}new MutationObserver(set).observe(eb,{childList:true,characterData:true,subtree:true});set();})();</script>
 </body>
 </html>

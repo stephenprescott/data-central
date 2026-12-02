@@ -121,7 +121,7 @@ body.text #nogl{display:none!important}   /* the floor's line already says the j
   body.text .dock{bottom:12px}
 }
 </style>
-<style id="frame">.brand{pointer-events:auto;text-decoration:none}.brand b{font-size:15px;color:var(--accent)}.brand span{font-size:17px;color:var(--ink)}.brand:hover b,.brand:focus-visible b{color:#fff}.hint{color:var(--accent)}.act-title{position:fixed;left:16px;bottom:20px;white-space:nowrap;pointer-events:none}.act-title span{display:block;font:700 10px var(--sans);letter-spacing:.3em;color:var(--accent)}.act-title b{display:block;margin-top:8px;font:400 22px/1.15 var(--serif);color:#fff}body.text .act-title{display:none}@media (max-width:820px){.act-title{display:none}}</style>
+<style id="frame">.brand{pointer-events:auto;text-decoration:none}.brand b{font-size:15px;color:var(--accent)}.brand span{font-size:17px;color:var(--ink)}.brand:hover b,.brand:focus-visible b{color:#fff}.hint{color:var(--accent)}.act-title{position:fixed;left:16px;bottom:20px;white-space:nowrap;pointer-events:none}.act-title span{display:block;font:700 10px var(--sans);letter-spacing:.3em;color:var(--accent)}.act-title b{display:block;margin-top:8px;font:400 22px/1.15 var(--serif);color:#fff}body.text .act-title{display:none}@media (max-width:820px){.act-title{display:none}}.why{position:fixed;right:16px;bottom:20px;width:360px;pointer-events:none;transition:opacity .3s ease}.why.out{opacity:0}.why span{display:block;font:700 10px var(--sans);letter-spacing:.3em;color:var(--accent)}.why p{margin:8px 0 0;font:15px/1.5 var(--serif);color:var(--ink)}body.text .why{display:none}@media (max-width:1599px){.why{display:none}}</style>
 </head>
 <body>
 <canvas id="gl"></canvas>
@@ -133,6 +133,7 @@ body.text #nogl{display:none!important}   /* the floor's line already says the j
 <a class="brand" href="/data-central/"><b>DATA CENTRAL</b><span>Tamsworth Health</span></a>
 <div class="hint">Scroll to move · ↑ ↓ to step</div>
 <div class="act-title"><span>ACT 2</span><b>AI Across the Lifecycle</b></div>
+<div class="why out" id="why" aria-live="polite"><span>WHY IT MATTERS</span><p id="why-p"></p></div>
 <nav class="rail" id="rail" aria-label="The eight lifecycle stages"></nav>
 
 <div class="copy" id="copy" aria-live="polite">
@@ -3017,5 +3018,6 @@ startJourney(STAGE_LIST, ROUTE);
 
 })();
 </script>
+<script>(function(){var W={"1": "Every later rule reads these tags to decide who may see the row. A tool can draft them quickly, but only a person who answers for the data can say they are right.", "2": "Matching fields across sources is how one patient\u2019s data comes together. A wrong match quietly mixes two patients\u2019 records, so every match is checked before it is locked.", "3": "Routine fixes can run on their own once a person approves the rule. Whether two records are the same patient is a judgment, and a wrong join spreads to every later stage.", "4": "Each copy made for AI is one more place the patient\u2019s data lives, and one more place every rule must reach.", "5": "A definition published here is used by every person and tool that reads the row, so a wrong one spreads fast. Connecting an AI tool to data opens a new way to reach it, so access rules matter more.", "6": "A query can run cleanly and still count the wrong thing. The analyst\u2019s check against the agreed definition is what turns a quick answer into one the operations director can act on.", "7": "A busy reader may take in only the summary, so it has to say what the numbers say. The alert is a fixed rule because its limit is a decision the operations director already made.", "8": "A decision about patient care needs someone who answers for it. AI can carry out an approved step quickly, but it does not choose the step or go beyond it.", "end": "Deleting the source row is no longer the whole job. Copies made for AI may still hold the patient\u2019s data, so each one must be traced before anyone can say the data is gone."};var box=document.getElementById('why'),p=document.getElementById('why-p'),eb=document.getElementById('c-eyebrow'),cur=null;function key(t){var m=/^\s*stage\s+(\d+)\s+of/i.exec(t);if(m)return m[1];if(/^\s*years later/i.test(t))return 'end';if(/^\s*act 3\s*$/i.test(t))return 'close';return null}function set(){var n=key(eb.textContent||'');if(!n||n===cur)return;if(n==='close'){cur=n;box.classList.add('out');return}if(!W[n])return;cur=n;box.classList.add('out');setTimeout(function(){p.textContent=W[n];box.classList.remove('out');},300)}new MutationObserver(set).observe(eb,{childList:true,characterData:true,subtree:true});set();})();</script>
 </body>
 </html>
