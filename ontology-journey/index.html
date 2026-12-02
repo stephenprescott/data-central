@@ -135,7 +135,7 @@ body.text #nogl{display:none!important}   /* the floor's line already says the j
   <button class="btn" id="speed" type="button" aria-label="Play speed" title="Play speed">1×</button>
   <div class="steps parts" id="parts" aria-label="Parts of this stage"></div>
   <div class="steps" id="steps" aria-label="Steps of this stage"></div>
-  <a class="btn" id="more" href="#">BEHIND THE SCENES</a>
+  <a class="btn" id="more" href="the-blueprint.html">THE BLUEPRINT: ARE YOU READY?</a>
   <a class="btn" id="case" href="/case-studies/agentic-ontology/">CASE STUDY</a>
 </div>
 <div id="floor">The 3D picture needs a window of at least 1280 by 600. In this window the journey is told in words: scroll, press PLAY, or use the arrow keys.<span id="floor-f11"> Or press F11 for full screen.</span></div>
@@ -1994,8 +1994,8 @@ var SHORT_COMET = 1.6;   // how much faster a comet flies on Short than on Full
 function shortKnot(sp, s) { var tl = sp.tl, j = 1; while (j < tl.length - 1 && s >= tl[j][1]) j++; return j; }
 function shortT(sp, s) { var tl = sp.tl, j = shortKnot(sp, s); return tl[j - 1][0] + (tl[j][0] - tl[j - 1][0]) * clamp01((s - tl[j - 1][1]) / (tl[j][1] - tl[j - 1][1])); }
 
-// The film has no depth page of its own yet (build-film.mjs).
-var HERE = [];
+// The section the link lands on for each stage and part, made from the route by build-act3.mjs (rebuild-act3/here.mjs).
+var HERE = [["stage-1"],["stage-2"],["stage-3"],["stage-4"],["stage-5"],["stage-6"],["stage-7"],["stage-8"],["ready"]];
 
 // The order Three.js draws the see-through objects in, as r165 and earlier chose it. Pass the result to renderer.setTransparentSort.
 //
