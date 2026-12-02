@@ -148,6 +148,7 @@ body.text #nogl{display:none!important}   /* the floor's line already says the j
 <div class="dock">
   <button class="btn" id="play" type="button" aria-pressed="false">PLAY</button>
   <button class="btn" id="speed" type="button" aria-label="Play speed" title="Play speed">1×</button>
+  <button class="btn" id="fs-exit" type="button" aria-label="Exit full screen" title="Exit full screen" hidden>EXIT</button>
   <div class="steps parts" id="parts" aria-label="Parts of this stage"></div>
   <div class="steps" id="steps" aria-label="Steps of this stage"></div>
   <a class="btn" id="more" href="build-your-ai-data-stack.html">THE BLUEPRINT: DESIGN AND BUILD YOUR AI STACK</a>
@@ -2918,7 +2919,20 @@ function startJourney(STAGE_LIST, ROUTE) {
     else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft' || e.key === 'PageUp') { setPlaying(false); goSeg(i - 1); e.preventDefault(); }
     else if (e.key === ' ') { setPlaying(!playing); e.preventDefault(); }
   });
-  $('play').addEventListener('click', function () { if (!playing && target >= SEGS.total - 0.15) { progress = 0; target = 0; } setPlaying(!playing); });
+  // On a phone, starting Play also goes full screen so the browser's address bar and the system bars stop eating the picture.
+  // Phones only (touch, no hover, small screen): never on a laptop or desktop. It must run inside the tap, and fails silently
+  // where element fullscreen is missing (iPhone Safari), so Play just plays there.
+  function isPhone() { return matchMedia('(pointer:coarse) and (hover:none)').matches && Math.min(screen.width, screen.height) <= 600; }
+  function phoneFullscreen() {
+    var el = document.documentElement, fn = el.requestFullscreen || el.webkitRequestFullscreen;
+    if (!fn || !isPhone() || document.fullscreenElement || document.webkitFullscreenElement) return;
+    try { var r = fn.call(el, { navigationUI: 'hide' }); if (r && r.catch) r.catch(function () {}); } catch (e) {}
+  }
+  function syncFsBtn() { $('fs-exit').hidden = !(document.fullscreenElement || document.webkitFullscreenElement); }
+  document.addEventListener('fullscreenchange', syncFsBtn);
+  document.addEventListener('webkitfullscreenchange', syncFsBtn);
+  $('fs-exit').addEventListener('click', function () { var x = document.exitFullscreen || document.webkitExitFullscreen; if (x) { try { var r = x.call(document); if (r && r.catch) r.catch(function () {}); } catch (e) {} } });
+  $('play').addEventListener('click', function () { if (!playing) phoneFullscreen(); if (!playing && target >= SEGS.total - 0.15) { progress = 0; target = 0; } setPlaying(!playing); });
   $('speed').addEventListener('click', function () { speedIx = (speedIx + 1) % SPEEDS.length; this.textContent = SPEEDS[speedIx] + '×'; });
   // The floor. The 3D picture needs a window of at least 1280 by 600. In a smaller one the journey is told in words: the same page with nothing
   // drawn (the styles hide the picture and its labels). It is the page's own window that is measured, at the start and whenever it changes size,
