@@ -2212,7 +2212,7 @@ function startJourney(STAGE_LIST, ROUTE) {
   // and made once all are measured, because it takes its speed at each end from the scene before and after it.
   ROUTE.parts.forEach(function (sp) { if (sp.auto) shortPrep(sp); else shortSpline(sp); });
   ROUTE.parts.forEach(function (sp) { if (sp.auto) shortSpline(sp); });
-  var softPos = new T.Vector3(), softLook = new T.Vector3(), softOn = false, SOFT_SECS = 0.22;
+  var softPos = new T.Vector3(), softLook = new T.Vector3(), rawPos = new T.Vector3(), softOn = false, SOFT_SECS = 0.22;
   function setCamera(L, time, dt) {
     var sp = shortPart(L.seg);
     if (sp) shortCam(sp, shortT(sp, L.seg.step + L.u), camPos, camLook);   // a scene: the camera follows its line, by the scene's own clock
@@ -2227,9 +2227,10 @@ function startJourney(STAGE_LIST, ROUTE) {
     }
     // On Short the camera follows its line through a short, soft lag (SOFT_SECS). A built line still doubles back in places, on a bend tighter than one
     // frame's travel; followed exactly that is a hitch. Through the lag the camera eases round it instead. A far jump (a click on the rail, a seek)
-    // is taken at once.
-    var fk = 1 - Math.exp(-dt / SOFT_SECS);
-    if (!softOn || softPos.distanceTo(camPos) > 60) { softPos.copy(camPos); softLook.copy(camLook); softOn = true; }
+    // is taken at once. A jump is told by how far the line's own point moved in this one frame, not by how far behind it the camera is: in a fast
+    // flight the lag itself grows past any fixed distance, and taking that for a jump made the camera leap forward and then crawl (2026-12-21).
+    var fk = 1 - Math.exp(-dt / SOFT_SECS), jump = softOn ? rawPos.distanceTo(camPos) : 0; rawPos.copy(camPos);
+    if (!softOn || jump > 60) { softPos.copy(camPos); softLook.copy(camLook); softOn = true; }
     else { softPos.lerp(camPos, fk); softLook.lerp(camLook, fk); camPos.copy(softPos); camLook.copy(softLook); }
     // focus sits on what the camera looks at; what is much nearer or farther goes soft. It lets go during a flight.
     var dist = camPos.distanceTo(camLook), sway = Math.min(1, dist / 110);
