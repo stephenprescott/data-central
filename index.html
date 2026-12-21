@@ -48,7 +48,9 @@ a.choice:hover,a.choice:focus-visible{border-color:var(--glow);box-shadow:0 0 0 
    9 em wide, so the size eases down with the card (11cqi) to keep it on one line, and never goes below 1.4rem. */
 .choice h2{margin:0;font:400 clamp(1.4rem,11cqi,2.05rem)/1.15 var(--serif);text-align:center}
 .go{margin-top:28px;font:600 11px var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--glow)}
-.note{margin:40px 0 0;font-size:.82rem;color:var(--tert);text-align:center}
+.home{margin:40px 0 0;font-size:.82rem;text-align:center}
+.home a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
+.home a:hover,.home a:focus-visible{color:var(--ink);border-bottom-color:var(--muted)}
 @media (max-width:860px){.choices{grid-template-columns:1fr;max-width:460px}.choice{min-height:150px}}
 @media (prefers-reduced-motion:reduce){.choice{transition:none}a.choice:hover,a.choice:focus-visible{transform:none}}
 </style>
@@ -70,6 +72,6 @@ a.choice:hover,a.choice:focus-visible{border-color:var(--glow);box-shadow:0 0 0 
     <div class="go">Watch the film</div>
   </a></li>
 </ul>
-<p class="note">The films need a window at least 1280 by 600. All data is synthetic.</p>
+<p class="home"><a href="https://stephenprescott.github.io/">&larr; Back to the main page</a></p>
 </body>
 </html>
