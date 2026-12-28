@@ -117,7 +117,7 @@ body.text #nogl{display:none!important}   /* the floor's line already says the j
   body.text .dock{bottom:12px}
 }
 </style>
-<style id="frame">.brand{pointer-events:auto;text-decoration:none}.brand b{font-size:.9375rem;color:var(--accent)}.brand span{font-size:1.0625rem;color:var(--ink)}.brand:hover b,.brand:focus-visible b{color:#fff}.hint{color:var(--accent)}body{--m:clamp(24px,calc(24px + (100vw - 1280px)*.0625),64px);--top:min(clamp(10rem,calc(10.625rem - (100vw - 1280px)*.0156),10.625rem),calc(56vh - 130px));--lab:clamp(.6875rem,calc(.6875rem + (100vw - 1280px)*.003125),.8125rem)}.act-title{position:fixed;left:var(--m);top:calc(100% - var(--top));white-space:nowrap;pointer-events:none}.act-title{white-space:normal;max-width:calc(50vw - min(390px,20*clamp(1rem,1.15vw,1.12rem)) - var(--m) - 12px)}.act-title span{display:block;font:700 var(--lab) var(--sans);letter-spacing:.3em;color:var(--accent)}.act-title b{display:block;margin-top:.5rem;font:400 clamp(1.0625rem,calc(1.0625rem + (100vw - 1280px)*.0078),1.375rem)/1.15 var(--serif);color:#fff}body.text .act-title{display:none}@media (max-width:820px){.act-title{display:none}}.why{position:fixed;right:var(--m);top:calc(100% - var(--top));width:min(440px,calc(50vw - 390px - var(--m) - 20px));pointer-events:none;transition:opacity .3s ease}.why.out{opacity:0}.why span{display:block;font:700 var(--lab) var(--sans);letter-spacing:.3em;color:var(--accent)}.why p{margin:.5rem 0 0;font:clamp(.8125rem,calc(.8125rem + (100vw - 1280px)*.0047),1rem)/1.45 var(--serif);color:var(--ink)}.why p{font-size:min(clamp(.8125rem,calc(.8125rem + (100vw - 1280px)*.0047),1rem),calc((50vw - 390px)/18),2.6vh)}body.text .why{right:auto;left:50%;transform:translateX(-50%);top:auto;bottom:76px;width:min(88vw,560px);text-align:center}body.text .why p{font-size:.875rem}body.m3d .copy,body.m3d .why,body.m3d .act-title,body.m3d .hint,body.m3d .rail,body.m3d .brand,body.m3d #floor{visibility:hidden;pointer-events:none}body.m3d .copy{bottom:auto;height:0;overflow:hidden;transition:none}body.m3d .dock{bottom:calc(10px + env(safe-area-inset-bottom));flex-wrap:wrap;gap:8px;padding:0 10px}body.m3d .btn{height:30px;padding:0 10px;font-size:.625rem;letter-spacing:.14em}body.m3d .steps button{height:30px;padding:0 8px;font-size:.625rem;letter-spacing:.14em}body.m3d a.btn{height:auto;min-height:30px;padding:6px 10px;white-space:normal;text-align:center;line-height:1.4;max-width:calc(100vw - 20px)}body.m3d .label b{font-size:.625rem;letter-spacing:.14em}body.m3d .label span{font-size:.75rem;margin-top:2px}body.m3d .label.ride b{font-size:.6875rem}body.m3d .label.ride span{font-size:.8125rem}body.m3d .label span{white-space:normal;width:auto;max-width:min(48vw,220px)}@media (orientation:portrait){body.m3d .label b,body.m3d .label.ride b{font-size:.5625rem;letter-spacing:.1em;white-space:normal;width:auto;max-width:30vw}body.m3d .label span,body.m3d .label.ride span{font-size:.6875rem;max-width:30vw}}.turn{position:fixed;left:50%;top:40%;transform:translate(-50%,-50%);flex-direction:column;align-items:center;gap:10px;padding:16px 20px;max-width:min(80vw,17rem);background:rgba(13,17,23,.84);border:1px solid var(--line);border-radius:3px;color:var(--ink);font:.9375rem/1.4 var(--serif);text-align:center;pointer-events:none;z-index:5;transition:opacity .6s ease}.turn span{max-width:12em;text-wrap:balance}.turn{display:none}@media (orientation:portrait) and (pointer:coarse) and (hover:none){body.m3d .turn{display:flex}}.turn.gone{opacity:0;visibility:hidden;transition:opacity .6s ease,visibility 0s .6s}.turn .ph{transform-origin:22px 20px;animation:turnph 2.4s ease-in-out infinite}@keyframes turnph{0%,25%{transform:rotate(0)}55%,85%{transform:rotate(-90deg)}100%{transform:rotate(0)}}@media (prefers-reduced-motion:reduce){.turn .ph{animation:none;transform:rotate(-90deg)}}#more.btn,#case.btn{border-radius:19px;font-weight:700;transition:box-shadow .25s,transform .25s}#more.btn{border:0;background:linear-gradient(120deg,#5fe3b5,#4fb7eb 55%,#5b7cff);color:#0d1117;box-shadow:0 4px 18px rgba(80,170,235,.25)}#case.btn{border:1.5px solid transparent;background:linear-gradient(rgba(13,17,23,.92),rgba(13,17,23,.92)) padding-box,linear-gradient(120deg,#5fe3b5,#4fb7eb 55%,#5b7cff) border-box;color:#8fe6f3}#more.btn:hover{color:#0d1117}#case.btn:hover{color:#8fe6f3}#more.btn:hover,#case.btn:hover{transform:translateY(-1px);box-shadow:0 8px 26px rgba(80,170,235,.42)}body:not(.m3d) #more.btn,body:not(.m3d) #case.btn{height:38px;padding:0 20px;font-size:12px;letter-spacing:.16em}body:not(.m3d) #more.btn::after,body:not(.m3d) #case.btn::after{content:"\2192";display:inline-block;margin-left:.7em;letter-spacing:0;transition:transform .2s ease}body:not(.m3d) #more.btn:hover::after,body:not(.m3d) #case.btn:hover::after{transform:translateX(4px)}@media (prefers-reduced-motion:reduce){#more.btn,#case.btn,#more.btn::after,#case.btn::after{transition:none}}</style>
+<style id="frame">.brand{pointer-events:auto;text-decoration:none}.brand b{font-size:.9375rem;color:var(--accent)}.brand span{font-size:1.0625rem;color:var(--ink)}.brand:hover b,.brand:focus-visible b{color:#fff}.hint{color:var(--accent)}body{--m:clamp(24px,calc(24px + (100vw - 1280px)*.0625),64px);--top:min(clamp(10rem,calc(10.625rem - (100vw - 1280px)*.0156),10.625rem),calc(56vh - 130px));--lab:clamp(.6875rem,calc(.6875rem + (100vw - 1280px)*.003125),.8125rem)}.act-title{position:fixed;left:var(--m);top:calc(100% - var(--top));white-space:nowrap;pointer-events:none}.act-title{white-space:normal;max-width:calc(50vw - min(390px,20*clamp(1rem,1.15vw,1.12rem)) - var(--m) - 12px)}.act-title span{display:block;font:700 var(--lab) var(--sans);letter-spacing:.3em;color:var(--accent)}.act-title b{display:block;margin-top:.5rem;font:400 clamp(1.0625rem,calc(1.0625rem + (100vw - 1280px)*.0078),1.375rem)/1.15 var(--serif);color:#fff}body.text .act-title{display:none}@media (max-width:820px){.act-title{display:none}}.why{position:fixed;right:var(--m);top:calc(100% - var(--top));width:min(440px,calc(50vw - 390px - var(--m) - 20px));pointer-events:none;transition:opacity .3s ease}.why.out{opacity:0}.why span{display:block;font:700 var(--lab) var(--sans);letter-spacing:.3em;color:var(--accent)}.why p{margin:.5rem 0 0;font:clamp(.8125rem,calc(.8125rem + (100vw - 1280px)*.0047),1rem)/1.45 var(--serif);color:var(--ink)}.why p{font-size:min(clamp(.8125rem,calc(.8125rem + (100vw - 1280px)*.0047),1rem),calc((50vw - 390px)/18),2.6vh)}body.text .why{right:auto;left:50%;transform:translateX(-50%);top:auto;bottom:76px;width:min(88vw,560px);text-align:center}body.text .why p{font-size:.875rem}body.m3d .copy,body.m3d .why,body.m3d .act-title,body.m3d .hint,body.m3d .rail,body.m3d .brand,body.m3d #floor{visibility:hidden;pointer-events:none}body.m3d .copy{bottom:auto;height:0;overflow:hidden;transition:none}body.m3d .dock{bottom:calc(10px + env(safe-area-inset-bottom));flex-wrap:wrap;gap:8px;padding:0 10px}body.m3d .btn{height:30px;padding:0 10px;font-size:.625rem;letter-spacing:.14em}body.m3d .steps button{height:30px;padding:0 8px;font-size:.625rem;letter-spacing:.14em}body.m3d a.btn{height:auto;min-height:30px;padding:6px 10px;white-space:normal;text-align:center;line-height:1.4;max-width:calc(100vw - 20px)}body.m3d .label b{font-size:.625rem;letter-spacing:.14em}body.m3d .label span{font-size:.75rem;margin-top:2px}body.m3d .label.ride b{font-size:.6875rem}body.m3d .label.ride span{font-size:.8125rem}body.m3d .label span{white-space:normal;width:auto;max-width:min(48vw,220px)}@media (orientation:portrait){body.m3d .label b,body.m3d .label.ride b{font-size:.5625rem;letter-spacing:.1em;white-space:normal;width:auto;max-width:30vw}body.m3d .label span,body.m3d .label.ride span{font-size:.6875rem;max-width:30vw}}#more.btn,#case.btn{border-radius:19px;font-weight:700;transition:box-shadow .25s,transform .25s}#more.btn{border:0;background:linear-gradient(120deg,#5fe3b5,#4fb7eb 55%,#5b7cff);color:#0d1117;box-shadow:0 4px 18px rgba(80,170,235,.25)}#case.btn{border:1.5px solid transparent;background:linear-gradient(rgba(13,17,23,.92),rgba(13,17,23,.92)) padding-box,linear-gradient(120deg,#5fe3b5,#4fb7eb 55%,#5b7cff) border-box;color:#8fe6f3}#more.btn:hover{color:#0d1117}#case.btn:hover{color:#8fe6f3}#more.btn:hover,#case.btn:hover{transform:translateY(-1px);box-shadow:0 8px 26px rgba(80,170,235,.42)}body:not(.m3d) #more.btn,body:not(.m3d) #case.btn{height:38px;padding:0 20px;font-size:12px;letter-spacing:.16em}body:not(.m3d) #more.btn::after,body:not(.m3d) #case.btn::after{content:"\2192";display:inline-block;margin-left:.7em;letter-spacing:0;transition:transform .2s ease}body:not(.m3d) #more.btn:hover::after,body:not(.m3d) #case.btn:hover::after{transform:translateX(4px)}@media (prefers-reduced-motion:reduce){#more.btn,#case.btn,#more.btn::after,#case.btn::after{transition:none}}.turn{position:fixed;left:50%;top:40%;transform:translate(-50%,-50%);flex-direction:column;align-items:center;gap:10px;padding:16px 20px;max-width:min(80vw,17rem);background:rgba(13,17,23,.84);border:1px solid var(--line);border-radius:3px;color:var(--ink);font:.9375rem/1.4 var(--serif);text-align:center;pointer-events:none;z-index:5;transition:opacity .6s ease}.turn span{max-width:12em;text-wrap:balance}.turn{display:none}@media (orientation:portrait) and (pointer:coarse) and (hover:none){body.m3d .turn{display:flex}}.turn.gone{opacity:0;visibility:hidden;transition:opacity .6s ease,visibility 0s .6s}.turn .ph{transform-origin:22px 20px;animation:turnph 2.4s ease-in-out infinite}@keyframes turnph{0%,25%{transform:rotate(0)}55%,85%{transform:rotate(-90deg)}100%{transform:rotate(0)}}@media (prefers-reduced-motion:reduce){.turn .ph{animation:none;transform:rotate(-90deg)}}</style>
 <script id="m3d">(function(){var T=window.THREE;if(!T||!T.PerspectiveCamera)return;var P=T.PerspectiveCamera.prototype,up=P.updateProjectionMatrix,R=Math.PI/180,W=1280,H=600,A=1.777778,MAX=105;function m3(){var g=document.getElementById('nogl');return !(g&&g.style.display==='flex')&&(innerWidth<W||innerHeight<H)}P.updateProjectionMatrix=function(){var u=this.userData;if(u){if(u.m3dBase===undefined)u.m3dBase=this.fov;var b=u.m3dBase,w=innerWidth,h=innerHeight,on=!!(w&&h&&m3());if(on&&this.view&&this.view.enabled)this.view.offsetY=0;this.fov=on&&w<h?Math.min(MAX,Math.max(b,2*Math.atan(Math.tan(b*R/2)*A*h/w)/R)):b}return up.apply(this,arguments)};})();</script>
 </head>
 <body>
@@ -658,23 +658,31 @@ var words$7 = {
   name: 'Collection',
   parts: [
     { tag: 'Stage 2 of 8', title: 'Collection',
-      lede: 'The row is collected with a lab result and a patient survey, and kept as a raw copy. Still no ontology: it does not collect data either.',
+      lede: 'The row is collected with a lab result and a patient survey, and kept as a raw copy. Another patient arrives as two records, and nobody knows yet. An ontology does not collect or check data.',
       cards: [
         { h: 'Three sources, as before', p: 'vitals · lab results · survey.' },
         { h: 'Bronze · the raw copy', p: 'no ontology has touched it yet.' },
-        { h: 'Bronze · the raw copy', p: 'no ontology has touched it yet.' },
-        { h: 'Bronze · the raw copy', p: 'no ontology has touched it yet.' },
+        { h: 'Another patient, two records', p: 'two sources, spelled two ways.' },
+        { h: 'Another patient, two records', p: 'two sources, spelled two ways.' },
         { h: 'Processing', p: 'The raw copy goes to be cleaned and matched.' }
       ] }
   ],
   labels: {
     'three-sources': { t: 'Three sources, as before', s: 'vitals · lab results · survey' },
-    'bronze': { t: 'Bronze · the raw copy', s: 'no ontology has touched it yet' }
+    'bronze': { t: 'Bronze · the raw copy', s: 'no ontology has touched it yet' },
+    'another-patient-two-records': { t: 'Another patient, two records', s: 'two sources, spelled two ways' }
   }
 };
 
 // This stage's camera.js is not in the page: its choreography is in the baked route.
 var camera$7 = null;
+
+// Stage 2's clock (the Act 3 film): 2.5 s to arrive, then a steady 18.5 s, 21 in all (2026-12-28, the four gaps; was 16 s).
+// Because it runs steadily, everything in this stage is timed in the stage's own seconds: at(10) is the place the stage has reached at 10 s
+// (from the arrival on; before it the clock runs faster, so the approach is timed in places).
+var ARRIVE$4 = 2.5, TOTAL$4 = 21;
+var CLOCK$4 = [[0, -1], [ARRIVE$4, 0], [TOTAL$4, 5]];
+function at$4(sec) { return (sec - ARRIVE$4) * 5 / (TOTAL$4 - ARRIVE$4); }
 
 // The film's kit: what Stages 2 to 8 share, so the row and everything around it is drawn and moved the same way in every stage.
 //
@@ -804,13 +812,15 @@ function room(B, name, total) {
   if (B.n > total - 500) throw new Error(name + ': the body has ' + B.n + ' points before its dust, and only ' + total + ' in all. Draw something with fewer points.');
 }
 
-// Stage 2, Collection (the Act 3 film), exactly as in Acts 1 and 2. Adapted from the Act 1 film's Stage 2 for a short pass (16 s): two more
+// Stage 2, Collection (the Act 3 film). Adapted from the Act 1 film's Stage 2 for a short pass (21 s; clock.js): two more
 // rows join ours, each in its own colour, and the three settle onto the Bronze shelf. No check line and no repeated lab result (each would be
 // a thing with no label here). The scene sits right of x 0, where the engine enters every stage, so the shot only moves right.
-// What can be seen: the three rows (three sources) and the Bronze shelf. Each has a label.
+// Then what Acts 1 and 2 do not show: two short plain rows come in, one after the other, and take the next two places on the shelf: another
+// patient, in two records. They look the same as each other and are not orange, because nothing marks them as a problem (Stage 3 passes them by).
+// What can be seen: the three rows (three sources), the Bronze shelf, and the pair. Each has a label.
 
 var PART$7 = { DUST: 0, ROW: 1, PROP: 2 };
-var A$6 = new Cast(8), P$7 = new Props(8), body$e = null, HERO$3, LAB$1, SUR$1, OLD$2 = [];
+var A$6 = new Cast(8), P$7 = new Props(8), body$e = null, HERO$3, LAB$1, SUR$1, OLD$2, PAIR$1 = [];
 var W$1 = rowWidth(T_VITALS), WL = rowWidth(T_LAB), WS$1 = rowWidth(T_SURVEY), GAP$1 = 2.5;
 
 // ---- where things are (x to the right, y up, z toward the camera). A row is placed by its left edge.
@@ -822,8 +832,11 @@ var RAIL0$2 = 0, PLACES$2 = 6;
 var GROUP_EXT = [X_A, -11.4, -1, X_A + W$1, 1.4, 0];
 var SHELF_EXT = [SHELF$2[0], SHELF$2[1] + DY$2 * (PLACES$2 - 1) - 1.4, SHELF$2[2] + DZ$2 * (PLACES$2 - 1) - 0.5, SHELF$2[0] + W$1, SHELF$2[1] + DY$2 * (PLACES$2 - 1) + 1.4, SHELF$2[2] + DZ$2 * (PLACES$2 - 1)];
 
-// ---- when things happen, in the stage's places
-var T_JOIN$1 = 0.05, T_GO = 0.9, T_PAST = 2.2, T_LAND = 3.0;
+var PAIR_EXT$1 = [SHELF$2[0], SHELF$2[1] + DY$2 * 3 - 1.4, SHELF$2[2] + DZ$2 * 4, SHELF$2[0] + WL, SHELF$2[1] + DY$2 * 4 + 1.4, SHELF$2[2] + DZ$2 * 3];
+
+// ---- when things happen (the stage's seconds; clock.js)
+var T_JOIN$1 = 2.64, T_GO = 4.93, T_PAST = 8.44, T_LAND = 10.6, T_PAIR$1 = [12.3, 13.3];   // T_PAIR: when each of the two records sets off
+function rs$4(s, a, b) { return ramp(s, at$4(a), at$4(b)); }
 
 var LAB_EDGE$1 = [(WHITE[0] + BLUE[0]) / 2, (WHITE[1] + BLUE[1]) / 2, (WHITE[2] + BLUE[2]) / 2], SUR_EDGE$1 = [(WHITE[0] + VIOLET[0]) / 2, (WHITE[1] + VIOLET[1]) / 2, (WHITE[2] + VIOLET[2]) / 2];
 
@@ -831,7 +844,8 @@ function build$7() {
   var B = new Body(), k;
   HERO$3 = addRow(B, PART$7.ROW, A$6, T_VITALS, 2, true);            // ours first: the journey flies a body's first 1600 points in cyan
   LAB$1 = addRow(B, PART$7.ROW, A$6, T_LAB, 1, true); SUR$1 = addRow(B, PART$7.ROW, A$6, T_SURVEY, 1, true);
-  for (k = 0; k < 3; k++) OLD$2.push(addRow(B, PART$7.ROW, A$6, T_VITALS, 0, false));   // rows already on the shelf
+  for (k = 0; k < 2; k++) PAIR$1.push(addRow(B, PART$7.ROW, A$6, T_LAB, 1, false));      // another patient's two records, drawn as Stage 3 draws them
+  OLD$2 = addRow(B, PART$7.ROW, A$6, T_VITALS, 0, false);                                 // a row already on the shelf, at the back
   // the shelf: a rail under each place
   for (k = 0; k < PLACES$2; k++) rail(B, PART$7.PROP, RAIL0$2 + k, SHELF$2[0] - 1.2, SHELF$2[0] + W$1 + 1.2, SHELF$2[1] + DY$2 * k - 2.1, SHELF$2[2] + DZ$2 * k, BRONZE, 0.85);
   room(B, 'Act 3 film, Stage 2', N);
@@ -844,18 +858,24 @@ function place(r, k, dx, t, x0, y0) {   // from where it is on its line (x0, y0)
   A$6.at(r, lerp(x0, SHELF$2[0] + dx, t), lerp(y0, SHELF$2[1] + DY$2 * k, t), lerp(0, SHELF$2[2] + DZ$2 * k, t));
 }
 function update$7(s, time, dt, frame) {
-  var gx, land = ramp(s, T_PAST, T_LAND), join, k, on;
+  var gx, land = rs$4(s, T_PAST, T_LAND), join, k, on;
   // the rows gather (drifting a little), travel right, then turn for the shelf
-  gx = s < T_GO ? X_A - 4 + 4 * ramp(s, -1, T_GO) : lerp(X_A, X_GO, ramp(s, T_GO, T_PAST));
+  gx = s < at$4(T_GO) ? X_A - 4 + 4 * ramp(s, -1, at$4(T_GO)) : lerp(X_A, X_GO, rs$4(s, T_GO, T_PAST));
   place(HERO$3, 0, 0, land, gx, LINE_Y$1[0]);
   // the lab result, then the survey: each slides in from the left
-  join = ramp(s, T_JOIN$1, T_JOIN$1 + 0.45); place(LAB$1, 1, 0, land, gx - 46 * (1 - join), LINE_Y$1[1]); A$6.lit[LAB$1] = ramp(s, T_JOIN$1, T_JOIN$1 + 0.2); A$6.fresh[LAB$1] = 0.6 * (1 - ramp(s, T_JOIN$1 + 0.3, T_JOIN$1 + 0.7));
-  join = ramp(s, T_JOIN$1 + 0.2, T_JOIN$1 + 0.65); place(SUR$1, 2, 0, land, gx - 46 * (1 - join), LINE_Y$1[2]); A$6.lit[SUR$1] = ramp(s, T_JOIN$1 + 0.2, T_JOIN$1 + 0.4); A$6.fresh[SUR$1] = 0.6 * (1 - ramp(s, T_JOIN$1 + 0.5, T_JOIN$1 + 0.9));
+  join = rs$4(s, T_JOIN$1, T_JOIN$1 + 1.2); place(LAB$1, 1, 0, land, gx - 46 * (1 - join), LINE_Y$1[1]); A$6.lit[LAB$1] = rs$4(s, T_JOIN$1, T_JOIN$1 + 0.54); A$6.fresh[LAB$1] = 0.6 * (1 - rs$4(s, T_JOIN$1 + 0.8, T_JOIN$1 + 1.9));
+  join = rs$4(s, T_JOIN$1 + 0.54, T_JOIN$1 + 1.75); place(SUR$1, 2, 0, land, gx - 46 * (1 - join), LINE_Y$1[2]); A$6.lit[SUR$1] = rs$4(s, T_JOIN$1 + 0.54, T_JOIN$1 + 1.1); A$6.fresh[SUR$1] = 0.6 * (1 - rs$4(s, T_JOIN$1 + 1.35, T_JOIN$1 + 2.4));
   A$6.edge(LAB$1, LAB_EDGE$1); A$6.edge(SUR$1, SUR_EDGE$1);
   // the shelf lights as the rows turn for it; the places further back are quieter
-  on = ramp(s, T_PAST - 0.25, T_PAST + 0.15);
+  on = rs$4(s, T_PAST - 0.68, T_PAST + 0.4);
   for (k = 0; k < PLACES$2; k++) P$7.lit[RAIL0$2 + k] = on * (1 - 0.11 * k);
-  for (k = 0; k < OLD$2.length; k++) { A$6.at(OLD$2[k], SHELF$2[0], SHELF$2[1] + DY$2 * (k + 3), SHELF$2[2] + DZ$2 * (k + 3)); A$6.lit[OLD$2[k]] = on * (0.85 - 0.1 * k); A$6.edge(OLD$2[k], BRONZE); }
+  A$6.at(OLD$2, SHELF$2[0], SHELF$2[1] + DY$2 * 5, SHELF$2[2] + DZ$2 * 5); A$6.lit[OLD$2] = on * 0.65; A$6.edge(OLD$2, BRONZE);
+  // another patient's two records: each slides in along its own place, and settles as quietly as any other row; quieter as the shot goes in on ours
+  for (k = 0; k < 2; k++) {
+    join = rs$4(s, T_PAIR$1[k], T_PAIR$1[k] + 1.5);
+    A$6.at(PAIR$1[k], SHELF$2[0] - 40 * (1 - join), SHELF$2[1] + DY$2 * (k + 3), SHELF$2[2] + DZ$2 * (k + 3)); A$6.edge(PAIR$1[k], INK);
+    A$6.lit[PAIR$1[k]] = 1.1 * rs$4(s, T_PAIR$1[k], T_PAIR$1[k] + 0.7) * (1 - 0.3 * rs$4(s, 18.2, 19.6));
+  }
   box(GROUP_EXT, gx, LINE_Y$1[2] - 1.4, -1, gx + W$1, LINE_Y$1[0] + 1.4, 0);
 }
 function evaluate$7(i, time, out) {
@@ -866,6 +886,7 @@ function evaluate$7(i, time, out) {
 var body$f = /*#__PURE__*/Object.freeze({
 __proto__: null,
 GROUP_EXT: GROUP_EXT,
+PAIR_EXT: PAIR_EXT$1,
 SHELF_EXT: SHELF_EXT,
 build: build$7,
 evaluate: evaluate$7,
@@ -874,12 +895,14 @@ update: update$7
 });
 
 // Stage 2's labels (the Act 3 film): where each one sits and when it is up. Words are in words.js, under the same id (written from words.mjs).
-// One label at a time. The first rides with the three rows; the second sits over the Bronze shelf.
+// One label at a time. The first rides with the three rows; the second sits over the Bronze shelf; the third is beside the pair. Timed in seconds (clock.js).
 
-function over$5(e) { return function () { return [(e[0] + e[3]) / 2, e[4], e[5]]; }; }
+function over$6(e) { return function () { return [(e[0] + e[3]) / 2, e[4], e[5]]; }; }
+function leftOf$2(e) { return function () { return [e[0], (e[1] + e[4]) / 2, e[5]]; }; }
 var labels$7 = [
-  { id: 'three-sources', step: 0, at: over$5(GROUP_EXT), ent: FADE, link: BRACKET, ext: GROUP_EXT, side: 't', short: true, sw: [0.45, 1.95], sfix: true, seed: 3201 },
-  { id: 'bronze', step: 3, at: [SHELF_EXT[0], SHELF_EXT[4], SHELF_EXT[5]], ent: FADE, link: BRACKET, ext: SHELF_EXT, side: 't', short: true, sw: [2.6, 4.4], sfix: true, seed: 3202 }
+  { id: 'three-sources', step: 0, at: over$6(GROUP_EXT), ent: FADE, link: BRACKET, ext: GROUP_EXT, side: 't', short: true, sw: [at$4(3.7), at$4(7.77)], sfix: true, seed: 3201 },
+  { id: 'bronze', step: 3, at: [SHELF_EXT[0], SHELF_EXT[4], SHELF_EXT[5]], ent: FADE, link: BRACKET, ext: SHELF_EXT, side: 't', short: true, sw: [at$4(9.5), at$4(13.7)], sfix: true, seed: 3202 },
+  { id: 'another-patient-two-records', step: 4, at: leftOf$2(PAIR_EXT$1), ent: FADE, link: BRACKET, ext: PAIR_EXT$1, side: 'l', short: true, sw: [at$4(14.8), at$4(18.8)], sfix: true, seed: 3203 }
 ];
 
 // Stage 2, Collection (the Act 3 film). Puts the stage's four files together into the one shape the journey reads.
@@ -896,27 +919,35 @@ var words$6 = {
   name: 'Processing',
   parts: [
     { tag: 'Stage 3 of 8', title: 'Processing',
-      lede: 'Software and a data steward settle which records are one patient. Then the clean row becomes a thing: one patient visit, linked to its patient, clinic and lab order. That map is the ontology.',
+      lede: 'Software and a data steward settle which records are one patient. People decide what the things are and how each is known. Then the clean row becomes a visit, linked to what it touches.',
       cards: [
         { h: 'Software scores each pair', p: 'sure ones join · close calls wait.' },
         { h: 'The data steward decides', p: 'it is the same patient.' },
-        { h: 'Silver · clean and matched', p: 'matched before any ontology sees it.' },
-        { h: 'The row becomes a thing', p: 'one patient visit, with one identity.' },
+        { h: 'One pair slips through', p: 'same patient, two records, never joined.' },
+        { h: 'Silver · clean and matched', p: 'our row is matched; not every row is.' },
         { h: 'Storage', p: 'The visit goes to be stored.' }
       ] }
   ],
   labels: {
     'software-scores-each-pair': { t: 'Software scores each pair', s: 'sure ones join · close calls wait' },
     'the-data-steward-decides': { t: 'The data steward decides', s: 'it is the same patient' },
-    'silver-clean-and-matched': { t: 'Silver · clean and matched', s: 'matched before any ontology sees it' },
-    'the-row-becomes-a-thing': { t: 'The row becomes a thing', s: 'one patient visit, with one identity' },
+    'one-pair-slips-through': { t: 'One pair slips through', s: 'same patient, two records, never joined' },
+    'silver-clean-and-matched': { t: 'Silver · clean and matched', s: 'our row is matched; not every row is' },
+    'people-choose-the-things': { t: 'People choose the things', s: 'a visit, a patient, a clinic, a lab order' },
+    'the-row-becomes-a-thing': { t: 'The row becomes a thing', s: 'one patient visit, known by one key' },
     'linked-to-what-it-touches': { t: 'Linked to what it touches', s: 'its patient · its clinic · its lab order' },
-    'this-map-is-the-ontology': { t: 'This map is the ontology', s: 'the things a business has, and their links' }
+    'this-map-is-the-ontology': { t: 'This map is the ontology', s: 'the kinds of things, and how they link' }
   }
 };
 
 // This stage's camera.js is not in the page: its choreography is in the baked route.
 var camera$6 = null;
+
+// Stage 3's clock (the Act 3 film): 3.5 s to arrive, then a steady 58.5 s, 62 in all (2026-12-28, the four gaps; was 47 s).
+// Because it runs steadily, everything in this stage is timed in the stage's own seconds: at(20) is the place the stage has reached at 20 s.
+var ARRIVE$3 = 3.5, TOTAL$3 = 62;
+var CLOCK$3 = [[0, -1], [ARRIVE$3, 0], [TOTAL$3, 5]];
+function at$3(sec) { return (sec - ARRIVE$3) * 5 / (TOTAL$3 - ARRIVE$3); }
 
 
 var THING_COL = [127 / 255, 140 / 255, 1];   // #7f8cff
@@ -976,44 +1007,55 @@ function evalLink(B, i, time, out, L) {
 // a copy of the three raw rows lifts off the Bronze shelf and travels right. A plain white score rises beside the lab row and beside the survey
 // row (software, not AI: no yellow-green in this stage). The lab row's passes its mark and the row slides onto ours; the survey row's stops
 // short, and the row waits, orange, lifted clear. The data steward lights; a white tick; the survey row slides on, and the one long row turns
-// silver. A violet frame closes round the silver row, with a small blank tab at its corner: it is now a thing, one patient visit. The visit
-// travels on, past three other framed rows in turn (a patient, a clinic, a lab order), and as it passes each, one violet line joins the two
-// and stays, its near end riding with the visit.
-// What can be seen, and its label: the scores (1), the steward and the tick (2), the silver row (3), the frame (4), the three things and
-// their links (5, 6). The Bronze shelf was named in Stage 2. Things already passed dim and fall behind.
+// silver. Below it, two short plain rows pass: one other patient, in two records. Their score stops well short of the mark, so nobody
+// is asked, and they go on, apart, and not orange, because nobody knows. The data owner lights under an empty violet frame and ticks it: that
+// is the kind. The silver row slides into it, one of its cells lights as its key, and it leaves in a frame of its own, with a small blank tab at
+// its corner: it is now a thing, one patient visit. The empty frame stays behind. The visit travels on, past three other framed rows in turn
+// (a patient, a clinic, a lab order), and as it passes each, one violet line joins the two and stays, its near end riding with the visit.
+// What can be seen, and its label: the scores (1), the steward and the tick (2), the pair and its score (3), the silver row (4), the owner, the
+// tick and the empty frame (5), the key and the visit's own frame (6), the three things and their links (7, 8). The Bronze shelf was named in
+// Stage 2. Things already passed dim and fall behind.
 
 var PART$6 = { DUST: 0, ROW: 1, PROP: 2, LINK: 3 };
-var A$5 = new Cast(12), P$6 = new Props(16), L$1 = new Links(3), body$c = null, HERO$2, LAB, SUR, O_HERO, O_LAB, O_SUR, OLD$1 = [], THINGS = [];
+var A$5 = new Cast(14), P$6 = new Props(23), L$2 = new Links(3), body$c = null, HERO$2, LAB, SUR, O_HERO, O_LAB, O_SUR, OLD$1 = [], THINGS = [], PAIR = [];
 var W = rowWidth(T_VITALS), WJ$3 = rowWidth(T_JOINED), WT = rowWidth(T_LAB);
 var X_LAB = cellAt(T_JOINED, 10) - CELL_W / 2, X_SUR = cellAt(T_JOINED, 13) - CELL_W / 2;   // where the lab and survey cells sit in the joined row
 
 // ---- where things are. A row is placed by its left edge.
 var SHELF$1 = [-26, -6, -8], DY$1 = 2.8, DZ$1 = -8, PLACES$1 = 6;      // the Bronze shelf the copy leaves
 var LINE_Y = [4, 0, -4], LINE_Z = 4, X_WAIT = 30;               // the three lines the copies travel on; the lab and survey rows travel under the far end of ours
-var STEW = [90, -8.5, LINE_Z], STEW_H = 8, TICK$1 = [84, -4.6, LINE_Z];   // the data steward, and the tick
-var TX = [158, 180, 202], TY = 11;                               // the middles of the three things: the patient, the clinic, the lab order
+var STEW$1 = [90, -8.5, LINE_Z], STEW_H = 8, TICK$2 = [84, -4.6, LINE_Z];   // the data steward, and the tick
+var TX = [254, 276, 298], TY = 11;                               // the middles of the three things: the patient, the clinic, the lab order
 var ANCHOR = [11, 12, 13];                                       // the visit's cells the three links leave from (under the frame's top edge)
-var RAIL0$1 = 0, METER_L = 6, METER_S = 7, FILL_L = 8, FILL_S = 9, STEWP = 10, TICKP$1 = 11, FRAME$2 = 12, TFRAME0 = 13;   // props (13, 14, 15: the things' frames)
+var RAIL0$1 = 0, METER_L = 6, METER_S = 7, FILL_L = 8, FILL_S = 9, STEWP$1 = 10, TICKP$2 = 11, FRAME$2 = 12, TFRAME0 = 13, METER_P = 16, FILL_P = 17, OWNERP$2 = 18, OTICKP = 19, KIND = 20, KEYP = 21;   // props (13, 14, 15: the things' frames)
 var M_X = -2.0, M_Y0 = -1.5, M_Y1 = 1.9, M_MARK = 0.72;         // a score: where it stands beside its row, and how far up its mark is
 // our row's left edge along the shot: off the shelf, slowly past each change, then on past the three things
-var goX = track([[0.1, SHELF$1[0]], [0.6, 8], [1.2, 28], [1.7, 36], [2.1, 44], [2.4, 52], [3.0, 62], [3.3, 68], [3.75, 78], [4.15, 100], [4.55, 122], [5, 136]]);
+var goX = track([[4.5, SHELF$1[0]], [9.4, 8], [13.8, 28], [17.75, 36], [21, 44], [22.5, 49], [27.5, 65], [33.5, 76], [39, 77.5], [43.6, 159.6], [47, 160.5], [50.1, 174], [54, 196], [57.5, 218], [62, 232]].map(function (q) { return [at$3(q[0]), q[1]]; }));
+// the pair nobody joins: two short plain rows, one above the other, below our line; and their left edge along the shot (they pass ours)
+var PAIR_Y = [-4.3, -8.5], PAIR_W = rowWidth(T_LAB);
+var pairX = track([[21, 99], [24, 106], [27.4, 114], [29, 122], [34, 145]].map(function (q) { return [at$3(q[0]), q[1]]; }));
+var KIND_X = 160, OWNER$2 = [193, -8.5, LINE_Z], KEY = 5;          // the empty frame (a row inside it starts here), the data owner under it, and the visit's key cell
 // the boxes the labels are tied to (labels.js imports them). All but the steward's move with what they name.
 var SCORE_EXT = [0, 0, 0, 1, 1, 1], SILVER_EXT = [0, 0, 0, 1, 1, 1], THING_EXT = [0, 0, 0, 1, 1, 1], LINKS_EXT = [0, 0, 0, 1, 1, 1], MAP_EXT = [0, 0, 0, 1, 1, 1];
-var STEW_EXT = [TICK$1[0] - 1.4, STEW[1], LINE_Z - 0.3, STEW[0] + STEW_H * 0.36, STEW[1] + STEW_H, LINE_Z + 0.3];
+var PAIR_EXT = [0, 0, 0, 1, 1, 1], OWNER_EXT$2 = [OWNER$2[0] - STEW_H * 0.36, OWNER$2[1], LINE_Z - 0.3, OWNER$2[0] + STEW_H * 0.36, OWNER$2[1] + STEW_H, LINE_Z + 0.3];
+var STEW_EXT = [TICK$2[0] - 1.4, STEW$1[1], LINE_Z - 0.3, STEW$1[0] + STEW_H * 0.36, STEW$1[1] + STEW_H, LINE_Z + 0.3];
 // for the on-screen check only (main.js hands them to the page as window.__act3): the visit's tab, the three things, the steward's feet
-var TAB_EXT = [0, 0, 0, 1, 1, 1], THINGS_EXT = [[0, 0, 0, 1, 1, 1], [0, 0, 0, 1, 1, 1], [0, 0, 0, 1, 1, 1]], STEW_AT = STEW;
+var TAB_EXT = [0, 0, 0, 1, 1, 1], THINGS_EXT = [[0, 0, 0, 1, 1, 1], [0, 0, 0, 1, 1, 1], [0, 0, 0, 1, 1, 1]], STEW_AT = STEW$1;
 
-// ---- when things happen (places)
-var T_LIFT = 0.1, T_SCORE = 0.75, T_JOIN = 1.05, T_WAIT = 1.15, T_STEW = 1.5, T_TICK$1 = 1.7, T_ON = 1.8, T_SILVER = 2.15, T_FRAME = 3.05, T_LINK$1 = [3.72, 4.12, 4.52];
+// ---- when things happen (the stage's seconds; clock.js)
+var T_LIFT = 4.5, T_SCORE = 10.7, T_JOIN = 12.75, T_WAIT = 13.45, T_STEW$1 = 16, T_TICK$2 = 17.75, T_ON = 18.6, T_PAIR = 21.2, T_PSCORE = 22.6, T_SILVER = 28;
+var T_KIND = 35.6, T_OWNER$2 = 36.8, T_OTICK = 39.4, T_KEY = 44.1, T_FRAME = 45, T_LINK$2 = [49.8, 53.2, 56.8];
+// ramp and the rest, between two of the stage's seconds
+function rs$3(s, a, b) { return ramp(s, at$3(a), at$3(b)); }
 var LAB_EDGE = [(WHITE[0] + BLUE[0]) / 2, (WHITE[1] + BLUE[1]) / 2, (WHITE[2] + BLUE[2]) / 2], SUR_EDGE = [(WHITE[0] + VIOLET[0]) / 2, (WHITE[1] + VIOLET[1]) / 2, (WHITE[2] + VIOLET[2]) / 2];
 
 function build$6() {
   var B = new Body(), k, col = thingColour();
   HERO$2 = addRow(B, PART$6.ROW, A$5, T_VITALS, 2, true);
   LAB = addRow(B, PART$6.ROW, A$5, T_LAB, 2, true); SUR = addRow(B, PART$6.ROW, A$5, T_SURVEY, 2, true);
-  // the raw copy that stays on the shelf, as Stage 2 left it, and three older rows behind it
+  // the raw copy that stays on the shelf, as Stage 2 left it: behind it the other patient's two records, and an older row at the back
   O_HERO = addRow(B, PART$6.ROW, A$5, T_VITALS, 1, true); O_LAB = addRow(B, PART$6.ROW, A$5, T_LAB, 1, true); O_SUR = addRow(B, PART$6.ROW, A$5, T_SURVEY, 1, true);
-  for (k = 0; k < 3; k++) OLD$1.push(addRow(B, PART$6.ROW, A$5, T_VITALS, 0, false));
+  for (k = 0; k < 3; k++) OLD$1.push(addRow(B, PART$6.ROW, A$5, k < 2 ? T_LAB : T_VITALS, k < 2 ? 1 : 0, false));
   for (k = 0; k < PLACES$1; k++) rail(B, PART$6.PROP, RAIL0$1 + k, SHELF$1[0] - 1.2, SHELF$1[0] + W + 1.2, SHELF$1[1] + DY$1 * k - 2.1, SHELF$1[2] + DZ$1 * k, BRONZE, 0.85);
   // a score beside each row: a fine upright track with a mark across it, and the score itself rising in plain white (software, a rule).
   // Drawn about the row's left edge; update() keeps each beside its row.
@@ -1024,14 +1066,24 @@ function build$6() {
     path(B, PART$6.PROP, q[1], [[M_X - 0.15, M_Y0, 0.25], [M_X - 0.15, M_Y1, 0.25]], 0.09, WHITE, 1.1, true);
     path(B, PART$6.PROP, q[1], [[M_X + 0.15, M_Y0, 0.25], [M_X + 0.15, M_Y1, 0.25]], 0.09, WHITE, 1.1, true);
   });
-  person(B, PART$6.PROP, STEWP, STEW[0], STEW[1], STEW[2], STEW_H, INK, 1.0);
-  [-0.11, 0, 0.11].forEach(function (dy) { path(B, PART$6.PROP, TICKP$1, [[TICK$1[0] - 1.2, TICK$1[1] + 0.08 + dy, TICK$1[2]], [TICK$1[0] - 0.38, TICK$1[1] - 0.82 + dy, TICK$1[2]], [TICK$1[0] + 1.35, TICK$1[1] + 1.12 + dy, TICK$1[2]]], 0.1, WHITE, 1.25, true); });
+  person(B, PART$6.PROP, STEWP$1, STEW$1[0], STEW$1[1], STEW$1[2], STEW_H, INK, 1.0);
+  [-0.11, 0, 0.11].forEach(function (dy) { path(B, PART$6.PROP, TICKP$2, [[TICK$2[0] - 1.2, TICK$2[1] + 0.08 + dy, TICK$2[2]], [TICK$2[0] - 0.38, TICK$2[1] - 0.82 + dy, TICK$2[2]], [TICK$2[0] + 1.35, TICK$2[1] + 1.12 + dy, TICK$2[2]]], 0.1, WHITE, 1.25, true); });
+  // the pair: two short plain rows, and one score beside the two of them, tall enough to stand by both. Drawn about the pair's left edge and middle.
+  for (k = 0; k < 2; k++) PAIR.push(addRow(B, PART$6.ROW, A$5, T_LAB, 1, false));
+  [-0.45, 0.45].forEach(function (dx) { path(B, PART$6.PROP, METER_P, [[M_X + dx, -3.6, 0.2], [M_X + dx, 3.6, 0.2]], 0.16, SLATE, 0.7); });
+  path(B, PART$6.PROP, METER_P, [[M_X - 1.0, lerp(-3.6, 3.6, M_MARK), 0.2], [M_X + 1.0, lerp(-3.6, 3.6, M_MARK), 0.2]], 0.12, WHITE, 0.95);
+  [-0.15, 0.15].forEach(function (dx) { path(B, PART$6.PROP, FILL_P, [[M_X + dx, -3.6, 0.25], [M_X + dx, 3.6, 0.25]], 0.09, WHITE, 1.1, true); });
+  // the data owner, the tick they put in the empty frame, the empty frame itself (the kind), and the ring round the visit's key cell
+  person(B, PART$6.PROP, OWNERP$2, OWNER$2[0], OWNER$2[1], OWNER$2[2], STEW_H, INK, 1.0);
+  [-0.11, 0, 0.11].forEach(function (dy) { tick$1(B, PART$6.PROP, OTICKP, OWNER$2[0], LINE_Y[0] + dy, LINE_Z + 0.5, 0.95, WHITE, 1.25, true); });
+  addThingFrame(B, PART$6.PROP, KIND, WJ$3, CELL_H, col);
+  rrect(B, PART$6.PROP, KEYP, cellAt(T_JOINED, KEY), 0, 0.35, CELL_W + 0.5, CELL_H + 0.7, 0.7, 0.14, WHITE, 1.15, true);
   // the visit's frame, round the whole joined row; and the three things, each a short row inside its own frame, with the link to it
   addThingFrame(B, PART$6.PROP, FRAME$2, WJ$3, CELL_H, col);
   for (k = 0; k < 3; k++) {
     THINGS.push(addRow(B, PART$6.ROW, A$5, T_LAB, 1, false));
     addThingFrame(B, PART$6.PROP, TFRAME0 + k, WT, CELL_H, col);
-    addLink(B, PART$6.LINK, k, 300, col, L$1);
+    addLink(B, PART$6.LINK, k, 300, col, L$2);
   }
   room(B, 'Act 3 film, Stage 3', N);
   B.dust(120, 300, DUSTC, PART$6.DUST);
@@ -1040,16 +1092,18 @@ function build$6() {
 function lines$6() {}
 
 function shelfAt(r, k) { A$5.at(r, SHELF$1[0], SHELF$1[1] + DY$1 * k, SHELF$1[2] + DZ$1 * k); }
-function mixc(a, b, t) { return [lerp(a[0], b[0], t), lerp(a[1], b[1], t), lerp(a[2], b[2], t)]; }
+// a short rise and fall round a moment, w seconds wide
+function bump(s, sec, w) { return Math.exp(-Math.pow((s - at$3(sec)) / (at$3(w) - at$3(0)), 2)); }
+function mixc$1(a, b, t) { return [lerp(a[0], b[0], t), lerp(a[1], b[1], t), lerp(a[2], b[2], t)]; }
 function update$6(s, time, dt, frame) {
-  var gx = goX(s), lift = ramp(s, T_LIFT, T_LIFT + 0.4), join = ramp(s, T_JOIN, T_JOIN + 0.3), wait = ramp(s, T_WAIT, T_WAIT + 0.15), on2 = ramp(s, T_ON + 0.08, T_ON + 0.3), up2 = ramp(s, T_ON, T_ON + 0.15), clear = wait * (1 - up2);
+  var gx = goX(s), lift = rs$3(s, T_LIFT, T_LIFT + 3.9), join = rs$3(s, T_JOIN, T_JOIN + 2.1), wait = rs$3(s, T_WAIT, T_WAIT + 1), on2 = rs$3(s, T_ON + 0.65, T_ON + 2.4), up2 = rs$3(s, T_ON, T_ON + 1.2), clear = wait * (1 - up2);
   var k, on, m, t, fr, tl, tx0, top = frameTop(), TAB_X0 = tabX(WJ$3);
   // the shelf, and the raw copy that stays on it: quieter once the copies have left, then dark once it is behind
-  on = (1 - 0.7 * ramp(s, 0.35, 0.8)) * (1 - ramp(s, 1.4, 1.9));
+  on = (1 - 0.7 * rs$3(s, 6.9, 11)) * (1 - rs$3(s, 15.2, 19.4));
   for (k = 0; k < PLACES$1; k++) P$6.lit[RAIL0$1 + k] = on * (1 - 0.11 * k);
   shelfAt(O_HERO, 0); shelfAt(O_LAB, 1); shelfAt(O_SUR, 2);
   A$5.lit[O_HERO] = A$5.lit[O_LAB] = A$5.lit[O_SUR] = 0.62 * on; A$5.edge(O_LAB, LAB_EDGE); A$5.edge(O_SUR, SUR_EDGE);
-  for (k = 0; k < OLD$1.length; k++) { shelfAt(OLD$1[k], k + 3); A$5.lit[OLD$1[k]] = on * (0.85 - 0.1 * k); A$5.edge(OLD$1[k], BRONZE); }
+  for (k = 0; k < OLD$1.length; k++) { shelfAt(OLD$1[k], k + 3); A$5.lit[OLD$1[k]] = on * (0.85 - 0.1 * k); A$5.edge(OLD$1[k], k < 2 ? INK : BRONZE); }
 
   // the copies lift off the shelf onto their lines and travel right; the lab and survey rows move along under the far end of ours
   A$5.at(HERO$2, gx, lerp(SHELF$1[1], LINE_Y[0], lift), lerp(SHELF$1[2], LINE_Z, lift));
@@ -1057,46 +1111,66 @@ function update$6(s, time, dt, frame) {
   // the survey row waits, lifted clear, until the steward decides; then it rises into line and slides on
   A$5.at(SUR, gx + lerp(X_WAIT * lift, X_SUR, on2), lerp(lerp(SHELF$1[1] + DY$1 * 2, LINE_Y[2], lift) - 1.2 * clear, LINE_Y[0], up2), lerp(SHELF$1[2] + DZ$1 * 2, LINE_Z, lift) + 3 * clear);
   A$5.lit[HERO$2] = A$5.lit[LAB] = 1; A$5.lit[SUR] = 1 + 1.4 * wait * (1 - wait);
-  A$5.fresh[HERO$2] = A$5.fresh[LAB] = A$5.fresh[SUR] = 0.7 * ramp(s, T_LIFT, T_LIFT + 0.15) * (1 - ramp(s, T_LIFT + 0.3, T_LIFT + 0.7));
-  A$5.edge(HERO$2, WHITE); A$5.edge(LAB, LAB_EDGE); A$5.edge(SUR, mixc(SUR_EDGE, ORANGE, clear));
+  A$5.fresh[HERO$2] = A$5.fresh[LAB] = A$5.fresh[SUR] = 0.7 * rs$3(s, T_LIFT, T_LIFT + 1.5) * (1 - rs$3(s, T_LIFT + 2.9, T_LIFT + 6.6));
+  A$5.edge(HERO$2, WHITE); A$5.edge(LAB, LAB_EDGE); A$5.edge(SUR, mixc$1(SUR_EDGE, ORANGE, clear));
 
   // the scores: each rises beside its row. The lab row's passes its mark; the survey row's stops short of it.
-  m = ramp(s, T_SCORE, T_SCORE + 0.1);
-  P$6.lit[METER_L] = P$6.lit[FILL_L] = m * (1 - ramp(s, T_JOIN + 0.15, T_JOIN + 0.3)); P$6.rev[FILL_L] = 0.92 * ramp(s, T_SCORE + 0.05, T_SCORE + 0.25);
-  P$6.lit[METER_S] = P$6.lit[FILL_S] = m * (1 - ramp(s, T_ON, T_ON + 0.12)); P$6.rev[FILL_S] = 0.5 * ramp(s, T_SCORE + 0.08, T_SCORE + 0.25);
+  m = rs$3(s, T_SCORE, T_SCORE + 0.7);
+  P$6.lit[METER_L] = P$6.lit[FILL_L] = m * (1 - rs$3(s, T_JOIN + 1.05, T_JOIN + 2.1)); P$6.rev[FILL_L] = 0.92 * rs$3(s, T_SCORE + 0.35, T_SCORE + 1.75);
+  P$6.lit[METER_S] = P$6.lit[FILL_S] = m * (1 - rs$3(s, T_ON, T_ON + 1)); P$6.rev[FILL_S] = 0.5 * rs$3(s, T_SCORE + 0.55, T_SCORE + 1.75);
   P$6.dx[METER_L] = P$6.dx[FILL_L] = A$5.x[LAB]; P$6.dy[METER_L] = P$6.dy[FILL_L] = A$5.y[LAB]; P$6.dz[METER_L] = P$6.dz[FILL_L] = A$5.z[LAB];
   P$6.dx[METER_S] = P$6.dx[FILL_S] = A$5.x[SUR]; P$6.dy[METER_S] = P$6.dy[FILL_S] = A$5.y[SUR]; P$6.dz[METER_S] = P$6.dz[FILL_S] = A$5.z[SUR];
 
-  // the data steward lights once the camera has them in the picture; the tick is drawn; both step back once the row has moved on
-  on = 1 - 0.8 * ramp(s, 2.3, 2.6);
-  P$6.lit[STEWP] = ramp(s, T_STEW, T_STEW + 0.1) * on * (0.9 + 0.35 * ramp(s, T_TICK$1, T_TICK$1 + 0.06));
-  P$6.rev[TICKP$1] = ramp(s, T_TICK$1, T_TICK$1 + 0.06);
+  // the data steward lights once the camera has them in the picture; the tick is drawn; the tick is gone, and the steward steps back, before the pair passes: nobody ticks that one
+  on = 1 - 0.8 * rs$3(s, 21, 22.6);
+  P$6.lit[STEWP$1] = rs$3(s, T_STEW$1, T_STEW$1 + 0.8) * on * (1 - rs$3(s, 25, 27)) * (0.9 + 0.35 * rs$3(s, T_TICK$2, T_TICK$2 + 0.5));
+  P$6.rev[TICKP$2] = rs$3(s, T_TICK$2, T_TICK$2 + 0.5);
   // dark until it starts to draw (a drawn-on line's first point has ph 0, so rev 0 alone would leave one point lit)
-  P$6.lit[TICKP$1] = ramp(s, T_TICK$1 - 0.02, T_TICK$1) * on * (1.15 + 2.2 * Math.exp(-Math.pow((s - T_TICK$1 - 0.06) / 0.06, 2)));
+  P$6.lit[TICKP$2] = rs$3(s, T_TICK$2 - 0.16, T_TICK$2) * (1 - rs$3(s, 20.9, 22)) * (1.15 + 2.2 * bump(s, T_TICK$2 + 0.5, 0.5));
+
+  // the pair nobody joins: they come up below our row and pass it, their score stops well short of its mark, and they go on as they were
+  on = rs$3(s, T_PAIR, T_PAIR + 0.9) * (1 - 0.45 * rs$3(s, 27.4, 28.6)) * (1 - rs$3(s, 32.6, 34.2)); t = pairX(s);
+  for (k = 0; k < 2; k++) { A$5.at(PAIR[k], t, PAIR_Y[k], LINE_Z); A$5.lit[PAIR[k]] = 1.1 * on; A$5.edge(PAIR[k], INK); }
+  P$6.lit[METER_P] = P$6.lit[FILL_P] = on * rs$3(s, T_PSCORE - 0.4, T_PSCORE) * (1 - rs$3(s, 27, 28)); P$6.rev[FILL_P] = 0.3 * rs$3(s, T_PSCORE, T_PSCORE + 1.3);
+  P$6.dx[METER_P] = P$6.dx[FILL_P] = t; P$6.dy[METER_P] = P$6.dy[FILL_P] = (PAIR_Y[0] + PAIR_Y[1]) / 2; P$6.dz[METER_P] = P$6.dz[FILL_P] = LINE_Z;
 
   // silver: from left to right the row brightens and its cells fill with light
-  [[HERO$2, WHITE, 0], [LAB, LAB_EDGE, 0.1], [SUR, SUR_EDGE, 0.16]].forEach(function (q) {
-    t = ramp(s, T_SILVER + q[2], T_SILVER + q[2] + 0.18);
-    if (t > 0) { A$5.edge(q[0], mixc(q[1], SILVER, t)); A$5.lit[q[0]] = 1 + 1.3 * t * (1 - ramp(s, T_SILVER + q[2] + 0.18, T_SILVER + q[2] + 0.45)); }
+  [[HERO$2, WHITE, 0], [LAB, LAB_EDGE, 0.9], [SUR, SUR_EDGE, 1.4]].forEach(function (q) {
+    t = rs$3(s, T_SILVER + q[2], T_SILVER + q[2] + 1.6);
+    if (t > 0) { A$5.edge(q[0], mixc$1(q[1], SILVER, t)); A$5.lit[q[0]] = 1 + 1.3 * t * (1 - rs$3(s, T_SILVER + q[2] + 1.6, T_SILVER + q[2] + 3.8)); }
     A$5.fill[q[0]] = 1 + 2.2 * t;
   });
 
-  // the frame closes round the silver row, from its top left corner, and rides with it; a flash as it closes
-  fr = ramp(s, T_FRAME, T_FRAME + 0.25);
-  P$6.rev[FRAME$2] = fr; P$6.lit[FRAME$2] = ramp(s, T_FRAME - 0.02, T_FRAME + 0.02) * (1 + 0.2 * Math.exp(-Math.pow((s - T_FRAME - 0.27) / 0.07, 2)));   // a small flash: a bright one reads white
+  // the kind: the empty frame draws on, the data owner lights under it, and their tick lands in it. The tick is gone before the row slides in.
+  // Once the visit has its own frame the empty one is quieter, and it stays where it is.
+  P$6.rev[KIND] = rs$3(s, T_KIND, T_KIND + 1.9); P$6.lit[KIND] = rs$3(s, T_KIND - 0.16, T_KIND + 0.16) * (1 - 0.5 * rs$3(s, T_FRAME, T_FRAME + 1.5)) * (1 - rs$3(s, 54, 57));
+  P$6.dx[KIND] = KIND_X; P$6.dy[KIND] = LINE_Y[0]; P$6.dz[KIND] = LINE_Z - 0.8;
+  on = 1 - 0.8 * rs$3(s, 43.4, 45);
+  P$6.lit[OWNERP$2] = rs$3(s, T_OWNER$2, T_OWNER$2 + 0.8) * on * (0.9 + 0.35 * rs$3(s, T_OTICK, T_OTICK + 0.5)) * (1 - rs$3(s, 50, 53));
+  P$6.rev[OTICKP] = rs$3(s, T_OTICK, T_OTICK + 0.5); P$6.lit[OTICKP] = rs$3(s, T_OTICK - 0.16, T_OTICK) * (1 - rs$3(s, 40.4, 40.9)) * (1.15 + 2.2 * bump(s, T_OTICK + 0.5, 0.5));
+
+  // the key: one of the row's cells lights, ringed in white, and stays lit
+  t = rs$3(s, T_KEY, T_KEY + 0.7);
+  P$6.rev[KEYP] = t; P$6.lit[KEYP] = rs$3(s, T_KEY - 0.16, T_KEY) * (1 + 1.2 * bump(s, T_KEY + 0.7, 0.5)) * (1 - 0.35 * rs$3(s, 50, 52));
+  P$6.dx[KEYP] = gx; P$6.dy[KEYP] = A$5.y[HERO$2]; P$6.dz[KEYP] = A$5.z[HERO$2];
+  A$5.cellK[A$5.cell(HERO$2, KEY)] = 1 + 1.1 * t;
+
+  // the visit's own frame closes round it, from its top left corner, and rides with it; a flash as it closes
+  fr = rs$3(s, T_FRAME, T_FRAME + 1.9);
+  P$6.rev[FRAME$2] = fr; P$6.lit[FRAME$2] = rs$3(s, T_FRAME - 0.16, T_FRAME + 0.16) * (1 + 0.2 * bump(s, T_FRAME + 2.1, 0.55));   // a small flash: a bright one reads white
   P$6.dx[FRAME$2] = gx; P$6.dy[FRAME$2] = A$5.y[HERO$2]; P$6.dz[FRAME$2] = A$5.z[HERO$2];
 
   // the three things: each lights as the camera nears it, its frame draws on, and as the visit passes, its link draws down and stays.
   // Once passed, each dims a little and falls behind.
   for (k = 0; k < 3; k++) {
-    tl = T_LINK$1[k]; tx0 = TX[k] - WT / 2;
-    on = ramp(s, tl - 0.4, tl - 0.25) * (1 - 0.35 * ramp(s, tl + 0.35, tl + 0.6));
+    tl = T_LINK$2[k]; tx0 = TX[k] - WT / 2;
+    on = rs$3(s, tl - 3.3, tl - 2.1) * (1 - 0.35 * rs$3(s, tl + 3, tl + 5));
     A$5.at(THINGS[k], tx0, TY, LINE_Z); A$5.lit[THINGS[k]] = 0.9 * on; A$5.edge(THINGS[k], INK);
     P$6.dx[TFRAME0 + k] = tx0; P$6.dy[TFRAME0 + k] = TY; P$6.dz[TFRAME0 + k] = LINE_Z;
-    P$6.lit[TFRAME0 + k] = on; P$6.rev[TFRAME0 + k] = ramp(s, tl - 0.35, tl - 0.12);
-    L$1.ax[k] = gx + cellAt(T_JOINED, ANCHOR[k]); L$1.ay[k] = A$5.y[HERO$2] + top; L$1.az[k] = A$5.z[HERO$2] + 0.3;
-    L$1.bx[k] = TX[k]; L$1.by[k] = TY - top; L$1.bz[k] = LINE_Z + 0.3;
-    L$1.rev[k] = ramp(s, tl, tl + 0.14); L$1.lit[k] = ramp(s, tl - 0.01, tl + 0.01) * (1 - 0.15 * ramp(s, tl + 0.35, tl + 0.6));   // a link's lit points stay as far apart as the frame's (thing.js)
+    P$6.lit[TFRAME0 + k] = on; P$6.rev[TFRAME0 + k] = rs$3(s, tl - 2.9, tl - 1);
+    L$2.ax[k] = gx + cellAt(T_JOINED, ANCHOR[k]); L$2.ay[k] = A$5.y[HERO$2] + top; L$2.az[k] = A$5.z[HERO$2] + 0.3;
+    L$2.bx[k] = TX[k]; L$2.by[k] = TY - top; L$2.bz[k] = LINE_Z + 0.3;
+    L$2.rev[k] = rs$3(s, tl, tl + 1.2); L$2.lit[k] = rs$3(s, tl - 0.08, tl + 0.08) * (1 - 0.15 * rs$3(s, tl + 3, tl + 5));   // a link's lit points stay as far apart as the frame's (thing.js)
   }
 
   // the boxes the on-screen check reads: the visit's tab (TAB_X0 from the frame's left edge), and each thing with its frame and tab
@@ -1105,22 +1179,25 @@ function update$6(s, time, dt, frame) {
 
   // the labels' boxes
   box(SCORE_EXT, gx + X_WAIT + M_X - 1.1, LINE_Y[2] - 1.2 * clear + M_Y0 - 0.2, LINE_Z, gx + X_WAIT + M_X + 1.1, LINE_Y[1] + M_Y1 + 0.2, LINE_Z + 0.4);
+  box(PAIR_EXT, pairX(s) + M_X - 1.1, PAIR_Y[1] - 1.5, LINE_Z, pairX(s) + PAIR_W, PAIR_Y[0] + 1.5, LINE_Z + 0.3);
   box(SILVER_EXT, gx, A$5.y[HERO$2] - 1.4, LINE_Z - 1, gx + WJ$3, A$5.y[HERO$2] + 1.4, LINE_Z);
   box(THING_EXT, gx - PAD, A$5.y[HERO$2] - top, LINE_Z, gx + WJ$3 + PAD, A$5.y[HERO$2] + top + TAB_H, LINE_Z + 0.3);
   // the first link, from the visit to the patient: the label for the links sits over it (the box must stay in the picture while the camera passes)
-  box(LINKS_EXT, Math.min(L$1.ax[0], TX[0] - WT / 2) - PAD, A$5.y[HERO$2] + top, LINE_Z, Math.max(L$1.ax[0], TX[0] + WT / 2) + PAD, TY + top + TAB_H, LINE_Z + 0.3);
+  box(LINKS_EXT, Math.min(L$2.ax[0], TX[0] - WT / 2) - PAD, A$5.y[HERO$2] + top, LINE_Z, Math.max(L$2.ax[0], TX[0] + WT / 2) + PAD, TY + top + TAB_H, LINE_Z + 0.3);
   // the map: the three things and the links down to the visit (from the first thing's left edge, so the bracket stays in the picture)
   box(MAP_EXT, TX[0] - WT / 2 - PAD, A$5.y[HERO$2] - top, LINE_Z, Math.max(TX[2] + WT / 2, gx + WJ$3) + PAD, TY + top + TAB_H, LINE_Z + 0.3);
 }
 function evaluate$6(i, time, out) {
   var p = body$c.part[i];
-  if (p === PART$6.DUST) dustPoint(body$c, i, time, out); else if (p === PART$6.ROW) evalRow(body$c, i, time, out, A$5); else if (p === PART$6.LINK) evalLink(body$c, i, time, out, L$1); else evalProp(body$c, i, time, out, P$6);
+  if (p === PART$6.DUST) dustPoint(body$c, i, time, out); else if (p === PART$6.ROW) evalRow(body$c, i, time, out, A$5); else if (p === PART$6.LINK) evalLink(body$c, i, time, out, L$2); else evalProp(body$c, i, time, out, P$6);
 }
 
 var body$d = /*#__PURE__*/Object.freeze({
 __proto__: null,
 LINKS_EXT: LINKS_EXT,
 MAP_EXT: MAP_EXT,
+OWNER_EXT: OWNER_EXT$2,
+PAIR_EXT: PAIR_EXT,
 SCORE_EXT: SCORE_EXT,
 SILVER_EXT: SILVER_EXT,
 STEW_AT: STEW_AT,
@@ -1135,18 +1212,20 @@ update: update$6
 });
 
 // Stage 3's labels (the Act 3 film): where each one sits and when it is up. Words are in words.js, under the same id (written from words.mjs).
-// One label at a time, each tied to the thing it names; all but the steward's ride with what they name.
+// One label at a time, each tied to the thing it names; all but the steward's and the owner's ride with what they name.
 
-function over$4(e) { return function () { return [(e[0] + e[3]) / 2, e[4], e[5]]; }; }
+function over$5(e) { return function () { return [(e[0] + e[3]) / 2, e[4], e[5]]; }; }
 function leftOf$1(e) { return function () { return [e[0], (e[1] + e[4]) / 2, e[5]]; }; }
 function rightOf$3(e) { return function () { return [e[3], (e[1] + e[4]) / 2, e[5]]; }; }
 var labels$6 = [
-  { id: 'software-scores-each-pair', step: 0, at: leftOf$1(SCORE_EXT), ent: FADE, link: BRACKET, ext: SCORE_EXT, side: 'l', short: true, sw: [0.70, 1.45], sfix: true, seed: 3301 },
-  { id: 'the-data-steward-decides', step: 1, at: rightOf$3(STEW_EXT), ent: FADE, link: BRACKET, ext: STEW_EXT, side: 'r', short: true, sw: [1.55, 2.10], sfix: true, seed: 3302 },
-  { id: 'silver-clean-and-matched', step: 2, at: over$4(SILVER_EXT), ent: FADE, link: BRACKET, ext: SILVER_EXT, side: 't', short: true, sw: [2.35, 3.00], sfix: true, seed: 3303 },
-  { id: 'the-row-becomes-a-thing', step: 3, at: over$4(THING_EXT), ent: FADE, link: BRACKET, ext: THING_EXT, side: 't', short: true, sw: [3.05, 3.65], sfix: true, seed: 3304 },
-  { id: 'linked-to-what-it-touches', step: 3, at: over$4(LINKS_EXT), ent: FADE, link: BRACKET, ext: LINKS_EXT, side: 't', short: true, sw: [3.70, 4.35], sfix: true, seed: 3305 },
-  { id: 'this-map-is-the-ontology', step: 4, at: over$4(MAP_EXT), ent: FADE, link: BRACKET, ext: MAP_EXT, side: 't', short: true, sw: [4.40, 4.98], sfix: true, seed: 3306 }
+  { id: 'software-scores-each-pair', step: 0, at: leftOf$1(SCORE_EXT), ent: FADE, link: BRACKET, ext: SCORE_EXT, side: 'l', short: true, sw: [at$3(10.35), at$3(15.55)], sfix: true, seed: 3301 },
+  { id: 'the-data-steward-decides', step: 1, at: rightOf$3(STEW_EXT), ent: FADE, link: BRACKET, ext: STEW_EXT, side: 'r', short: true, sw: [at$3(16.55), at$3(21.05)], sfix: true, seed: 3302 },
+  { id: 'one-pair-slips-through', step: 2, at: rightOf$3(PAIR_EXT), ent: FADE, link: BRACKET, ext: PAIR_EXT, side: 'r', short: true, sw: [at$3(22.5), at$3(27.15)], sfix: true, seed: 3307 },
+  { id: 'silver-clean-and-matched', step: 2, at: over$5(SILVER_EXT), ent: FADE, link: BRACKET, ext: SILVER_EXT, side: 't', short: true, sw: [at$3(29.2), at$3(34.2)], sfix: true, seed: 3303 },
+  { id: 'people-choose-the-things', step: 3, at: rightOf$3(OWNER_EXT$2), ent: FADE, link: BRACKET, ext: OWNER_EXT$2, side: 'r', short: true, sw: [at$3(37.9), at$3(43.4)], sfix: true, seed: 3308 },
+  { id: 'the-row-becomes-a-thing', step: 3, at: over$5(THING_EXT), ent: FADE, link: BRACKET, ext: THING_EXT, side: 't', short: true, sw: [at$3(43.9), at$3(49.1)], sfix: true, seed: 3304 },
+  { id: 'linked-to-what-it-touches', step: 3, at: over$5(LINKS_EXT), ent: FADE, link: BRACKET, ext: LINKS_EXT, side: 't', short: true, sw: [at$3(49.6), at$3(55.5)], sfix: true, seed: 3305 },
+  { id: 'this-map-is-the-ontology', step: 4, at: over$5(MAP_EXT), ent: FADE, link: BRACKET, ext: MAP_EXT, side: 't', short: true, sw: [at$3(56), at$3(61.8)], sfix: true, seed: 3306 }
 ];
 
 // Stage 3, Processing (the Act 3 film). Puts the stage's four files together into the one shape the journey reads.
@@ -1163,35 +1242,45 @@ var words$5 = {
   name: 'Storage',
   parts: [
     { tag: 'Stage 4 of 8', title: 'Storage',
-      lede: 'The visit is stored with its row. Every thing in an ontology points back to data in storage.',
+      lede: 'The visit is stored with its row. Every other visit takes the same shape, because the ontology describes each kind once, not row by row.',
       cards: [
         { h: 'Bound to its stored row', p: 'every thing points back to stored data.' },
-        { h: 'Bound to its stored row', p: 'every thing points back to stored data.' },
-        { h: 'Bound to its stored row', p: 'every thing points back to stored data.' },
-        { h: 'Bound to its stored row', p: 'every thing points back to stored data.' },
+        { h: 'Described once, used by all', p: 'thousands of visits, one shape.' },
+        { h: 'Described once, used by all', p: 'thousands of visits, one shape.' },
+        { h: 'Described once, used by all', p: 'thousands of visits, one shape.' },
         { h: 'Management', p: 'Rules are set on the visit.' }
       ] }
   ],
   labels: {
-    'bound-to-its-stored-row': { t: 'Bound to its stored row', s: 'every thing points back to stored data' }
+    'bound-to-its-stored-row': { t: 'Bound to its stored row', s: 'every thing points back to stored data' },
+    'described-once-used-by-all': { t: 'Described once, used by all', s: 'thousands of visits, one shape' }
   }
 };
 
 // This stage's camera.js is not in the page: its choreography is in the baked route.
 var camera$5 = null;
 
-// Stage 4, Storage (the Act 3 film), a short pass (14 s). One shot, left to right and in (the approved design's Stage 4 row):
+// Stage 4's clock (the Act 3 film): 2.5 s to arrive, then a steady 17.5 s, 20 in all (2026-12-28, the four gaps; was 14 s).
+// Because it runs steadily, everything here is timed in the stage's own seconds: at(10) is the place the stage has reached at 10 s
+// (from the arrival on; before it the clock runs faster, so the approach is timed in places).
+var ARRIVE$2 = 2.5, TOTAL$2 = 20;
+var CLOCK$2 = [[0, -1], [ARRIVE$2, 0], [TOTAL$2, 5]];
+function at$2(sec) { return (sec - ARRIVE$2) * 5 / (TOTAL$2 - ARRIVE$2); }
+
+// Stage 4, Storage (the Act 3 film), a short pass (20 s; clock.js). One shot, left to right and in (the approved design's Stage 4 row):
 // the Silver shelf, a stack of plain rows; our framed visit comes down and settles onto its front place, the only framed row on it.
-// What can be seen, and its label: the visit on its stored row ("Bound to its stored row"). The shelf and its rows are Silver, named in Stage 3.
+// Then violet frames close round the rows behind it, one after another up the shelf: every other visit takes the same shape, described once.
+// What can be seen, and its label: the visit on its stored row ("Bound to its stored row"), then the shelf ("Described once, used by all"). The shelf and its rows are Silver, named in Stage 3.
 // The design keeps one object: the visit IS the row in its frame, so it is the row itself that is stored (no second copy is drawn).
 
 var PART$5 = { DUST: 0, ROW: 1, PROP: 2 };
-var A$4 = new Cast(8), P$5 = new Props(10), body$a = null, HERO$1, OLD = [];
+var A$4 = new Cast(8), P$5 = new Props(16), body$a = null, HERO$1, OLD = [];
 var WJ$2 = rowWidth(T_JOINED);
-var SHELF = [20, 0, 0], DY = 2.8, DZ = -8, PLACES = 5;     // the Silver shelf: its front place, and the step from one place back to the next
+var SHELF = [20, 0, 0], DY = 4.6, DZ = -8, PLACES = 7;     // the Silver shelf: its front place, and the step from one place back to the next
 var FROM = [20, 12, 10];                                     // where the visit comes down from
-var RAIL0 = 0, FRAME$1 = 6;                                    // props
-var T_DOWN = 0.2, T_SET = 1.9;                               // the visit comes down, and is set in its place
+var RAIL0 = 0, FRAME$1 = 7, FR0$1 = 8;                                    // props (FR0 on: the frames of the visits behind)
+var T_DOWN = 3.2, T_SET = 6.7, T_FRAMES = 12.1, F_STEP = 0.32, F_DRAW = 1.2;   // the stage's seconds: the visit comes down; is set in its place; the frames behind close, one after another
+function rs$2(s, a, b) { return ramp(s, at$2(a), at$2(b)); }
 var SILVER_DIM = [SILVER[0] * 0.62, SILVER[1] * 0.62, SILVER[2] * 0.62];
 var VISIT_EXT = [0, 0, 0, 1, 1, 1];                   // the visit on its place (labels.js); kept up to date every frame
 
@@ -1201,6 +1290,7 @@ function build$5() {
   for (k = 1; k < PLACES; k++) OLD.push(addRow(B, PART$5.ROW, A$4, T_JOINED, 0, false));   // plain stored rows on the places behind
   for (k = 0; k < PLACES; k++) rail(B, PART$5.PROP, RAIL0 + k, SHELF[0] - 1.2, SHELF[0] + WJ$2 + 1.2, SHELF[1] + DY * k - 2.1, SHELF[2] + DZ * k, SILVER_DIM, 0.85);
   addThingFrame(B, PART$5.PROP, FRAME$1, WJ$2, CELL_H, thingColour());
+  for (k = 0; k < PLACES - 1; k++) addThingFrame(B, PART$5.PROP, FR0$1 + k, WJ$2, CELL_H, thingColour());
   room(B, 'Act 3 film, Stage 4', N);
   B.dust(110, 250, DUSTC, PART$5.DUST);
   body$a = B; return B;
@@ -1208,14 +1298,20 @@ function build$5() {
 function lines$5() {}
 
 function update$5(s, time, dt, frame) {
-  var t = ramp(s, T_DOWN, T_SET), set = ramp(s, T_SET - 0.15, T_SET + 0.1), k, on, top = frameTop();
+  var t = rs$2(s, T_DOWN, T_SET), set = rs$2(s, T_SET - 0.35, T_SET + 0.25), t0, k, on, top = frameTop();
   // the shelf and its plain rows: lit from the start, quieter further back
   on = ramp(s, -0.6, 0);
-  for (k = 0; k < PLACES; k++) P$5.lit[RAIL0 + k] = on * (0.95 - 0.12 * k);
-  for (k = 0; k < OLD.length; k++) { A$4.at(OLD[k], SHELF[0], SHELF[1] + DY * (k + 1), SHELF[2] + DZ * (k + 1)); A$4.lit[OLD[k]] = on * (0.8 - 0.12 * k); A$4.edge(OLD[k], SILVER_DIM); }
+  for (k = 0; k < PLACES; k++) P$5.lit[RAIL0 + k] = on * (0.95 - 0.1 * k);
+  for (k = 0; k < OLD.length; k++) { A$4.at(OLD[k], SHELF[0], SHELF[1] + DY * (k + 1), SHELF[2] + DZ * (k + 1)); A$4.edge(OLD[k], SILVER_DIM);
+    // its frame, the same shape as ours, closes round it in its turn; the row brightens a little as it becomes a visit
+    t0 = T_FRAMES + F_STEP * k;
+    A$4.lit[OLD[k]] = on * (0.8 - 0.09 * k) * (1 + 0.25 * rs$2(s, t0 + 0.6, t0 + F_DRAW));
+    P$5.rev[FR0$1 + k] = rs$2(s, t0, t0 + F_DRAW); P$5.lit[FR0$1 + k] = rs$2(s, t0 - 0.1, t0) * (0.85 - 0.08 * k);
+    P$5.dx[FR0$1 + k] = A$4.x[OLD[k]]; P$5.dy[FR0$1 + k] = A$4.y[OLD[k]]; P$5.dz[FR0$1 + k] = A$4.z[OLD[k]];
+  }
   // the visit comes down onto the front place and settles; a small brightening as it is set
   A$4.at(HERO$1, lerp(FROM[0], SHELF[0], t), lerp(FROM[1], SHELF[1], t), lerp(FROM[2], SHELF[2], t));
-  A$4.lit[HERO$1] = 1 + 0.25 * Math.exp(-Math.pow((s - T_SET) / 0.1, 2)); A$4.edge(HERO$1, SILVER); A$4.fill[HERO$1] = 3.2;
+  A$4.lit[HERO$1] = 1 + 0.25 * Math.exp(-Math.pow((s - at$2(T_SET)) / 0.1, 2)); A$4.edge(HERO$1, SILVER); A$4.fill[HERO$1] = 3.2;
   // its frame rides with it, closed (it became a thing in Stage 3)
   P$5.lit[FRAME$1] = 1; P$5.rev[FRAME$1] = 1; P$5.dx[FRAME$1] = A$4.x[HERO$1]; P$5.dy[FRAME$1] = A$4.y[HERO$1]; P$5.dz[FRAME$1] = A$4.z[HERO$1];
   P$5.lit[RAIL0] = Math.max(P$5.lit[RAIL0], 0.95 * set);
@@ -1235,12 +1331,13 @@ lines: lines$5,
 update: update$5
 });
 
-// Stage 4's label (the Act 3 film): where it sits and when it is up. Words are in words.js, under the same id (written from words.mjs).
+// Stage 4's labels (the Act 3 film): where each sits and when it is up, one at a time (the stage's seconds; clock.js). Words are in words.js, under the same id (written from words.mjs).
 
 // under the visit: above it are the shelf's other rows, and words over them would be cluttered
-function under$2(e) { return function () { return [(e[0] + e[3]) / 2, e[1], e[5]]; }; }
+function under$1(e) { return function () { return [(e[0] + e[3]) / 2, e[1], e[5]]; }; }
 var labels$5 = [
-  { id: 'bound-to-its-stored-row', step: 2, at: under$2(VISIT_EXT), ent: FADE, link: BRACKET, ext: VISIT_EXT, side: 'b', short: true, sw: [2.0, 4.6], sfix: true, seed: 3401 }
+  { id: 'bound-to-its-stored-row', step: 2, at: under$1(VISIT_EXT), ent: FADE, link: BRACKET, ext: VISIT_EXT, side: 'b', short: true, sw: [at$2(7), at$2(12)], sfix: true, seed: 3401 },
+  { id: 'described-once-used-by-all', step: 4, at: under$1(VISIT_EXT), ent: FADE, link: BRACKET, ext: VISIT_EXT, side: 'b', short: true, sw: [at$2(14.9), at$2(19.8)], sfix: true, seed: 3402 }
 ];
 
 // Stage 4, Storage (the Act 3 film). Puts the stage's four files together into the one shape the journey reads.
@@ -1331,20 +1428,20 @@ var A$3 = new Cast(2), P$4 = new Props(8), D$2 = new Drafts(4), body$8 = null, H
 var WJ$1 = rowWidth(T_JOINED);
 var VX$1 = 20, VY$1 = 4, VZ = 4;                                            // the visit: its left edge, middle height, depth
 var RULE_X1 = cellAt(T_JOINED, 4) + CELL_W / 2 + 0.5, RULE_X0 = -0.5;   // the rule-frame: round the five sensitive cells (0 to 4)
-var OWNER = [50, -9, VZ], TICK = [44, -5, VZ], PERSON_H = 8;            // the data owner and the tick
+var OWNER$1 = [50, -9, VZ], TICK$1 = [44, -5, VZ], PERSON_H = 8;            // the data owner and the tick
 var ANALYST = [66, -9, VZ], RING$1 = [58, -4.5, VZ], RING_R$2 = 2.2;        // the analyst, and the AI ring beside them
 var NOTE_UP = [60, 0.1, VZ + 1], NOTE_TO = [80, 0.1, VZ + 2];          // the note rises out of the ring, then goes out to the right, between the
                                                                         // visit's frame (bottom at y 1.7) and the analyst's head (top at y -1)
-var FRAME = 0, RULE = 1, OWNERP = 2, TICKP = 3, ANALYSTP = 4;           // props
+var FRAME = 0, RULE = 1, OWNERP$1 = 2, TICKP$1 = 3, ANALYSTP = 4;           // props
 var RINGD$2 = 0, NOTED = 1;                                               // drafts
 // the boxes the labels are tied to (labels.js); the note's moves with it
 var RULE_EXT = [VX$1 + RULE_X0, VY$1 - CELL_H / 2 - 0.6, VZ, VX$1 + RULE_X1, VY$1 + CELL_H / 2 + 0.6, VZ + 0.4];
-var OWNER_EXT = [TICK[0] - 1.6, OWNER[1], VZ - 0.3, OWNER[0] + PERSON_H * 0.36, OWNER[1] + PERSON_H, VZ + 0.3];
+var OWNER_EXT$1 = [TICK$1[0] - 1.6, OWNER$1[1], VZ - 0.3, OWNER$1[0] + PERSON_H * 0.36, OWNER$1[1] + PERSON_H, VZ + 0.3];
 var AI_EXT = [RING$1[0] - RING_R$2 - 0.4, ANALYST[1], VZ - 0.3, ANALYST[0] + PERSON_H * 0.36, ANALYST[1] + PERSON_H, VZ + 0.3];
 var NOTE_EXT = [0, 0, 0, 1, 1, 1];
 
 // ---- when things happen (places)
-var T_RULE = 0.1, T_OWNER = 1.4, T_TICK = 1.7, T_AI = 2.7, T_DARK = 3.0, T_NOTE = 4.0;
+var T_RULE = 0.1, T_OWNER$1 = 1.4, T_TICK$1 = 1.7, T_AI = 2.7, T_DARK = 3.0, T_NOTE = 4.0;
 
 function build$4() {
   var B = new Body(), pts = [], i, a;
@@ -1352,8 +1449,8 @@ function build$4() {
   addThingFrame(B, PART$4.PROP, FRAME, WJ$1, CELL_H, thingColour());
   // the rule-frame: plain white, drawn round from its top right corner
   rrect(B, PART$4.PROP, RULE, (RULE_X0 + RULE_X1) / 2, 0, 0.45, RULE_X1 - RULE_X0, CELL_H + 1.2, 0.7, 0.16, WHITE, 1.05, true);
-  person(B, PART$4.PROP, OWNERP, OWNER[0], OWNER[1], OWNER[2], PERSON_H, INK, 1.0);
-  [-0.11, 0, 0.11].forEach(function (dy) { path(B, PART$4.PROP, TICKP, [[TICK[0] - 1.2, TICK[1] + 0.08 + dy, TICK[2]], [TICK[0] - 0.38, TICK[1] - 0.82 + dy, TICK[2]], [TICK[0] + 1.35, TICK[1] + 1.12 + dy, TICK[2]]], 0.1, WHITE, 1.25, true); });
+  person(B, PART$4.PROP, OWNERP$1, OWNER$1[0], OWNER$1[1], OWNER$1[2], PERSON_H, INK, 1.0);
+  [-0.11, 0, 0.11].forEach(function (dy) { path(B, PART$4.PROP, TICKP$1, [[TICK$1[0] - 1.2, TICK$1[1] + 0.08 + dy, TICK$1[2]], [TICK$1[0] - 0.38, TICK$1[1] - 0.82 + dy, TICK$1[2]], [TICK$1[0] + 1.35, TICK$1[1] + 1.12 + dy, TICK$1[2]]], 0.1, WHITE, 1.25, true); });
   person(B, PART$4.PROP, ANALYSTP, ANALYST[0], ANALYST[1], ANALYST[2], PERSON_H, INK, 1.0);
   // the AI ring (dashed yellow-green, drawn about its own middle), and the note it writes (a small dashed card, drawn about its own middle)
   for (i = 0; i <= 48; i++) { a = i / 48 * Math.PI * 2 + Math.PI / 2; pts.push([Math.cos(a) * RING_R$2, Math.sin(a) * RING_R$2, 0.3]); }
@@ -1375,8 +1472,8 @@ function update$4(s, time, dt, frame) {
   P$4.rev[RULE] = ramp(s, T_RULE, T_RULE + 0.6); P$4.lit[RULE] = ramp(s, T_RULE - 0.02, T_RULE) * (1.05 + 0.15 * Math.exp(-Math.pow((s - T_RULE - 0.62) / 0.08, 2)));
   // the data owner lights once the camera has them in the picture; the tick is drawn; both step back once the shot moves on
   on = 1 - 0.7 * ramp(s, 2.6, 2.9);
-  P$4.lit[OWNERP] = ramp(s, T_OWNER, T_OWNER + 0.1) * on * (0.9 + 0.35 * ramp(s, T_TICK, T_TICK + 0.06));
-  P$4.rev[TICKP] = ramp(s, T_TICK, T_TICK + 0.06); P$4.lit[TICKP] = ramp(s, T_TICK - 0.02, T_TICK) * on * (1.15 + 1.2 * Math.exp(-Math.pow((s - T_TICK - 0.06) / 0.06, 2)));
+  P$4.lit[OWNERP$1] = ramp(s, T_OWNER$1, T_OWNER$1 + 0.1) * on * (0.9 + 0.35 * ramp(s, T_TICK$1, T_TICK$1 + 0.06));
+  P$4.rev[TICKP$1] = ramp(s, T_TICK$1, T_TICK$1 + 0.06); P$4.lit[TICKP$1] = ramp(s, T_TICK$1 - 0.02, T_TICK$1) * on * (1.15 + 1.2 * Math.exp(-Math.pow((s - T_TICK$1 - 0.06) / 0.06, 2)));
   // the analyst and the AI ring beside them
   on = ramp(s, T_AI, T_AI + 0.12);
   P$4.lit[ANALYSTP] = on;
@@ -1399,7 +1496,7 @@ var body$9 = /*#__PURE__*/Object.freeze({
 __proto__: null,
 AI_EXT: AI_EXT,
 NOTE_EXT: NOTE_EXT,
-OWNER_EXT: OWNER_EXT,
+OWNER_EXT: OWNER_EXT$1,
 RULE_EXT: RULE_EXT,
 build: build$4,
 evaluate: evaluate$4,
@@ -1410,14 +1507,14 @@ update: update$4
 // Stage 5's labels (the Act 3 film): where each one sits and when it is up. Words are in words.js, under the same id (written from words.mjs).
 // One label at a time, each tied to the thing it names; the last rides with the note.
 
-function over$3(e) { return function () { return [(e[0] + e[3]) / 2, e[4], e[5]]; }; }
-function under$1(e) { return function () { return [(e[0] + e[3]) / 2, e[1], e[5]]; }; }
+function over$4(e) { return function () { return [(e[0] + e[3]) / 2, e[4], e[5]]; }; }
+function under(e) { return function () { return [(e[0] + e[3]) / 2, e[1], e[5]]; }; }
 function rightOf$2(e) { return function () { return [e[3], (e[1] + e[4]) / 2, e[5]]; }; }
 var labels$4 = [
-  { id: 'rules-sit-on-the-thing', step: 0, at: over$3(RULE_EXT), ent: FADE, link: BRACKET, ext: RULE_EXT, side: 't', short: true, sw: [0.3, 1.3], sfix: true, seed: 3501 },
-  { id: 'each-kind-has-an-owner', step: 1, at: rightOf$2(OWNER_EXT), ent: FADE, link: BRACKET, ext: OWNER_EXT, side: 'r', short: true, sw: [1.5, 2.5], sfix: true, seed: 3502 },
+  { id: 'rules-sit-on-the-thing', step: 0, at: over$4(RULE_EXT), ent: FADE, link: BRACKET, ext: RULE_EXT, side: 't', short: true, sw: [0.3, 1.3], sfix: true, seed: 3501 },
+  { id: 'each-kind-has-an-owner', step: 1, at: rightOf$2(OWNER_EXT$1), ent: FADE, link: BRACKET, ext: OWNER_EXT$1, side: 'r', short: true, sw: [1.5, 2.5], sfix: true, seed: 3502 },
   { id: 'the-same-rules-bind-ai', step: 3, at: rightOf$2(AI_EXT), ent: FADE, link: BRACKET, ext: AI_EXT, side: 'r', short: true, sw: [3.0, 3.8], sfix: true, seed: 3503 },
-  { id: 'rules-stop-at-the-reading', step: 4, at: under$1(NOTE_EXT), ent: FADE, link: BRACKET, ext: NOTE_EXT, side: 'b', short: true, sw: [4.05, 4.95], sfix: true, seed: 3504 }
+  { id: 'rules-stop-at-the-reading', step: 4, at: under(NOTE_EXT), ent: FADE, link: BRACKET, ext: NOTE_EXT, side: 'b', short: true, sw: [4.05, 4.95], sfix: true, seed: 3504 }
 ];
 
 // Stage 5, Management (the Act 3 film). Puts the stage's four files together into the one shape the journey reads.
@@ -1434,7 +1531,7 @@ var words$3 = {
   name: 'Analysis',
   parts: [
     { tag: 'Stage 6 of 8', title: 'Analysis',
-      lede: 'Pointed at raw tables, AI has to guess what each column means. Here it asks about visits and clinics by name, using definitions that people wrote. An analyst still checks the answer.',
+      lede: 'AI asks about visits and clinics by name, using definitions people wrote. It also repeats any mistake in the data: here, one patient is stored as two. An analyst has to catch it.',
       cards: [
         { h: 'On raw tables, AI guesses', p: 'which column is the wait? which clinic?.' },
         { h: 'On things, AI asks by name', p: 'visits at Clinic B, in November.' },
@@ -1448,23 +1545,35 @@ var words$3 = {
     'on-things-ai-asks-by-name': { t: 'On things, AI asks by name', s: 'visits at Clinic B, in November' },
     'people-wrote-the-meaning': { t: 'People wrote the meaning', s: 'a wait runs from arrival to being seen' },
     'clinic-b-45-minutes': { t: 'Clinic B: 45 minutes', s: 'our visit is one of those counted' },
-    'the-analyst-still-checks': { t: 'The analyst still checks', s: 'no rule guarantees a right answer' }
+    'the-patient-count-is-wrong': { t: 'The patient count is wrong', s: 'one patient, stored as two, counted twice' },
+    'the-analyst-still-checks': { t: 'The analyst catches it', s: 'nothing in the ontology flagged it' },
+    'fixed-in-the-records': { t: 'Fixed in the records', s: 'the steward joins them; the count drops by one' }
   }
 };
 
 // This stage's camera.js is not in the page: its choreography is in the baked route.
 var camera$3 = null;
 
+// Stage 6's clock (the Act 3 film): 3 s to arrive, then a steady 53 s, 56 in all (2026-12-28, the four gaps; was 40 s).
+// Because it runs steadily, everything in this stage is timed in the stage's own seconds: at(20) is the place the stage has reached at 20 s
+// (from the arrival on; before it the clock runs faster, so the approach is timed in places).
+var ARRIVE$1 = 3, TOTAL$1 = 56;
+var CLOCK$1 = [[0, -1], [ARRIVE$1, 0], [TOTAL$1, 5]];
+function at$1(sec) { return (sec - ARRIVE$1) * 5 / (TOTAL$1 - ARRIVE$1); }
+
 // Stage 6, Analysis (the Act 3 film). One shot, left to right (the approved design's Stage 6 row):
 // at the left, a block of bare tables: three plain rows with no frames. The AI ring (dashed yellow-green) sends three dashed lines to three of
 // their columns, guessing; two turn orange and lift clear. The ring moves right, to the things: Clinic B's framed visits, four of the same
 // long row drawn small (ours keeps its cyan marks: the row never changes shape, the design's "The look"). Its dashed lines now reach each visit by name. A solid white line (a line of text: the definition of a wait) sits above
-// them, with a small tick: people wrote it. The visits stack into one bar. The analyst lights, and their white tick lands on the bar.
+// them, with a small tick: people wrote it. The visits stack into one bar. Two of them each send a violet link to a patient: the pair Stage 3
+// passed by, now two framed things, still alike and still not orange. The analyst lights and rings the two; they turn orange. The analyst
+// steps back, the data steward lights and ticks, and the two become one, white again, holding both links. The bar itself never changes: a split
+// patient changes a count of patients, not a wait averaged over visits.
 // What can be seen, and its label: the tables and the guesses (1), the ring and the visits (2), the definition and its tick (3), the bar (4),
-// the analyst and their tick (5). No words are drawn in the picture: the definition is a line of light.
+// the two patients (5), the analyst and their ring (6), the one patient left, with the steward's tick (7). No words are drawn in the picture: the definition is a line of light.
 
-var PART$3 = { DUST: 0, ROW: 1, PROP: 2, DRAFT: 3 };
-var A$2 = new Cast(10), P$3 = new Props(12), D$1 = new Drafts(10), body$6 = null, OURS, VISITS = [], TABLES = [];
+var PART$3 = { DUST: 0, ROW: 1, PROP: 2, DRAFT: 3, LINK: 4 };
+var A$2 = new Cast(10), P$3 = new Props(12), D$1 = new Drafts(10), L$1 = new Links(2), body$6 = null, OURS, VISITS = [], TABLES = [], PATIENTS = [];
 var S6 = 0.25, WV = rowWidth(T_VITALS), WS = rowWidth(T_JOINED) * S6, Z$3 = 4;   // the visits: the joined row, a quarter size
 var TOP6 = CELL_H * S6 / 2 + PAD;                                                  // a small visit's frame top, above its middle
 // ---- where things are. A row is placed by its left edge.
@@ -1474,18 +1583,23 @@ var RING0 = [46, 14], RING1 = [127, 15], RING_R$1 = 2.2;        // the AI ring: 
 var VX = [84, 106, 128, 150], VY = 4, OURS_K = 2;             // the four visits of Clinic B (left edges); ours is the third
 var BAR_X = 178, BASE = -5.5, STACK = 4.1;                      // the bar: where it stands, its foot, and the step from one visit up to the next
 var DEF = [84, 170, 10.4], DTICK$1 = [173.5, 10.4, Z$3];          // the definition: a line of light over the visits, and its tick at its right end
-var WHO = [206, BASE, Z$3], WHO_H = 8, WTICK = [199.5, BASE + 6.5, Z$3];   // the analyst, and their tick on the bar
-var FR0 = 0, DEFP = 4, DTICKP$1 = 5, WHOP = 6, WTICKP = 7;      // props (0 to 3: the visits' frames)
+var PS = 0.7, WP$1 = rowWidth(T_LAB) * PS, PX = 212, PY = [-5, 0.8], PM = -2.1;   // the two patients (Stage 3's short rows, a little smaller): left edge, their heights, and the height they meet at
+var TOPP = CELL_H * PS / 2 + PAD;                               // a patient's frame top, above its middle
+var WHO = [233, BASE - 1, Z$3], WHO_H = 8, STEW = [239, BASE - 1, Z$3], STICK = [228.5, PM, Z$3];   // the analyst; the data steward, and their tick beside the patient
+var FR0 = 0, DEFP = 4, DTICKP$1 = 5, WHOP = 6, STICKP = 7, STEWP = 8, RINGP = 9, PF0 = 10;   // props (0 to 3: the visits' frames; 10, 11: the patients')
 var RINGD$1 = 0, GUESS0 = 1, ASK0 = 4;                           // drafts (1 to 3: the guesses; 4 to 7: the lines to the visits)
 // the boxes the labels are tied to (labels.js)
 var TABLES_EXT = [TAB_X - 0.6, TAB_Y[2] - CELL_H / 2 - 0.4, Z$3 - 0.3, TAB_X + WV + 0.6, RING0[1] + RING_R$1 + 0.4, Z$3 + 0.3];
 var ASK_EXT = [0, 0, 0, 1, 1, 1], BAR_EXT = [0, 0, 0, 1, 1, 1];
-var DEF_EXT = [DEF[0] - 0.4, DEF[2] - 0.8, Z$3 - 0.3, DTICK$1[0] + 1.8, DEF[2] + 1.6, Z$3 + 0.3];
-var WHO_EXT = [WTICK[0] - 1.6, WHO[1], Z$3 - 0.3, WHO[0] + WHO_H * 0.36, WHO[1] + WHO_H, Z$3 + 0.3];
+var DEF_EXT$1 = [DEF[0] - 0.4, DEF[2] - 0.8, Z$3 - 0.3, DTICK$1[0] + 1.8, DEF[2] + 1.6, Z$3 + 0.3];
+var PATIENTS_EXT = [0, 0, 0, 1, 1, 1];
+var WHO_EXT = [WHO[0] - WHO_H * 0.36, WHO[1], Z$3 - 0.3, WHO[0] + WHO_H * 0.36, WHO[1] + WHO_H, Z$3 + 0.3];
 
-// ---- when things happen (places)
-var T_GUESS = 0.25, T_WRONG = 0.8, T_MOVE = 1.3, T_ASK = 1.75, T_DEF = 2.45, T_DTICK$1 = 2.75, T_STACK = 3.3, T_WHO = 4.3, T_WTICK = 4.5;
-function ringAt(s) { var t = ramp(s, T_MOVE, T_MOVE + 0.4); return [lerp(RING0[0], RING1[0], t), lerp(RING0[1], RING1[1], t)]; }
+// ---- when things happen (the stage's seconds; clock.js)
+var T_GUESS = 5.14, T_WRONG = 8.64, T_MOVE = 11.7, T_ASK = 14.46, T_DEF$1 = 20.2, T_DTICK$1 = 22.6, T_STACK = 26.7;
+var T_LINK$1 = [35.6, 36.3], T_WHO = 42.7, T_RING$1 = 43.7, T_DOUBT = 44.7, T_STEW = 48.3, T_STICK = 49.4, T_ONE = 50.1;
+function rs$1(s, a, b) { return ramp(s, at$1(a), at$1(b)); }
+function ringAt(s) { var t = rs$1(s, T_MOVE, T_MOVE + 2.45); return [lerp(RING0[0], RING1[0], t), lerp(RING0[1], RING1[1], t)]; }
 
 function build$3() {
   var B = new Body(), k, pts = [], i, a, col = thingColour();
@@ -1498,7 +1612,11 @@ function build$3() {
   path(B, PART$3.PROP, DEFP, [[DEF[0], DEF[2] - 0.55, Z$3 + 0.3], [DEF[0] + (DEF[1] - DEF[0]) * 0.62, DEF[2] - 0.55, Z$3 + 0.3]], 0.2, WHITE, 0.8, true);
   [-0.08, 0, 0.08].forEach(function (dy) { path(B, PART$3.PROP, DTICKP$1, [[DTICK$1[0] - 0.8, DTICK$1[1] + 0.05 + dy, Z$3], [DTICK$1[0] - 0.25, DTICK$1[1] - 0.55 + dy, Z$3], [DTICK$1[0] + 0.9, DTICK$1[1] + 0.75 + dy, Z$3]], 0.08, WHITE, 1.05, true); });
   person(B, PART$3.PROP, WHOP, WHO[0], WHO[1], WHO[2], WHO_H, INK, 1.0);
-  [-0.11, 0, 0.11].forEach(function (dy) { path(B, PART$3.PROP, WTICKP, [[WTICK[0] - 1.2, WTICK[1] + 0.08 + dy, Z$3], [WTICK[0] - 0.38, WTICK[1] - 0.82 + dy, Z$3], [WTICK[0] + 1.35, WTICK[1] + 1.12 + dy, Z$3]], 0.1, WHITE, 1.25, true); });
+  // the two patients, each framed, with the link from its visit; the analyst's ring round the two; the steward and their tick
+  for (k = 0; k < 2; k++) { PATIENTS.push(addRow(B, PART$3.ROW, A$2, T_LAB, 1, false)); addThingFrame(B, PART$3.PROP, PF0 + k, WP$1, CELL_H * PS, col); addLink(B, PART$3.LINK, k, 90, col, L$1); }
+  rrect(B, PART$3.PROP, RINGP, PX + WP$1 / 2, (PY[0] + PY[1]) / 2 + TAB_H / 2, Z$3 + 0.4, WP$1 + 2 * PAD + 2.4, PY[1] - PY[0] + 2 * TOPP + TAB_H + 2, 1.6, 0.16, WHITE, 1.1, true);
+  person(B, PART$3.PROP, STEWP, STEW[0], STEW[1], STEW[2], WHO_H, INK, 1.0);
+  [-0.11, 0, 0.11].forEach(function (dy) { path(B, PART$3.PROP, STICKP, [[STICK[0] - 1.2, STICK[1] + 0.08 + dy, Z$3], [STICK[0] - 0.38, STICK[1] - 0.82 + dy, Z$3], [STICK[0] + 1.35, STICK[1] + 1.12 + dy, Z$3]], 0.1, WHITE, 1.25, true); });
   // the AI ring, drawn about its own middle; the guesses and the lines to the visits are drawn from it, where it will be when they show
   for (i = 0; i <= 48; i++) { a = i / 48 * Math.PI * 2 + Math.PI / 2; pts.push([Math.cos(a) * RING_R$1, Math.sin(a) * RING_R$1, 0.3]); }
   dashed(B, PART$3.DRAFT, RINGD$1, pts, 0.12, 1.05, 0.9, true);
@@ -1510,50 +1628,71 @@ function build$3() {
 }
 function lines$3() {}
 
+function mixc(a, b, t) { return [lerp(a[0], b[0], t), lerp(a[1], b[1], t), lerp(a[2], b[2], t)]; }
 function update$3(s, time, dt, frame) {
-  var k, t, on, r = ringAt(s), st = ramp(s, T_STACK, T_STACK + 0.45), top = TOP6, x, y;
+  var k, t, on, r = ringAt(s), st = rs$1(s, T_STACK, T_STACK + 2.8), top = TOP6, x, y, one, doubt;
   // the tables: plain, quiet; dimmer once the ring has left them
-  on = ramp(s, -0.6, 0) * (1 - 0.55 * ramp(s, T_MOVE + 0.2, T_MOVE + 0.6));
+  on = ramp(s, -0.6, 0) * (1 - 0.55 * rs$1(s, T_MOVE + 1.2, T_MOVE + 3.7));
   for (k = 0; k < 3; k++) { A$2.at(TABLES[k], TAB_X, TAB_Y[k], Z$3 - 2 * k); A$2.lit[TABLES[k]] = on * (0.85 - 0.12 * k); A$2.edge(TABLES[k], SLATE); }
   // the ring: once it has asked, its work in this stage is done and it fades (it is named in label 2)
-  D$1.lit[RINGD$1] = ramp(s, -0.4, 0) * (1 - ramp(s, T_DEF - 0.1, T_DEF + 0.05)); D$1.rev[RINGD$1] = 1; D$1.dx[RINGD$1] = r[0]; D$1.dy[RINGD$1] = r[1]; D$1.dz[RINGD$1] = Z$3;
+  D$1.lit[RINGD$1] = ramp(s, -0.4, 0) * (1 - rs$1(s, T_DEF$1 - 0.8, T_DEF$1 + 0.4)); D$1.rev[RINGD$1] = 1; D$1.dx[RINGD$1] = r[0]; D$1.dy[RINGD$1] = r[1]; D$1.dz[RINGD$1] = Z$3;
   // the guesses: drawn down to three columns; two turn orange and lift clear; all go as the ring moves on
   for (k = 0; k < 3; k++) {
-    D$1.rev[GUESS0 + k] = ramp(s, T_GUESS + 0.08 * k, T_GUESS + 0.08 * k + 0.25);
-    D$1.lit[GUESS0 + k] = ramp(s, T_GUESS + 0.08 * k - 0.02, T_GUESS + 0.08 * k) * (1 - ramp(s, T_MOVE, T_MOVE + 0.15));
-    t = WRONG[k] ? ramp(s, T_WRONG + 0.06 * k, T_WRONG + 0.06 * k + 0.15) : 0;
+    t = T_GUESS + 0.55 * k;
+    D$1.rev[GUESS0 + k] = rs$1(s, t, t + 1.7);
+    D$1.lit[GUESS0 + k] = rs$1(s, t - 0.15, t) * (1 - rs$1(s, T_MOVE, T_MOVE + 0.9));
+    t = WRONG[k] ? rs$1(s, T_WRONG + 0.37 * k, T_WRONG + 0.37 * k + 0.9) : 0;
     D$1.doubt[GUESS0 + k] = t; D$1.dy[GUESS0 + k] = 1.4 * t; D$1.dz[GUESS0 + k] = 2.5 * t;
   }
-  // Clinic B's four visits, framed; ours marked cyan. They light as the ring arrives, then stack into one bar.
-  on = ramp(s, T_MOVE + 0.1, T_MOVE + 0.35);
+  // Clinic B's four visits, framed; ours marked cyan. They light as the ring arrives, then stack into one bar. When the two patients are
+  // looked at, the visits that are not linked to them step back (ours among them), and the bar stays as it is.
+  on = rs$1(s, T_MOVE + 0.6, T_MOVE + 2.1);
   for (k = 0; k < 4; k++) {
-    x = lerp(VX[k], BAR_X, st); y = lerp(VY, BASE + STACK * k, st);
-    A$2.at(VISITS[k], x, y, Z$3); A$2.s[VISITS[k]] = S6; A$2.lit[VISITS[k]] = on; A$2.edge(VISITS[k], k === OURS_K ? SILVER : INK); A$2.fill[VISITS[k]] = k === OURS_K ? 3.2 : 1;
-    P$3.lit[FR0 + k] = on; P$3.rev[FR0 + k] = 1; P$3.dx[FR0 + k] = x; P$3.dy[FR0 + k] = y; P$3.dz[FR0 + k] = Z$3;
+    x = lerp(VX[k], BAR_X, st); y = lerp(VY, BASE + STACK * k, st); t = on * (1 - (k > 1 ? 0.6 : 0.15) * rs$1(s, 35, 36.4));
+    A$2.at(VISITS[k], x, y, Z$3); A$2.s[VISITS[k]] = S6; A$2.lit[VISITS[k]] = t; A$2.edge(VISITS[k], k === OURS_K ? SILVER : INK); A$2.fill[VISITS[k]] = k === OURS_K ? 3.2 : 1;
+    P$3.lit[FR0 + k] = t; P$3.rev[FR0 + k] = 1; P$3.dx[FR0 + k] = x; P$3.dy[FR0 + k] = y; P$3.dz[FR0 + k] = Z$3;
   }
   // the ring's lines reach each visit by name (dashed: AI's question), then go as the visits stack
-  for (k = 0; k < 4; k++) { D$1.rev[ASK0 + k] = ramp(s, T_ASK + 0.06 * k, T_ASK + 0.06 * k + 0.2); D$1.lit[ASK0 + k] = ramp(s, T_ASK + 0.06 * k - 0.02, T_ASK + 0.06 * k) * (1 - ramp(s, T_DEF - 0.1, T_DEF + 0.05)); }
+  for (k = 0; k < 4; k++) { t = T_ASK + 0.5 * k; D$1.rev[ASK0 + k] = rs$1(s, t, t + 1.6); D$1.lit[ASK0 + k] = rs$1(s, t - 0.15, t) * (1 - rs$1(s, T_DEF$1 - 0.8, T_DEF$1 + 0.4)); }
   // the definition people wrote: drawn on, then its tick; it fades as the visits stack (the shot moves on from it)
-  on = 1 - ramp(s, T_STACK, T_STACK + 0.3);
-  P$3.rev[DEFP] = ramp(s, T_DEF, T_DEF + 0.2); P$3.lit[DEFP] = ramp(s, T_DEF - 0.02, T_DEF) * on;
-  P$3.rev[DTICKP$1] = ramp(s, T_DTICK$1, T_DTICK$1 + 0.06); P$3.lit[DTICKP$1] = ramp(s, T_DTICK$1 - 0.02, T_DTICK$1) * on;
-  // the analyst, and their tick on the bar
-  P$3.lit[WHOP] = ramp(s, T_WHO, T_WHO + 0.1) * (0.9 + 0.35 * ramp(s, T_WTICK, T_WTICK + 0.06));
-  P$3.rev[WTICKP] = ramp(s, T_WTICK, T_WTICK + 0.06); P$3.lit[WTICKP] = ramp(s, T_WTICK - 0.02, T_WTICK) * (1.15 + 1.2 * Math.exp(-Math.pow((s - T_WTICK - 0.06) / 0.06, 2)));
+  on = 1 - rs$1(s, T_STACK, T_STACK + 1.85);
+  P$3.rev[DEFP] = rs$1(s, T_DEF$1, T_DEF$1 + 1.65); P$3.lit[DEFP] = rs$1(s, T_DEF$1 - 0.16, T_DEF$1) * on;
+  P$3.rev[DTICKP$1] = rs$1(s, T_DTICK$1, T_DTICK$1 + 0.46); P$3.lit[DTICKP$1] = rs$1(s, T_DTICK$1 - 0.16, T_DTICK$1) * on;
+
+  // the two patients: a link draws from each of the bar's two lowest visits, and at its end a framed patient lights. They turn orange when
+  // the analyst rings them. When the steward has ticked they slide together, white again, and the second goes out inside the first: one is left.
+  one = rs$1(s, T_ONE, T_ONE + 1.7); doubt = rs$1(s, T_DOUBT, T_DOUBT + 0.7) * (1 - rs$1(s, T_ONE + 0.5, T_ONE + 1.9));
+  for (k = 0; k < 2; k++) {
+    y = lerp(PY[k], PM, one); t = T_LINK$1[k]; on = rs$1(s, t + 0.7, t + 1.3) * (k ? 1 - rs$1(s, T_ONE + 1.1, T_ONE + 1.7) : 1);
+    A$2.at(PATIENTS[k], PX, y, Z$3); A$2.s[PATIENTS[k]] = PS; A$2.lit[PATIENTS[k]] = 1.1 * on; A$2.edge(PATIENTS[k], mixc(INK, ORANGE, doubt));
+    P$3.lit[PF0 + k] = on; P$3.rev[PF0 + k] = rs$1(s, t + 0.7, t + 1.7); P$3.dx[PF0 + k] = PX; P$3.dy[PF0 + k] = y; P$3.dz[PF0 + k] = Z$3; P$3.lean(PF0 + k, ORANGE, doubt);
+    L$1.ax[k] = A$2.x[VISITS[k]] + WS + PAD; L$1.ay[k] = A$2.y[VISITS[k]]; L$1.az[k] = Z$3 + 0.3;
+    L$1.bx[k] = PX - PAD; L$1.by[k] = y + (k ? 0.5 : -0.5) * one; L$1.bz[k] = Z$3 + 0.3;   // the two ends stay a little apart, so both links can be counted
+    L$1.rev[k] = rs$1(s, t, t + 0.9); L$1.lit[k] = rs$1(s, t - 0.08, t + 0.08);
+  }
+  // the analyst, and the ring they put round the two; both go before the steward acts
+  P$3.lit[WHOP] = rs$1(s, T_WHO, T_WHO + 0.8) * (1 - rs$1(s, 47.8, 48.6)) * (0.9 + 0.35 * rs$1(s, T_RING$1, T_RING$1 + 0.5));
+  P$3.rev[RINGP] = rs$1(s, T_RING$1, T_RING$1 + 1.1); P$3.lit[RINGP] = rs$1(s, T_RING$1 - 0.16, T_RING$1) * (1 - rs$1(s, 47.4, 48.4));
+  // the data steward, and their tick
+  P$3.lit[STEWP] = rs$1(s, T_STEW, T_STEW + 0.8) * (0.9 + 0.35 * rs$1(s, T_STICK, T_STICK + 0.5));
+  P$3.rev[STICKP] = rs$1(s, T_STICK, T_STICK + 0.5); P$3.lit[STICKP] = rs$1(s, T_STICK - 0.16, T_STICK) * (1.15 + 1.2 * Math.exp(-Math.pow((s - at$1(T_STICK + 0.5)) / (at$1(0.5) - at$1(0)), 2)));
+
   // the labels' boxes
   box(ASK_EXT, VX[0] - PAD, VY - top, Z$3 - 0.3, VX[3] + WS + PAD, r[1] + RING_R$1 + 0.3, Z$3 + 0.3);   // up to the ring's top: the words sit above the ring
   box(BAR_EXT, BAR_X - PAD, BASE - top, Z$3 - 0.3, BAR_X + WS + PAD, BASE + STACK * 3 + top + TAB_H, Z$3 + 0.3);
+  box(PATIENTS_EXT, PX - PAD, lerp(PY[0], PM, one) - TOPP, Z$3 - 0.3, PX + WP$1 + PAD, lerp(PY[1], PM, one) + TOPP + TAB_H, Z$3 + 0.3);
 }
 function evaluate$3(i, time, out) {
   var p = body$6.part[i];
-  if (p === PART$3.DUST) dustPoint(body$6, i, time, out); else if (p === PART$3.ROW) evalRow(body$6, i, time, out, A$2); else if (p === PART$3.DRAFT) evalDraft(body$6, i, time, out, D$1); else evalProp(body$6, i, time, out, P$3);
+  if (p === PART$3.DUST) dustPoint(body$6, i, time, out); else if (p === PART$3.ROW) evalRow(body$6, i, time, out, A$2); else if (p === PART$3.LINK) evalLink(body$6, i, time, out, L$1); else if (p === PART$3.DRAFT) evalDraft(body$6, i, time, out, D$1); else evalProp(body$6, i, time, out, P$3);
 }
 
 var body$7 = /*#__PURE__*/Object.freeze({
 __proto__: null,
 ASK_EXT: ASK_EXT,
 BAR_EXT: BAR_EXT,
-DEF_EXT: DEF_EXT,
+DEF_EXT: DEF_EXT$1,
+PATIENTS_EXT: PATIENTS_EXT,
 TABLES_EXT: TABLES_EXT,
 WHO_EXT: WHO_EXT,
 build: build$3,
@@ -1563,18 +1702,19 @@ update: update$3
 });
 
 // Stage 6's labels (the Act 3 film): where each one sits and when it is up. Words are in words.js, under the same id (written from words.mjs).
-// One label at a time, each tied to the thing it names.
+// One label at a time, each tied to the thing it names. Timed in the stage's seconds (clock.js).
 
-function over$2(e) { return function () { return [(e[0] + e[3]) / 2, e[4], e[5]]; }; }
-function under(e) { return function () { return [(e[0] + e[3]) / 2, e[1], e[5]]; }; }
+function over$3(e) { return function () { return [(e[0] + e[3]) / 2, e[4], e[5]]; }; }
 function leftOf(e) { return function () { return [e[0], (e[1] + e[4]) / 2, e[5]]; }; }
 function rightOf$1(e) { return function () { return [e[3], (e[1] + e[4]) / 2, e[5]]; }; }
 var labels$3 = [
-  { id: 'on-raw-tables-ai-guesses', step: 0, at: over$2(TABLES_EXT), ent: FADE, link: BRACKET, ext: TABLES_EXT, side: 't', short: true, sw: [0.3, 1.2], sfix: true, seed: 3601 },
-  { id: 'on-things-ai-asks-by-name', step: 1, at: over$2(ASK_EXT), ent: FADE, link: BRACKET, ext: ASK_EXT, side: 't', short: true, sw: [1.75, 2.4], sfix: true, seed: 3602 },
-  { id: 'people-wrote-the-meaning', step: 2, at: over$2(DEF_EXT), ent: FADE, link: BRACKET, ext: DEF_EXT, side: 't', short: true, sw: [2.55, 3.25], sfix: true, seed: 3603 },
-  { id: 'clinic-b-45-minutes', step: 3, at: leftOf(BAR_EXT), ent: FADE, link: BRACKET, ext: BAR_EXT, side: 'l', short: true, sw: [3.8, 4.4], sfix: true, seed: 3604 },
-  { id: 'the-analyst-still-checks', step: 4, at: rightOf$1(WHO_EXT), ent: FADE, link: BRACKET, ext: WHO_EXT, side: 'r', short: true, sw: [4.43, 4.99], sfix: true, seed: 3605 }
+  { id: 'on-raw-tables-ai-guesses', step: 0, at: over$3(TABLES_EXT), ent: FADE, link: BRACKET, ext: TABLES_EXT, side: 't', short: true, sw: [at$1(5.57), at$1(11.09)], sfix: true, seed: 3601 },
+  { id: 'on-things-ai-asks-by-name', step: 1, at: over$3(ASK_EXT), ent: FADE, link: BRACKET, ext: ASK_EXT, side: 't', short: true, sw: [at$1(14.46), at$1(19.8)], sfix: true, seed: 3602 },
+  { id: 'people-wrote-the-meaning', step: 2, at: over$3(DEF_EXT$1), ent: FADE, link: BRACKET, ext: DEF_EXT$1, side: 't', short: true, sw: [at$1(21.09), at$1(26.43)], sfix: true, seed: 3603 },
+  { id: 'clinic-b-45-minutes', step: 3, at: leftOf(BAR_EXT), ent: FADE, link: BRACKET, ext: BAR_EXT, side: 'l', short: true, sw: [at$1(29.8), at$1(34.87)], sfix: true, seed: 3604 },
+  { id: 'the-patient-count-is-wrong', step: 3, at: over$3(PATIENTS_EXT), ent: FADE, link: BRACKET, ext: PATIENTS_EXT, side: 't', short: true, sw: [at$1(37.4), at$1(42.3)], sfix: true, seed: 3606 },
+  { id: 'the-analyst-still-checks', step: 4, at: rightOf$1(WHO_EXT), ent: FADE, link: BRACKET, ext: WHO_EXT, side: 'r', short: true, sw: [at$1(43.7), at$1(48)], sfix: true, seed: 3605 },
+  { id: 'fixed-in-the-records', step: 4, at: over$3(PATIENTS_EXT), ent: FADE, link: BRACKET, ext: PATIENTS_EXT, side: 't', short: true, sw: [at$1(50.6), at$1(55.8)], sfix: true, seed: 3607 }
 ];
 
 // Stage 6, Analysis (the Act 3 film). Puts the stage's four files together into the one shape the journey reads.
@@ -1681,10 +1821,10 @@ update: update$2
 
 // Stage 7's labels (the Act 3 film): where each one sits and when it is up. Words are in words.js, under the same id (written from words.mjs).
 
-function over$1(e) { return function () { return [(e[0] + e[3]) / 2, e[4], e[5]]; }; }
+function over$2(e) { return function () { return [(e[0] + e[3]) / 2, e[4], e[5]]; }; }
 var labels$2 = [
-  { id: 'the-dashboard-reads-things', step: 0, at: over$1(TILE_EXT), ent: FADE, link: BRACKET, ext: TILE_EXT, side: 't', short: true, sw: [0.1, 1.6], sfix: true, seed: 3701 },
-  { id: 'the-alert-is-still-a-rule', step: 3, at: over$1(ALERT_EXT), ent: FADE, link: BRACKET, ext: ALERT_EXT, side: 't', short: true, sw: [2.0, 3.6], sfix: true, seed: 3702 }
+  { id: 'the-dashboard-reads-things', step: 0, at: over$2(TILE_EXT), ent: FADE, link: BRACKET, ext: TILE_EXT, side: 't', short: true, sw: [0.1, 1.6], sfix: true, seed: 3701 },
+  { id: 'the-alert-is-still-a-rule', step: 3, at: over$2(ALERT_EXT), ent: FADE, link: BRACKET, ext: ALERT_EXT, side: 't', short: true, sw: [2.0, 3.6], sfix: true, seed: 3702 }
 ];
 
 // Stage 7, Visualization (the Act 3 film). Puts the stage's four files together into the one shape the journey reads.
@@ -1885,16 +2025,16 @@ update: update$1
 // Stage 8's labels (the Act 3 film): where each one sits and when it is up. Words are in words.js, under the same id (written from words.mjs).
 // One label at a time, each tied to the thing it names.
 
-function over(e) { return function () { return [(e[0] + e[3]) / 2, e[4], e[5]]; }; }
+function over$1(e) { return function () { return [(e[0] + e[3]) / 2, e[4], e[5]]; }; }
 function rightOf(e) { return function () { return [e[3], (e[1] + e[4]) / 2, e[5]]; }; }
 var labels$1 = [
   { id: 'the-director-decides', step: 0, at: rightOf(DIR_EXT), ent: FADE, link: BRACKET, ext: DIR_EXT, side: 'r', short: true, sw: [0.1, 0.7], sfix: true, seed: 3801 },
-  { id: 'a-change-defined-in-advance', step: 1, at: over(CARD_EXT), ent: FADE, link: BRACKET, ext: CARD_EXT, side: 't', short: true, sw: [0.8, 1.4], sfix: true, seed: 3802 },
-  { id: 'ai-proposes-an-urgent-panel', step: 1, at: over(PROPOSE_EXT), ent: FADE, link: BRACKET, ext: PROPOSE_EXT, side: 't', short: true, sw: [1.55, 2.2], sfix: true, seed: 3803 },
-  { id: 'placed-in-the-record-system', step: 2, at: over(BLOCK_EXT), ent: FADE, link: BRACKET, ext: BLOCK_EXT, side: 't', short: true, sw: [2.42, 2.95], sfix: true, seed: 3804 },
+  { id: 'a-change-defined-in-advance', step: 1, at: over$1(CARD_EXT), ent: FADE, link: BRACKET, ext: CARD_EXT, side: 't', short: true, sw: [0.8, 1.4], sfix: true, seed: 3802 },
+  { id: 'ai-proposes-an-urgent-panel', step: 1, at: over$1(PROPOSE_EXT), ent: FADE, link: BRACKET, ext: PROPOSE_EXT, side: 't', short: true, sw: [1.55, 2.2], sfix: true, seed: 3803 },
+  { id: 'placed-in-the-record-system', step: 2, at: over$1(BLOCK_EXT), ent: FADE, link: BRACKET, ext: BLOCK_EXT, side: 't', short: true, sw: [2.42, 2.95], sfix: true, seed: 3804 },
   { id: 'a-clinician-signs-it', step: 3, at: rightOf(CLIN_EXT), ent: FADE, link: BRACKET, ext: CLIN_EXT, side: 'r', short: true, sw: [3.0, 3.6], sfix: true, seed: 3805 },
-  { id: 'a-record-of-it-is-kept', step: 3, at: over(LOG_EXT), ent: FADE, link: BRACKET, ext: LOG_EXT, side: 't', short: true, sw: [3.7, 4.2], sfix: true, seed: 3806 },
-  { id: 'the-result-comes-back', step: 4, at: over(MON_EXT), ent: FADE, link: BRACKET, ext: MON_EXT, side: 't', short: true, sw: [4.42, 4.99], sfix: true, seed: 3807 }
+  { id: 'a-record-of-it-is-kept', step: 3, at: over$1(LOG_EXT), ent: FADE, link: BRACKET, ext: LOG_EXT, side: 't', short: true, sw: [3.7, 4.2], sfix: true, seed: 3806 },
+  { id: 'the-result-comes-back', step: 4, at: over$1(MON_EXT), ent: FADE, link: BRACKET, ext: MON_EXT, side: 't', short: true, sw: [4.42, 4.99], sfix: true, seed: 3807 }
 ];
 
 // Stage 8, Interpretation (the Act 3 film). Puts the stage's four files together into the one shape the journey reads.
@@ -1913,37 +2053,61 @@ var words = {
     { tag: 'Act 3', title: 'Where things are heading',
       lede: 'Early days. The tools are young, and people still make the calls.',
       cards: [
-        { h: 'Where things are heading', p: 'Early days. The tools are young, and people still make the calls.' },
-        { h: 'Where things are heading', p: 'Early days. The tools are young, and people still make the calls.' },
-        { h: 'Where things are heading', p: 'Early days. The tools are young, and people still make the calls.' },
-        { h: 'Where things are heading', p: 'Early days. The tools are young, and people still make the calls.' },
+        { h: 'Then the clinic changes', p: 'online check-in moves when a visit starts.' },
+        { h: 'The owner updates the meaning', p: 'until then, every answer uses the old one.' },
+        { h: 'The owner updates the meaning', p: 'until then, every answer uses the old one.' },
+        { h: 'The owner updates the meaning', p: 'until then, every answer uses the old one.' },
         { h: 'The end', p: 'Early days.' }
       ] }
   ],
   labels: {
-
+    'then-the-clinic-changes': { t: 'Then the clinic changes', s: 'online check-in moves when a visit starts' },
+    'the-owner-updates-the-meaning': { t: 'The owner updates the meaning', s: 'until then, every answer uses the old one' }
   }
 };
 
 // This stage's camera.js is not in the page: its choreography is in the baked route.
 var camera = null;
 
-// The closing part has no labels: nothing new appears in it (its monitor and new rows were named in Stage 8).
-var labels = [];
+// The closing part's clock (the Act 3 film): 2.5 s to arrive, then a steady 17.5 s, 20 in all (2026-12-28, the four gaps; was 8 s).
+// Because it runs steadily, everything here is timed in the stage's own seconds: at(10) is the place the stage has reached at 10 s
+// (from the arrival on; before it the clock runs faster, so the approach is timed in places).
+var ARRIVE = 2.5, TOTAL = 20;
+var CLOCK = [[0, -1], [ARRIVE, 0], [TOTAL, 5]];
+function at(sec) { return (sec - ARRIVE) * 5 / (TOTAL - ARRIVE); }
 
 // The closing part (the Act 3 film), after Stage 8: not one of the eight stages. It holds the design's closing line (decision 6), "Early days.
-// The tools are young, and people still make the calls." The picture is the one Stage 8 ended on, held a moment longer: the bedside monitor,
-// and new rows leaving it, one after another, as the camera pushes slowly in. Nothing new appears, so nothing needs a label: the monitor and
-// its new rows were named in Stage 8.
+// The tools are young, and people still make the calls." The picture opens on the one Stage 8 ended on: the bedside monitor, and new rows
+// leaving it, one after another. Above them the definition from Stage 6 returns, a white line of light. It turns orange: the clinic has
+// changed, and the words no longer fit. The data owner lights and ticks, and the line is redrawn in white, starting earlier than the old one
+// did (online check-in moves when a visit starts). Then the picture is held for the closing line.
+// What can be seen, and its label: the definition (1), the owner and their tick (2). The monitor and its new rows were named in Stage 8.
 
 var PART = { DUST: 0, ROW: 1, PROP: 2 };
-var A = new Cast(4), P = new Props(4), body = null, ROWS = [];
-var Z = 4, S_N = 0.4, MON = [24, 4, Z], MON_W = 15, MON_H = 10.5, MONP = 0, T0 = [-0.6, 0.9, 2.4];   // when each new row sets off
+var A = new Cast(4), P = new Props(8), body = null, ROWS = [];
+var Z = 4, S_N = 0.4, MON = [24, 4, Z], MON_W = 15, MON_H = 10.5, MONP = 0;
+var DEF_Y = 11.5, DEF_X1 = 60, OLD_X0 = 41, NEW_X0 = 34;      // the definition: its height, its right end, and where the old and the new one start
+var TICK = [64, DEF_Y + 0.2, Z], OWNER = [71, 0, Z], OWNER_H = 8.5;   // the owner's tick, at the line's right end; the data owner
+var OLDP = 2, NEWP = 3, TICKP = 4, OWNERP = 5;                  // props (0, 1: the monitor)
+var DEF_EXT = [OLD_X0 - 0.4, DEF_Y - 0.9, Z - 0.3, DEF_X1 + 0.4, DEF_Y + 0.5, Z + 0.3];
+var OWNER_EXT = [TICK[0] - 1.6, OWNER[1], Z - 0.3, OWNER[0] + OWNER_H * 0.36, TICK[1] + 1.6, Z + 0.3];
+
+// ---- when things happen (the stage's seconds; clock.js)
+var T_DEF = 3.0, T_CHANGE = 5.8, T_OWNER = 9.6, T_TICK = 12.6, T_NEW = 13.3;
+var EVERY = 1.65, TRIP = 3.4, FIRST = 0.4;                      // a new row sets off every 1.65 s, and takes 3.4 s to go out; four in turn, on two lines, so none runs over another
+function rs(s, a, b) { return ramp(s, at(a), at(b)); }
+function line(B, id, x0) {                                       // the definition, as Stage 6 draws it: a line, and a shorter one under it
+  path(B, PART.PROP, id, [[x0, DEF_Y, Z + 0.3], [DEF_X1, DEF_Y, Z + 0.3]], 0.16, WHITE, 1.15, true);
+  path(B, PART.PROP, id, [[x0, DEF_Y - 0.55, Z + 0.3], [x0 + (DEF_X1 - x0) * 0.62, DEF_Y - 0.55, Z + 0.3]], 0.2, WHITE, 0.8, true);
+}
 
 function build() {
   var B = new Body(), k;
-  for (k = 0; k < 3; k++) ROWS.push(addRow(B, PART.ROW, A, T_VITALS, 1, false));
+  for (k = 0; k < 4; k++) ROWS.push(addRow(B, PART.ROW, A, T_VITALS, 1, false));
   addMonitor(B, PART.PROP, MONP, MON[0], MON[1], Z, MON_W, MON_H);
+  line(B, OLDP, OLD_X0); line(B, NEWP, NEW_X0);
+  [-0.11, 0, 0.11].forEach(function (dy) { path(B, PART.PROP, TICKP, [[TICK[0] - 1.2, TICK[1] + 0.08 + dy, Z], [TICK[0] - 0.38, TICK[1] - 0.82 + dy, Z], [TICK[0] + 1.35, TICK[1] + 1.12 + dy, Z]], 0.1, WHITE, 1.25, true); });
+  person(B, PART.PROP, OWNERP, OWNER[0], OWNER[1], OWNER[2], OWNER_H, INK, 1.0);
   room(B, 'Act 3 film, closing part', N);
   B.dust(110, 250, DUSTC, PART.DUST);
   body = B; return B;
@@ -1955,14 +2119,22 @@ function update(s, time, dt, frame) {
   var k, t;
   beat = time * 0.36 - Math.floor(time * 0.36);
   P.lit[MONP] = P.lit[MONP + 1] = ramp(s, -0.8, -0.3); P.rev[MONP] = P.rev[MONP + 1] = 1;
-  // each new row leaves the monitor's right edge and travels on, fading as it goes
-  for (k = 0; k < 3; k++) {
-    t = ramp(s, T0[k], T0[k] + 2.4);
-    A.at(ROWS[k], lerp(MON[0] + MON_W / 2 + 1, MON[0] + MON_W / 2 + 22, t), MON[1] + 1.2 - 3.0 * (k % 2), Z + 0.5);
+  // new rows leave the monitor's right edge one after another, for as long as the part lasts, each fading out as it goes
+  var sec = 2.5 + s * 3.5, age;                                 // the stage's seconds, from the arrival on
+  for (k = 0; k < 4; k++) {
+    age = sec - FIRST - EVERY * k; t = age < 0 ? 0 : (age % (EVERY * 4)) / TRIP;
+    A.at(ROWS[k], lerp(MON[0] + MON_W / 2 + 1, MON[0] + MON_W / 2 + 14, ramp(t, 0, 1)), MON[1] + 1.2 - 3.0 * (k % 2), Z + 0.5);
     A.s[ROWS[k]] = S_N; A.edge(ROWS[k], WHITE);
-    A.lit[ROWS[k]] = (s > T0[k] ? 1 : 0) * (1 - 0.7 * t);
-    A.fresh[ROWS[k]] = 1 - ramp(s, T0[k] + 0.3, T0[k] + 0.9);
+    A.lit[ROWS[k]] = age < 0 ? 0 : ramp(t, 0, 0.06) * (1 - ramp(t, 0.55, 1));
+    A.fresh[ROWS[k]] = 1 - ramp(t, 0.1, 0.3);
   }
+  // the definition returns, white; it turns orange when the clinic changes; the old one goes as the new one is drawn, in white, from earlier
+  P.rev[OLDP] = rs(s, T_DEF, T_DEF + 1.6); P.lit[OLDP] = rs(s, T_DEF - 0.16, T_DEF) * (1 - rs(s, T_NEW - 0.3, T_NEW + 0.5));
+  P.lean(OLDP, ORANGE, rs(s, T_CHANGE, T_CHANGE + 0.8));
+  P.rev[NEWP] = rs(s, T_NEW, T_NEW + 1.6); P.lit[NEWP] = rs(s, T_NEW - 0.16, T_NEW);
+  // the data owner, and their tick
+  P.lit[OWNERP] = rs(s, T_OWNER, T_OWNER + 0.8) * (0.9 + 0.35 * rs(s, T_TICK, T_TICK + 0.5));
+  P.rev[TICKP] = rs(s, T_TICK, T_TICK + 0.5); P.lit[TICKP] = rs(s, T_TICK - 0.16, T_TICK) * (1.15 + 1.2 * Math.exp(-Math.pow((s - at(T_TICK + 0.5)) / (at(0.5) - at(0)), 2)));
 }
 function evaluate(i, time, out) {
   var p = body.part[i];
@@ -1973,11 +2145,22 @@ function evaluate(i, time, out) {
 
 var body$1 = /*#__PURE__*/Object.freeze({
 __proto__: null,
+DEF_EXT: DEF_EXT,
+OWNER_EXT: OWNER_EXT,
 build: build,
 evaluate: evaluate,
 lines: lines,
 update: update
 });
+
+// The closing part's labels (the Act 3 film): where each sits and when it is up, one at a time (the stage's seconds; clock.js). Words are in
+// words.js, under the same id (written from words.mjs). Both are down before the closing line is held.
+
+function over(e) { return function () { return [(e[0] + e[3]) / 2, e[4], e[5]]; }; }
+var labels = [
+  { id: 'then-the-clinic-changes', step: 2, at: over(DEF_EXT), ent: FADE, link: BRACKET, ext: DEF_EXT, side: 't', short: true, sw: [at(5), at(9.6)], sfix: true, seed: 3901 },
+  { id: 'the-owner-updates-the-meaning', step: 3, at: over(OWNER_EXT), ent: FADE, link: BRACKET, ext: OWNER_EXT, side: 't', short: true, sw: [at(10.2), at(15.4)], sfix: true, seed: 3902 }
+];
 
 // Stage 9, Where things are heading (the Act 3 film). Puts the stage's four files together into the one shape the journey reads.
 // Written by rebuild-act3/make-words.mjs.
@@ -1991,7 +2174,7 @@ var closing = makeStage(words, camera, labels, body$1, SEED, FLIGHT_SECS);
 var STAGE_LIST = [stage1, stage2, stage3, stage4, stage5, stage6, stage7, stage8, closing];
 
 // The film's route, derived by build-film.mjs from journey/rebuild (src/derive.js). Not written by hand.
-var ROUTE = {"segs":[{"stage":0,"part":0,"step":-1,"len":1.2,"start":0},{"stage":0,"part":0,"step":0,"len":1,"start":1.2},{"stage":0,"part":0,"step":1,"len":1,"start":2.2},{"stage":0,"part":0,"step":2,"len":1,"start":3.2},{"stage":0,"part":0,"step":3,"len":1,"start":4.2},{"stage":0,"part":0,"step":4,"len":1,"start":5.2},{"flight":true,"from":0,"stage":-1,"part":0,"step":-1,"len":1.9,"start":6.2,"dur":3,"to":[[0,12,-560],[0,0,-900]]},{"stage":1,"part":0,"step":-1,"len":1,"start":8.1},{"stage":1,"part":0,"step":0,"len":1,"start":9.1},{"stage":1,"part":0,"step":1,"len":1,"start":10.1},{"stage":1,"part":0,"step":2,"len":1,"start":11.1},{"stage":1,"part":0,"step":3,"len":1,"start":12.1},{"stage":1,"part":0,"step":4,"len":1,"start":13.1},{"flight":true,"from":1,"stage":-1,"part":0,"step":-1,"len":1.9,"start":14.1,"dur":3,"to":[[0,12,-1460],[0,0,-1800]]},{"stage":2,"part":0,"step":-1,"len":1,"start":16},{"stage":2,"part":0,"step":0,"len":1,"start":17},{"stage":2,"part":0,"step":1,"len":1,"start":18},{"stage":2,"part":0,"step":2,"len":1,"start":19},{"stage":2,"part":0,"step":3,"len":1,"start":20},{"stage":2,"part":0,"step":4,"len":1,"start":21},{"flight":true,"from":2,"stage":-1,"part":0,"step":-1,"len":1.9,"start":22,"dur":3,"to":[[0,12,-2360],[0,0,-2700]]},{"stage":3,"part":0,"step":-1,"len":1,"start":23.9},{"stage":3,"part":0,"step":0,"len":1,"start":24.9},{"stage":3,"part":0,"step":1,"len":1,"start":25.9},{"stage":3,"part":0,"step":2,"len":1,"start":26.9},{"stage":3,"part":0,"step":3,"len":1,"start":27.9},{"stage":3,"part":0,"step":4,"len":1,"start":28.9},{"flight":true,"from":3,"stage":-1,"part":0,"step":-1,"len":1.9,"start":29.9,"dur":3,"to":[[0,12,-3260],[0,0,-3600]]},{"stage":4,"part":0,"step":-1,"len":1,"start":31.799999999999997},{"stage":4,"part":0,"step":0,"len":1,"start":32.8},{"stage":4,"part":0,"step":1,"len":1,"start":33.8},{"stage":4,"part":0,"step":2,"len":1,"start":34.8},{"stage":4,"part":0,"step":3,"len":1,"start":35.8},{"stage":4,"part":0,"step":4,"len":1,"start":36.8},{"flight":true,"from":4,"stage":-1,"part":0,"step":-1,"len":1.9,"start":37.8,"dur":3,"to":[[0,12,-4160],[0,0,-4500]]},{"stage":5,"part":0,"step":-1,"len":1,"start":39.699999999999996},{"stage":5,"part":0,"step":0,"len":1,"start":40.699999999999996},{"stage":5,"part":0,"step":1,"len":1,"start":41.699999999999996},{"stage":5,"part":0,"step":2,"len":1,"start":42.699999999999996},{"stage":5,"part":0,"step":3,"len":1,"start":43.699999999999996},{"stage":5,"part":0,"step":4,"len":1,"start":44.699999999999996},{"flight":true,"from":5,"stage":-1,"part":0,"step":-1,"len":1.9,"start":45.699999999999996,"dur":3,"to":[[0,12,-5060],[0,0,-5400]]},{"stage":6,"part":0,"step":-1,"len":1,"start":47.599999999999994},{"stage":6,"part":0,"step":0,"len":1,"start":48.599999999999994},{"stage":6,"part":0,"step":1,"len":1,"start":49.599999999999994},{"stage":6,"part":0,"step":2,"len":1,"start":50.599999999999994},{"stage":6,"part":0,"step":3,"len":1,"start":51.599999999999994},{"stage":6,"part":0,"step":4,"len":1,"start":52.599999999999994},{"flight":true,"from":6,"stage":-1,"part":0,"step":-1,"len":1.9,"start":53.599999999999994,"dur":3,"to":[[0,12,-5960],[0,0,-6300]]},{"stage":7,"part":0,"step":-1,"len":1,"start":55.49999999999999},{"stage":7,"part":0,"step":0,"len":1,"start":56.49999999999999},{"stage":7,"part":0,"step":1,"len":1,"start":57.49999999999999},{"stage":7,"part":0,"step":2,"len":1,"start":58.49999999999999},{"stage":7,"part":0,"step":3,"len":1,"start":59.49999999999999},{"stage":7,"part":0,"step":4,"len":1,"start":60.49999999999999},{"flight":true,"from":7,"stage":-1,"part":0,"step":-1,"len":1.9,"start":61.49999999999999,"dur":3,"to":[[0,12,-6860],[0,0,-7200]]},{"stage":8,"part":0,"step":-1,"len":1,"start":63.39999999999999},{"stage":8,"part":0,"step":0,"len":1,"start":64.39999999999999},{"stage":8,"part":0,"step":1,"len":1,"start":65.39999999999999},{"stage":8,"part":0,"step":2,"len":1,"start":66.39999999999999},{"stage":8,"part":0,"step":3,"len":1,"start":67.39999999999999},{"stage":8,"part":0,"step":4,"len":1,"start":68.39999999999999}],"total":69.39999999999999,"parts":[{"key":"0:0","i0":0,"stage":0,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[2.5,0],[5.2,1],[7.9,2],[10.6,3],[13.3,4],[16,5]],"total":16,"keys":[{"s":-1,"t":0,"p":[0,14,430],"l":[0,0,0]},{"s":-0.5,"t":1.25,"p":[18,8,150],"l":[18,1.5,0]},{"s":0,"t":2.5,"p":[24,4,102],"l":[23,1.2,0]},{"s":0.6,"t":4.12,"p":[28,4,90],"l":[27,1.6,0]},{"s":1.3,"t":6.010000000000001,"p":[40,5,84],"l":[37,3.5,1]},{"s":2,"t":7.9,"p":[58,5.5,74],"l":[68,5,4]},{"s":2.8,"t":10.059999999999999,"p":[72,5,64],"l":[76,4.5,6]},{"s":4,"t":13.3,"p":[80,4.5,56],"l":[80,3,6]},{"s":5,"t":16,"p":[86,4,44],"l":[82,3,6]}]},{"key":"1:0","i0":7,"stage":1,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[2.5,0],[5.2,1],[7.9,2],[10.6,3],[13.3,4],[16,5]],"total":16,"keys":[{"s":-1,"t":0,"p":[0,12,-560],"l":[0,0,-900]},{"s":-0.5,"t":1.25,"p":[18,8,-730],"l":[22,-3,-900]},{"s":0,"t":2.5,"p":[22,5,-800],"l":[26,-4,-900]},{"s":0.9,"t":4.93,"p":[32,4,-826],"l":[34,-4,-900]},{"s":1.8,"t":7.36,"p":[50,4,-828],"l":[56,-4,-900]},{"s":2.6,"t":9.52,"p":[78,6,-816],"l":[86,2,-910]},{"s":3.6,"t":12.22,"p":[90,8,-822],"l":[90,3,-912]},{"s":5,"t":16,"p":[100,7,-850],"l":[92,1,-900]}]},{"key":"2:0","i0":14,"stage":2,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[3.5,0],[10.33,0.7],[12.42,1],[15.55,1.45],[16.53,1.55],[20.25,2],[21.07,2.1],[23.51,2.35],[28.62,3],[29.11,3.05],[34.22,3.65],[34.71,3.7],[37.45,4],[40.66,4.35],[41.15,4.4],[46.8,4.98],[47,5]],"total":47,"keys":[{"s":-1,"t":0,"p":[0,12,-1460],"l":[0,0,-1800]},{"s":-0.5,"t":1.75,"p":[18,9,-1630],"l":[18,0,-1808]},{"s":0,"t":3.5,"p":[24,5,-1708],"l":[26,0,-1804]},{"s":0.7,"t":10.33,"p":[30,4.5,-1748],"l":[36,0,-1798]},{"s":1.2,"t":13.811111111111112,"p":[52,4,-1754],"l":[58,-1,-1797]},{"s":1.6,"t":16.943333333333335,"p":[82,2,-1754],"l":[87,-2,-1796]},{"s":1.75,"t":18.183333333333334,"p":[88,2,-1756],"l":[91,-2,-1796]},{"s":2.1,"t":21.07,"p":[91,3,-1756],"l":[93,0,-1796]},{"s":2.4,"t":23.903076923076924,"p":[98,8,-1738],"l":[98,3,-1796]},{"s":3,"t":28.62,"p":[106,10,-1741],"l":[107,3,-1796]},{"s":3.3,"t":31.239166666666666,"p":[116,10.5,-1742],"l":[116,4,-1796]},{"s":3.75,"t":35.166666666666664,"p":[140,17,-1743],"l":[142,10,-1796]},{"s":4.15,"t":38.82571428571429,"p":[160,17.5,-1743],"l":[162,10,-1796]},{"s":4.55,"t":42.611206896551714,"p":[176,18.5,-1743],"l":[177,10,-1796]},{"s":5,"t":47,"p":[180,19,-1744],"l":[180,10,-1796]}]},{"key":"3:0","i0":21,"stage":3,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[2.5,0],[4.8,1],[7.1,2],[9.4,3],[11.7,4],[14,5]],"total":14,"keys":[{"s":-1,"t":0,"p":[0,12,-2360],"l":[0,0,-2700]},{"s":-0.5,"t":1.25,"p":[30,10,-2530],"l":[32,2,-2704]},{"s":0,"t":2.5,"p":[40,9,-2588],"l":[44,2,-2704]},{"s":1,"t":4.8,"p":[48,8,-2604],"l":[50,2,-2703]},{"s":2,"t":7.1,"p":[56,8,-2618],"l":[58,2,-2702]},{"s":3.5,"t":10.55,"p":[61,7,-2630],"l":[61,1.5,-2701]},{"s":5,"t":14,"p":[66,6,-2640],"l":[64,1,-2700]}]},{"key":"4:0","i0":28,"stage":4,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[3,0],[5.34,0.3],[9.57,1],[11.39,1.3],[12.95,1.5],[15.81,2],[18.66,2.5],[22.56,3],[28.61,3.8],[30.17,4],[30.56,4.05],[36.61,4.95],[37,5]],"total":37,"keys":[{"s":-1,"t":0,"p":[0,12,-3260],"l":[0,0,-3600]},{"s":-0.5,"t":1.5,"p":[28,10,-3430],"l":[30,2,-3600]},{"s":0,"t":3,"p":[33,6,-3508],"l":[34,3,-3598]},{"s":0.3,"t":5.34,"p":[37,5,-3526],"l":[37,3,-3597]},{"s":1.3,"t":11.39,"p":[42,3,-3538],"l":[44,-1,-3596]},{"s":1.6,"t":13.522,"p":[50,2,-3550],"l":[51,-2,-3596]},{"s":2.5,"t":18.66,"p":[54.4,2,-3550],"l":[55,-2,-3596]},{"s":3,"t":22.56,"p":[55.4,2.4,-3538.8],"l":[57.2,-1,-3596]},{"s":3.8,"t":28.61,"p":[56.4,3.2,-3539.8],"l":[57.6,-1,-3596]},{"s":4.4,"t":32.91277777777778,"p":[57.4,4,-3540.8],"l":[58,-0.5,-3596]},{"s":5,"t":37,"p":[58.4,4.8,-3541.8],"l":[58.5,0,-3596]}]},{"key":"5:0","i0":35,"stage":5,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[3,0],[5.57,0.3],[9.86,1],[11.09,1.2],[14.46,1.75],[16.51,2],[19.8,2.4],[21.09,2.55],[24.52,3],[26.43,3.25],[29.8,3.8],[31.49,4],[34.87,4.4],[35.13,4.43],[39.91,4.99],[40,5]],"total":40,"keys":[{"s":-1,"t":0,"p":[0,12,-4160],"l":[0,0,-4500]},{"s":-0.5,"t":1.5,"p":[38,12,-4330],"l":[40,4,-4500]},{"s":0,"t":3,"p":[44,10,-4404],"l":[46,8,-4498]},{"s":0.3,"t":5.57,"p":[51,11,-4426],"l":[52,10.5,-4497]},{"s":1.2,"t":11.09,"p":[57,11,-4430],"l":[59,10.5,-4497]},{"s":1.6,"t":13.540909090909093,"p":[108,12,-4428],"l":[116,12,-4497]},{"s":2.3,"t":18.9775,"p":[120,12,-4430],"l":[126,12,-4497]},{"s":2.5,"t":20.66,"p":[124,10,-4432],"l":[127,9,-4497]},{"s":3.2,"t":26.048000000000002,"p":[128,10,-4432],"l":[130,9,-4497]},{"s":3.8,"t":29.8,"p":[178,5,-4428],"l":[186,3,-4497]},{"s":4.4,"t":34.87,"p":[186,5,-4430],"l":[192,2.5,-4497]},{"s":5,"t":40,"p":[194,4,-4434],"l":[196,2,-4497]}]},{"key":"6:0","i0":42,"stage":6,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[2.5,0],[5.6,1],[8.7,2],[11.8,3],[14.9,4],[18,5]],"total":18,"keys":[{"s":-1,"t":0,"p":[0,12,-5060],"l":[0,0,-5400]},{"s":-0.5,"t":1.25,"p":[24,9,-5230],"l":[26,4,-5400]},{"s":0,"t":2.5,"p":[30,9,-5304],"l":[32,7.5,-5398]},{"s":0.4,"t":3.74,"p":[34,8.5,-5314],"l":[35,7.5,-5397.5]},{"s":1,"t":5.6,"p":[37,8,-5322],"l":[38,7.5,-5397]},{"s":1.9,"t":8.389999999999999,"p":[44,6.5,-5324],"l":[48,5,-5397]},{"s":3,"t":11.8,"p":[64,5,-5326],"l":[68,3,-5397]},{"s":4,"t":14.9,"p":[76,4,-5338],"l":[78,2,-5397]},{"s":5,"t":18,"p":[82,3,-5346],"l":[82,1,-5397]}]},{"key":"7:0","i0":49,"stage":7,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[3,0],[4.18,0.1],[9.24,0.7],[10.42,0.8],[12.37,1],[16.29,1.4],[18.06,1.55],[21.85,2],[23.53,2.2],[25.39,2.42],[29.95,2.95],[30.54,3],[36.41,3.6],[37.59,3.7],[40.92,4],[43.14,4.2],[44.99,4.42],[49.88,4.99],[50,5]],"total":50,"keys":[{"s":-1,"t":0,"p":[0,12,-5960],"l":[0,0,-6300]},{"s":-0.5,"t":1.5,"p":[12,9,-6130],"l":[14,2,-6300]},{"s":0,"t":3,"p":[17,4,-6220],"l":[18,-2,-6296]},{"s":0.35,"t":6.288333333333333,"p":[20,4,-6234],"l":[21,-2,-6296]},{"s":0.7,"t":9.24,"p":[24,4,-6238],"l":[26,-2,-6296]},{"s":0.8,"t":10.42,"p":[30,6,-6240],"l":[34,2,-6296]},{"s":1.4,"t":16.29,"p":[40,6,-6240],"l":[42,3,-6296]},{"s":1.6,"t":18.48111111111111,"p":[60,10,-6234],"l":[66,9,-6296]},{"s":2.2,"t":23.53,"p":[74,10,-6236],"l":[80,9,-6296]},{"s":2.4,"t":25.220909090909092,"p":[92,7,-6230],"l":[98,5,-6296]},{"s":2.9,"t":29.519811320754712,"p":[101,6,-6232],"l":[104,4,-6296]},{"s":3.1,"t":31.518333333333334,"p":[106,5,-6238],"l":[109,2,-6296]},{"s":3.6,"t":36.41,"p":[112,5,-6238],"l":[114,2,-6296]},{"s":3.8,"t":38.7,"p":[126,5,-6242],"l":[132,3,-6296]},{"s":4.2,"t":43.14,"p":[134,5,-6244],"l":[138,3,-6296]},{"s":4.4,"t":44.82181818181819,"p":[150,5,-6240],"l":[158,3,-6296]},{"s":5,"t":50,"p":[164,4,-6248],"l":[166,3,-6296]}]},{"key":"8:0","i0":56,"stage":8,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[2.5,0],[3.6,1],[4.7,2],[5.8,3],[6.9,4],[8,5]],"total":8,"keys":[{"s":-1,"t":0,"p":[0,12,-6860],"l":[0,0,-7200]},{"s":-0.5,"t":1.25,"p":[20,8,-7030],"l":[22,3,-7200]},{"s":0,"t":2.5,"p":[26,6,-7104],"l":[28,3,-7198]},{"s":2.5,"t":5.25,"p":[31,5,-7120],"l":[33,3,-7197]},{"s":5,"t":8,"p":[34,4,-7130],"l":[36,3,-7197]}]}],"labels":[]};
+var ROUTE = {"segs":[{"stage":0,"part":0,"step":-1,"len":1.2,"start":0},{"stage":0,"part":0,"step":0,"len":1,"start":1.2},{"stage":0,"part":0,"step":1,"len":1,"start":2.2},{"stage":0,"part":0,"step":2,"len":1,"start":3.2},{"stage":0,"part":0,"step":3,"len":1,"start":4.2},{"stage":0,"part":0,"step":4,"len":1,"start":5.2},{"flight":true,"from":0,"stage":-1,"part":0,"step":-1,"len":1.9,"start":6.2,"dur":3,"to":[[0,12,-560],[0,0,-900]]},{"stage":1,"part":0,"step":-1,"len":1,"start":8.1},{"stage":1,"part":0,"step":0,"len":1,"start":9.1},{"stage":1,"part":0,"step":1,"len":1,"start":10.1},{"stage":1,"part":0,"step":2,"len":1,"start":11.1},{"stage":1,"part":0,"step":3,"len":1,"start":12.1},{"stage":1,"part":0,"step":4,"len":1,"start":13.1},{"flight":true,"from":1,"stage":-1,"part":0,"step":-1,"len":1.9,"start":14.1,"dur":3,"to":[[0,12,-1460],[0,0,-1800]]},{"stage":2,"part":0,"step":-1,"len":1,"start":16},{"stage":2,"part":0,"step":0,"len":1,"start":17},{"stage":2,"part":0,"step":1,"len":1,"start":18},{"stage":2,"part":0,"step":2,"len":1,"start":19},{"stage":2,"part":0,"step":3,"len":1,"start":20},{"stage":2,"part":0,"step":4,"len":1,"start":21},{"flight":true,"from":2,"stage":-1,"part":0,"step":-1,"len":1.9,"start":22,"dur":3,"to":[[0,12,-2360],[0,0,-2700]]},{"stage":3,"part":0,"step":-1,"len":1,"start":23.9},{"stage":3,"part":0,"step":0,"len":1,"start":24.9},{"stage":3,"part":0,"step":1,"len":1,"start":25.9},{"stage":3,"part":0,"step":2,"len":1,"start":26.9},{"stage":3,"part":0,"step":3,"len":1,"start":27.9},{"stage":3,"part":0,"step":4,"len":1,"start":28.9},{"flight":true,"from":3,"stage":-1,"part":0,"step":-1,"len":1.9,"start":29.9,"dur":3,"to":[[0,12,-3260],[0,0,-3600]]},{"stage":4,"part":0,"step":-1,"len":1,"start":31.799999999999997},{"stage":4,"part":0,"step":0,"len":1,"start":32.8},{"stage":4,"part":0,"step":1,"len":1,"start":33.8},{"stage":4,"part":0,"step":2,"len":1,"start":34.8},{"stage":4,"part":0,"step":3,"len":1,"start":35.8},{"stage":4,"part":0,"step":4,"len":1,"start":36.8},{"flight":true,"from":4,"stage":-1,"part":0,"step":-1,"len":1.9,"start":37.8,"dur":3,"to":[[0,12,-4160],[0,0,-4500]]},{"stage":5,"part":0,"step":-1,"len":1,"start":39.699999999999996},{"stage":5,"part":0,"step":0,"len":1,"start":40.699999999999996},{"stage":5,"part":0,"step":1,"len":1,"start":41.699999999999996},{"stage":5,"part":0,"step":2,"len":1,"start":42.699999999999996},{"stage":5,"part":0,"step":3,"len":1,"start":43.699999999999996},{"stage":5,"part":0,"step":4,"len":1,"start":44.699999999999996},{"flight":true,"from":5,"stage":-1,"part":0,"step":-1,"len":1.9,"start":45.699999999999996,"dur":3,"to":[[0,12,-5060],[0,0,-5400]]},{"stage":6,"part":0,"step":-1,"len":1,"start":47.599999999999994},{"stage":6,"part":0,"step":0,"len":1,"start":48.599999999999994},{"stage":6,"part":0,"step":1,"len":1,"start":49.599999999999994},{"stage":6,"part":0,"step":2,"len":1,"start":50.599999999999994},{"stage":6,"part":0,"step":3,"len":1,"start":51.599999999999994},{"stage":6,"part":0,"step":4,"len":1,"start":52.599999999999994},{"flight":true,"from":6,"stage":-1,"part":0,"step":-1,"len":1.9,"start":53.599999999999994,"dur":3,"to":[[0,12,-5960],[0,0,-6300]]},{"stage":7,"part":0,"step":-1,"len":1,"start":55.49999999999999},{"stage":7,"part":0,"step":0,"len":1,"start":56.49999999999999},{"stage":7,"part":0,"step":1,"len":1,"start":57.49999999999999},{"stage":7,"part":0,"step":2,"len":1,"start":58.49999999999999},{"stage":7,"part":0,"step":3,"len":1,"start":59.49999999999999},{"stage":7,"part":0,"step":4,"len":1,"start":60.49999999999999},{"flight":true,"from":7,"stage":-1,"part":0,"step":-1,"len":1.9,"start":61.49999999999999,"dur":3,"to":[[0,12,-6860],[0,0,-7200]]},{"stage":8,"part":0,"step":-1,"len":1,"start":63.39999999999999},{"stage":8,"part":0,"step":0,"len":1,"start":64.39999999999999},{"stage":8,"part":0,"step":1,"len":1,"start":65.39999999999999},{"stage":8,"part":0,"step":2,"len":1,"start":66.39999999999999},{"stage":8,"part":0,"step":3,"len":1,"start":67.39999999999999},{"stage":8,"part":0,"step":4,"len":1,"start":68.39999999999999}],"total":69.39999999999999,"parts":[{"key":"0:0","i0":0,"stage":0,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[2.5,0],[5.2,1],[7.9,2],[10.6,3],[13.3,4],[16,5]],"total":16,"keys":[{"s":-1,"t":0,"p":[0,14,430],"l":[0,0,0]},{"s":-0.5,"t":1.25,"p":[18,8,150],"l":[18,1.5,0]},{"s":0,"t":2.5,"p":[24,4,102],"l":[23,1.2,0]},{"s":0.6,"t":4.12,"p":[28,4,90],"l":[27,1.6,0]},{"s":1.3,"t":6.010000000000001,"p":[40,5,84],"l":[37,3.5,1]},{"s":2,"t":7.9,"p":[58,5.5,74],"l":[68,5,4]},{"s":2.8,"t":10.059999999999999,"p":[72,5,64],"l":[76,4.5,6]},{"s":4,"t":13.3,"p":[80,4.5,56],"l":[80,3,6]},{"s":5,"t":16,"p":[86,4,44],"l":[82,3,6]}]},{"key":"1:0","i0":7,"stage":1,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[2.5,0],[21,5]],"total":21,"keys":[{"s":-1,"t":0,"p":[0,12,-560],"l":[0,0,-900]},{"s":-0.5,"t":1.25,"p":[18,8,-730],"l":[22,-3,-900]},{"s":0,"t":2.5,"p":[22,5,-800],"l":[26,-4,-900]},{"s":0.6567567567567567,"t":4.93,"p":[32,4,-826],"l":[34,-4,-900]},{"s":1.3135135135135136,"t":7.36,"p":[50,4,-828],"l":[56,-4,-900]},{"s":1.9189189189189189,"t":9.6,"p":[74,6,-814],"l":[80,2,-910]},{"s":3,"t":13.6,"p":[79,8,-816],"l":[82,3,-912]},{"s":4.378378378378378,"t":18.7,"p":[82,8,-820],"l":[84,3.5,-912]},{"s":5,"t":21,"p":[92,7.5,-842],"l":[88,2,-904]}]},{"key":"2:0","i0":14,"stage":2,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[3.5,0],[62,5]],"total":62,"keys":[{"s":-1,"t":0,"p":[0,12,-1460],"l":[0,0,-1800]},{"s":-0.5,"t":1.75,"p":[18,9,-1630],"l":[18,0,-1808]},{"s":0,"t":3.5,"p":[24,5,-1708],"l":[26,0,-1804]},{"s":0.5854700854700855,"t":10.35,"p":[30,4.5,-1748],"l":[36,0,-1798]},{"s":0.8803418803418803,"t":13.799999999999999,"p":[52,4,-1754],"l":[58,-1,-1797]},{"s":1.1452991452991452,"t":16.9,"p":[82,2,-1754],"l":[87,-2,-1796]},{"s":1.2478632478632479,"t":18.1,"p":[88,2,-1756],"l":[91,-2,-1796]},{"s":1.4957264957264957,"t":21,"p":[92,2,-1756],"l":[94,-1,-1796]},{"s":1.6153846153846154,"t":22.400000000000002,"p":[104.5,1.5,-1751],"l":[106,-1.8,-1796]},{"s":1.7863247863247864,"t":24.400000000000002,"p":[114,1.5,-1751],"l":[116,-2.3,-1796]},{"s":2.034188034188034,"t":27.3,"p":[118.5,2,-1751.5],"l":[119.5,-2.2,-1796]},{"s":2.1880341880341883,"t":29.100000000000005,"p":[122.3,8,-1738],"l":[123,3,-1796]},{"s":2.6153846153846154,"t":34.1,"p":[126,9.5,-1741],"l":[127,3,-1796]},{"s":2.965811965811966,"t":38.2,"p":[194,5,-1739],"l":[196,0.5,-1796]},{"s":3.324786324786325,"t":42.400000000000006,"p":[201,7,-1740],"l":[202,1.5,-1796]},{"s":3.5128205128205128,"t":44.599999999999994,"p":[207,9.5,-1741],"l":[207.5,3,-1796]},{"s":3.717948717948718,"t":47,"p":[212,10.5,-1742],"l":[212,4,-1796]},{"s":3.982905982905983,"t":50.1,"p":[236,17,-1743],"l":[238,10,-1796]},{"s":4.316239316239316,"t":53.99999999999999,"p":[256,17.5,-1743],"l":[258,10,-1796]},{"s":4.615384615384615,"t":57.5,"p":[272,18.5,-1743],"l":[273,10,-1796]},{"s":5,"t":62,"p":[276,19,-1744],"l":[276,10,-1796]}]},{"key":"3:0","i0":21,"stage":3,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[2.5,0],[20,5]],"total":20,"keys":[{"s":-1,"t":0,"p":[0,12,-2360],"l":[0,0,-2700]},{"s":-0.5,"t":1.25,"p":[30,10,-2530],"l":[32,3,-2704]},{"s":0,"t":2.5,"p":[40,9,-2588],"l":[44,3,-2704]},{"s":1.2,"t":6.7,"p":[56,8,-2618],"l":[57,2,-2702]},{"s":2.7142857142857144,"t":12.000000000000002,"p":[59.5,7.5,-2625],"l":[60,2,-2702]},{"s":3.4571428571428573,"t":14.600000000000001,"p":[61.5,11,-2606],"l":[62,3,-2712]},{"s":5,"t":20,"p":[63,11,-2610],"l":[63,2.6,-2712]}]},{"key":"4:0","i0":28,"stage":4,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[3,0],[5.34,0.3],[9.57,1],[11.39,1.3],[12.95,1.5],[15.81,2],[18.66,2.5],[22.56,3],[28.61,3.8],[30.17,4],[30.56,4.05],[36.61,4.95],[37,5]],"total":37,"keys":[{"s":-1,"t":0,"p":[0,12,-3260],"l":[0,0,-3600]},{"s":-0.5,"t":1.5,"p":[28,10,-3430],"l":[30,2,-3600]},{"s":0,"t":3,"p":[33,6,-3508],"l":[34,3,-3598]},{"s":0.3,"t":5.34,"p":[37,5,-3526],"l":[37,3,-3597]},{"s":1.3,"t":11.39,"p":[42,3,-3538],"l":[44,-1,-3596]},{"s":1.6,"t":13.522,"p":[50,2,-3550],"l":[51,-2,-3596]},{"s":2.5,"t":18.66,"p":[54.4,2,-3550],"l":[55,-2,-3596]},{"s":3,"t":22.56,"p":[55.4,2.4,-3538.8],"l":[57.2,-1,-3596]},{"s":3.8,"t":28.61,"p":[56.4,3.2,-3539.8],"l":[57.6,-1,-3596]},{"s":4.4,"t":32.91277777777778,"p":[57.4,4,-3540.8],"l":[58,-0.5,-3596]},{"s":5,"t":37,"p":[58.4,4.8,-3541.8],"l":[58.5,0,-3596]}]},{"key":"5:0","i0":35,"stage":5,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[3,0],[56,5]],"total":56,"keys":[{"s":-1,"t":0,"p":[0,12,-4160],"l":[0,0,-4500]},{"s":-0.5,"t":1.5,"p":[38,12,-4330],"l":[40,4,-4500]},{"s":0,"t":3,"p":[44,10,-4404],"l":[46,8,-4498]},{"s":0.24245283018867927,"t":5.57,"p":[51,11,-4426],"l":[52,10.5,-4497]},{"s":0.7632075471698114,"t":11.090000000000002,"p":[57,11,-4430],"l":[59,10.5,-4497]},{"s":0.9943396226415093,"t":13.54,"p":[108,12,-4428],"l":[116,12,-4497]},{"s":1.5075471698113208,"t":18.98,"p":[120,12,-4430],"l":[126,12,-4497]},{"s":1.6660377358490566,"t":20.66,"p":[124,10,-4432],"l":[127,9,-4497]},{"s":2.1745283018867925,"t":26.05,"p":[128,10,-4432],"l":[130,9,-4497]},{"s":2.5283018867924527,"t":29.8,"p":[178,5,-4428],"l":[186,3,-4497]},{"s":3.0066037735849056,"t":34.87,"p":[186,5,-4430],"l":[192,2.5,-4497]},{"s":3.2641509433962264,"t":37.6,"p":[205,5,-4433],"l":[209,1.5,-4497]},{"s":3.7169811320754715,"t":42.4,"p":[208,5,-4434],"l":[211,1.5,-4497]},{"s":3.8867924528301887,"t":44.2,"p":[217,5,-4435],"l":[221,1.2,-4497]},{"s":4.283018867924528,"t":48.4,"p":[219,4.5,-4436],"l":[222.5,1.2,-4497]},{"s":5,"t":56,"p":[221,4,-4438],"l":[224,1,-4497]}]},{"key":"6:0","i0":42,"stage":6,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[2.5,0],[5.6,1],[8.7,2],[11.8,3],[14.9,4],[18,5]],"total":18,"keys":[{"s":-1,"t":0,"p":[0,12,-5060],"l":[0,0,-5400]},{"s":-0.5,"t":1.25,"p":[24,9,-5230],"l":[26,4,-5400]},{"s":0,"t":2.5,"p":[30,9,-5304],"l":[32,7.5,-5398]},{"s":0.4,"t":3.74,"p":[34,8.5,-5314],"l":[35,7.5,-5397.5]},{"s":1,"t":5.6,"p":[37,8,-5322],"l":[38,7.5,-5397]},{"s":1.9,"t":8.389999999999999,"p":[44,6.5,-5324],"l":[48,5,-5397]},{"s":3,"t":11.8,"p":[64,5,-5326],"l":[68,3,-5397]},{"s":4,"t":14.9,"p":[76,4,-5338],"l":[78,2,-5397]},{"s":5,"t":18,"p":[82,3,-5346],"l":[82,1,-5397]}]},{"key":"7:0","i0":49,"stage":7,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[3,0],[4.18,0.1],[9.24,0.7],[10.42,0.8],[12.37,1],[16.29,1.4],[18.06,1.55],[21.85,2],[23.53,2.2],[25.39,2.42],[29.95,2.95],[30.54,3],[36.41,3.6],[37.59,3.7],[40.92,4],[43.14,4.2],[44.99,4.42],[49.88,4.99],[50,5]],"total":50,"keys":[{"s":-1,"t":0,"p":[0,12,-5960],"l":[0,0,-6300]},{"s":-0.5,"t":1.5,"p":[12,9,-6130],"l":[14,2,-6300]},{"s":0,"t":3,"p":[17,4,-6220],"l":[18,-2,-6296]},{"s":0.35,"t":6.288333333333333,"p":[20,4,-6234],"l":[21,-2,-6296]},{"s":0.7,"t":9.24,"p":[24,4,-6238],"l":[26,-2,-6296]},{"s":0.8,"t":10.42,"p":[30,6,-6240],"l":[34,2,-6296]},{"s":1.4,"t":16.29,"p":[40,6,-6240],"l":[42,3,-6296]},{"s":1.6,"t":18.48111111111111,"p":[60,10,-6234],"l":[66,9,-6296]},{"s":2.2,"t":23.53,"p":[74,10,-6236],"l":[80,9,-6296]},{"s":2.4,"t":25.220909090909092,"p":[92,7,-6230],"l":[98,5,-6296]},{"s":2.9,"t":29.519811320754712,"p":[101,6,-6232],"l":[104,4,-6296]},{"s":3.1,"t":31.518333333333334,"p":[106,5,-6238],"l":[109,2,-6296]},{"s":3.6,"t":36.41,"p":[112,5,-6238],"l":[114,2,-6296]},{"s":3.8,"t":38.7,"p":[126,5,-6242],"l":[132,3,-6296]},{"s":4.2,"t":43.14,"p":[134,5,-6244],"l":[138,3,-6296]},{"s":4.4,"t":44.82181818181819,"p":[150,5,-6240],"l":[158,3,-6296]},{"s":5,"t":50,"p":[164,4,-6248],"l":[166,3,-6296]}]},{"key":"8:0","i0":56,"stage":8,"part":0,"auto":false,"prev":null,"next":null,"tl":[[0,-1],[2.5,0],[20,5]],"total":20,"keys":[{"s":-1,"t":0,"p":[0,12,-6860],"l":[0,0,-7200]},{"s":-0.5,"t":1.25,"p":[28,8,-7030],"l":[30,4,-7200]},{"s":0,"t":2.5,"p":[38,7,-7102],"l":[40,5,-7198]},{"s":0.7142857142857143,"t":5,"p":[40,6.6,-7110],"l":[41.5,5,-7197]},{"s":2.142857142857143,"t":10,"p":[43,6.2,-7119],"l":[44,5,-7197]},{"s":3.6857142857142855,"t":15.399999999999999,"p":[46,6,-7123.5],"l":[46.5,5,-7197]},{"s":5,"t":20,"p":[46.6,6,-7125],"l":[47,5,-7197]}]}],"labels":[]};
 
 // What each point evaluates to this frame (in its own stage's space). An evaluator writes its answer into the point it is handed.
 // Two points are made, once, and used for every point of every frame: nothing is made while the journey runs.
@@ -2911,7 +3094,7 @@ startJourney(STAGE_LIST, ROUTE);
 
 })();
 </script>
-<script>(function(){var W={"1": "Every thing an ontology holds later rests on rows like this one. A bad reading here stays bad there.", "2": "An ontology sits on top of the lifecycle. Collecting the data and keeping the raw copy are the same work as before, and the ontology depends on both.", "3": "An ontology needs to know which records are the same patient, but it does not work that out itself. Get the match wrong here and the thing it builds stands for the wrong person.", "4": "Because each thing points to a stored row, the ontology is only as current and correct as the data underneath it. Keeping that data right is still the job of the stages before.", "5": "One rule on the visit covers every person and every AI tool that asks about it. Without a named owner, nobody answers when that rule is wrong or out of date.", "6": "Writing a definition down once, on the thing itself, turns a guess about a column into an agreement people made. When the definition is wrong, they fix it in one place.", "7": "When a dashboard and an analysis read different tables, the same question can get two answers, and people stop trusting both.", "8": "Here the ontology sends a change back into the systems where care happens. A change like that is only safe when it is defined in advance."};var box=document.getElementById('why'),p=document.getElementById('why-p'),eb=document.getElementById('c-eyebrow'),cur=null;function key(t){var m=/^\s*stage\s+(\d+)\s+of/i.exec(t);if(m)return m[1];if(/^\s*years later/i.test(t))return 'end';if(/^\s*act 3\s*$/i.test(t))return 'close';return null}function set(){var n=key(eb.textContent||'');if(!n||n===cur)return;if(n==='close'){cur=n;box.classList.add('out');return}if(!W[n])return;cur=n;box.classList.add('out');setTimeout(function(){p.textContent=W[n];box.classList.remove('out');},300)}var cp=document.getElementById('copy');function place(){var d=document.querySelector('.dock').getBoundingClientRect(),bc=document.body.classList;if(bc.contains('text')){box.style.bottom=Math.round(innerHeight-d.top+12)+'px'}else{box.style.bottom=''}cp.style.top=bc.contains('m3d')?Math.round(d.top-12)+'px':''}window.addEventListener('resize',place);place();setTimeout(place,500);new MutationObserver(set).observe(eb,{childList:true,characterData:true,subtree:true});set();})();</script>
+<script>(function(){var W={"1": "Every thing an ontology holds later rests on rows like this one. A bad reading here stays bad there.", "2": "A patient who arrives as two records stays two until someone joins them. A split that starts here can travel all the way to an answer.", "3": "An ontology starts from choices people make here: what counts as a visit, and which records are the same patient. Miss a match, and one patient becomes two in everything built on it.", "4": "One description serves thousands of visits, so a mistake in it reaches all of them. Each visit is also only as current and correct as the stored row it points to.", "5": "One rule on the visit covers every person and every AI tool that asks about it. Without a named owner, nobody answers when that rule is wrong or out of date.", "6": "Writing a definition down once turns a guess about a column into an agreement people made. It does not fix the data underneath, so a wrong count still needs someone to notice it.", "7": "When a dashboard and an analysis read different tables, the same question can get two answers, and people stop trusting both.", "8": "Here the ontology sends a change back into the systems where care happens. A change like that is only safe when it is defined in advance."};var box=document.getElementById('why'),p=document.getElementById('why-p'),eb=document.getElementById('c-eyebrow'),cur=null;function key(t){var m=/^\s*stage\s+(\d+)\s+of/i.exec(t);if(m)return m[1];if(/^\s*years later/i.test(t))return 'end';if(/^\s*act 3\s*$/i.test(t))return 'close';return null}function set(){var n=key(eb.textContent||'');if(!n||n===cur)return;if(n==='close'){cur=n;box.classList.add('out');return}if(!W[n])return;cur=n;box.classList.add('out');setTimeout(function(){p.textContent=W[n];box.classList.remove('out');},300)}var cp=document.getElementById('copy');function place(){var d=document.querySelector('.dock').getBoundingClientRect(),bc=document.body.classList;if(bc.contains('text')){box.style.bottom=Math.round(innerHeight-d.top+12)+'px'}else{box.style.bottom=''}cp.style.top=bc.contains('m3d')?Math.round(d.top-12)+'px':''}window.addEventListener('resize',place);place();setTimeout(place,500);new MutationObserver(set).observe(eb,{childList:true,characterData:true,subtree:true});set();})();</script>
 <script>(function(){var t=document.getElementById('turn');if(!t)return;function go(){t.classList.add('gone')}setTimeout(go,4000);['pointerdown','touchstart','wheel','keydown'].forEach(function(e){addEventListener(e,go,{once:true,passive:true})});})();</script>
 </body>
 </html>
