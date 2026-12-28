@@ -39,7 +39,7 @@ html,body{height:100%;margin:0;overflow:hidden;background:var(--ground);color:va
 body{background:radial-gradient(110% 85% at 50% 38%,#131a25 0%,#0d1117 55%,#080b10 100%)}
 #gl{position:fixed;inset:0;width:100%;height:100%;display:block}
 .scrim{position:fixed;left:0;right:0;bottom:0;height:46vh;pointer-events:none;background:linear-gradient(to bottom,rgba(13,17,23,0) 0%,rgba(13,17,23,.9) 34%,rgba(13,17,23,.97) 100%)}
-#flash{position:fixed;inset:0;pointer-events:none;opacity:0;background:radial-gradient(60% 60% at 50% 42%,rgba(232,238,246,.92),rgba(154,167,187,.3) 45%,rgba(0,0,0,0) 75%)}
+#flash{position:fixed;inset:0;pointer-events:none;opacity:0;will-change:opacity;background:radial-gradient(60% 60% at 50% 42%,rgba(232,238,246,.92),rgba(154,167,187,.3) 45%,rgba(0,0,0,0) 75%)}
 #leaders{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
 #leaders line{stroke:var(--muted);stroke-width:1}
 #leaders circle{fill:var(--accent)}
@@ -1128,8 +1128,9 @@ function update$6(s, time, dt, frame) {
   // dark until it starts to draw (a drawn-on line's first point has ph 0, so rev 0 alone would leave one point lit)
   P$6.lit[TICKP$2] = rs$3(s, T_TICK$2 - 0.16, T_TICK$2) * (1 - rs$3(s, 20.9, 22)) * (1.15 + 2.2 * bump(s, T_TICK$2 + 0.5, 0.5));
 
-  // the pair nobody joins: they come up below our row and pass it, their score stops well short of its mark, and they go on as they were
-  on = rs$3(s, T_PAIR, T_PAIR + 0.9) * (1 - 0.45 * rs$3(s, 27.4, 28.6)) * (1 - rs$3(s, 32.6, 34.2)); t = pairX(s);
+  // the pair nobody joins: they come up below our row and pass it, their score stops well short of its mark, and they go on as they were; they are gone
+  // before the camera has risen, which would otherwise carry the lower one down onto the stage line at the foot of a small window
+  on = rs$3(s, T_PAIR, T_PAIR + 0.9) * (1 - rs$3(s, 27.2, 28.5)); t = pairX(s);
   for (k = 0; k < 2; k++) { A$5.at(PAIR[k], t, PAIR_Y[k], LINE_Z); A$5.lit[PAIR[k]] = 1.1 * on; A$5.edge(PAIR[k], INK); }
   P$6.lit[METER_P] = P$6.lit[FILL_P] = on * rs$3(s, T_PSCORE - 0.4, T_PSCORE) * (1 - rs$3(s, 27, 28)); P$6.rev[FILL_P] = 0.3 * rs$3(s, T_PSCORE, T_PSCORE + 1.3);
   P$6.dx[METER_P] = P$6.dx[FILL_P] = t; P$6.dy[METER_P] = P$6.dy[FILL_P] = (PAIR_Y[0] + PAIR_Y[1]) / 2; P$6.dz[METER_P] = P$6.dz[FILL_P] = LINE_Z;
@@ -1597,7 +1598,7 @@ var WHO_EXT = [WHO[0] - WHO_H * 0.36, WHO[1], Z$3 - 0.3, WHO[0] + WHO_H * 0.36, 
 
 // ---- when things happen (the stage's seconds; clock.js)
 var T_GUESS = 5.14, T_WRONG = 8.64, T_MOVE = 11.7, T_ASK = 14.46, T_DEF$1 = 20.2, T_DTICK$1 = 22.6, T_STACK = 26.7;
-var T_LINK$1 = [35.6, 36.3], T_WHO = 42.7, T_RING$1 = 43.7, T_DOUBT = 44.7, T_STEW = 48.3, T_STICK = 49.4, T_ONE = 50.1;
+var T_LINK$1 = [35.6, 36.3], T_WHO = 42.7, T_RING$1 = 43.7, T_DOUBT = 44.7, T_STEW = 48.4, T_STICK = 49.4, T_ONE = 50.1;
 function rs$1(s, a, b) { return ramp(s, at$1(a), at$1(b)); }
 function ringAt(s) { var t = rs$1(s, T_MOVE, T_MOVE + 2.45); return [lerp(RING0[0], RING1[0], t), lerp(RING0[1], RING1[1], t)]; }
 
@@ -1631,11 +1632,11 @@ function lines$3() {}
 function mixc(a, b, t) { return [lerp(a[0], b[0], t), lerp(a[1], b[1], t), lerp(a[2], b[2], t)]; }
 function update$3(s, time, dt, frame) {
   var k, t, on, r = ringAt(s), st = rs$1(s, T_STACK, T_STACK + 2.8), top = TOP6, x, y, one, doubt;
-  // the tables: plain, quiet; dimmer once the ring has left them
-  on = ramp(s, -0.6, 0) * (1 - 0.55 * rs$1(s, T_MOVE + 1.2, T_MOVE + 3.7));
+  // the tables: plain, quiet, lit from the flight on, so there is a picture under the opening words; dimmer once the ring has left them
+  on = (1 - 0.55 * rs$1(s, T_MOVE + 1.2, T_MOVE + 3.7));
   for (k = 0; k < 3; k++) { A$2.at(TABLES[k], TAB_X, TAB_Y[k], Z$3 - 2 * k); A$2.lit[TABLES[k]] = on * (0.85 - 0.12 * k); A$2.edge(TABLES[k], SLATE); }
   // the ring: once it has asked, its work in this stage is done and it fades (it is named in label 2)
-  D$1.lit[RINGD$1] = ramp(s, -0.4, 0) * (1 - rs$1(s, T_DEF$1 - 0.8, T_DEF$1 + 0.4)); D$1.rev[RINGD$1] = 1; D$1.dx[RINGD$1] = r[0]; D$1.dy[RINGD$1] = r[1]; D$1.dz[RINGD$1] = Z$3;
+  D$1.lit[RINGD$1] = (1 - rs$1(s, T_DEF$1 - 0.8, T_DEF$1 + 0.4)); D$1.rev[RINGD$1] = 1; D$1.dx[RINGD$1] = r[0]; D$1.dy[RINGD$1] = r[1]; D$1.dz[RINGD$1] = Z$3;
   // the guesses: drawn down to three columns; two turn orange and lift clear; all go as the ring moves on
   for (k = 0; k < 3; k++) {
     t = T_GUESS + 0.55 * k;
@@ -1670,9 +1671,9 @@ function update$3(s, time, dt, frame) {
     L$1.bx[k] = PX - PAD; L$1.by[k] = y + (k ? 0.5 : -0.5) * one; L$1.bz[k] = Z$3 + 0.3;   // the two ends stay a little apart, so both links can be counted
     L$1.rev[k] = rs$1(s, t, t + 0.9); L$1.lit[k] = rs$1(s, t - 0.08, t + 0.08);
   }
-  // the analyst, and the ring they put round the two; both go before the steward acts
-  P$3.lit[WHOP] = rs$1(s, T_WHO, T_WHO + 0.8) * (1 - rs$1(s, 47.8, 48.6)) * (0.9 + 0.35 * rs$1(s, T_RING$1, T_RING$1 + 0.5));
-  P$3.rev[RINGP] = rs$1(s, T_RING$1, T_RING$1 + 1.1); P$3.lit[RINGP] = rs$1(s, T_RING$1 - 0.16, T_RING$1) * (1 - rs$1(s, 47.4, 48.4));
+  // the analyst, and the ring they put round the two; both are gone before the steward lights, close beside them
+  P$3.lit[WHOP] = rs$1(s, T_WHO, T_WHO + 0.8) * (1 - rs$1(s, 47.7, 48.35)) * (0.9 + 0.35 * rs$1(s, T_RING$1, T_RING$1 + 0.5));
+  P$3.rev[RINGP] = rs$1(s, T_RING$1, T_RING$1 + 1.1); P$3.lit[RINGP] = rs$1(s, T_RING$1 - 0.16, T_RING$1) * (1 - rs$1(s, 47.7, 48.35));
   // the data steward, and their tick
   P$3.lit[STEWP] = rs$1(s, T_STEW, T_STEW + 0.8) * (0.9 + 0.35 * rs$1(s, T_STICK, T_STICK + 0.5));
   P$3.rev[STICKP] = rs$1(s, T_STICK, T_STICK + 0.5); P$3.lit[STICKP] = rs$1(s, T_STICK - 0.16, T_STICK) * (1.15 + 1.2 * Math.exp(-Math.pow((s - at$1(T_STICK + 0.5)) / (at$1(0.5) - at$1(0)), 2)));
@@ -2118,7 +2119,8 @@ var beat = 0;
 function update(s, time, dt, frame) {
   var k, t;
   beat = time * 0.36 - Math.floor(time * 0.36);
-  P.lit[MONP] = P.lit[MONP + 1] = ramp(s, -0.8, -0.3); P.rev[MONP] = P.rev[MONP + 1] = 1;
+  P.lit[MONP] = P.lit[MONP + 1] = 1;   // lit from the flight on, so there is a picture under the opening words
+  P.rev[MONP] = P.rev[MONP + 1] = 1;
   // new rows leave the monitor's right edge one after another, for as long as the part lasts, each fading out as it goes
   var sec = 2.5 + s * 3.5, age;                                 // the stage's seconds, from the arrival on
   for (k = 0; k < 4; k++) {
