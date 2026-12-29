@@ -919,7 +919,7 @@ var words$6 = {
   name: 'Processing',
   parts: [
     { tag: 'Stage 3 of 8', title: 'Processing',
-      lede: 'Software and a data steward settle which records are one patient. People decide what the things are and how each is known. Then the clean row becomes a visit, linked to what it touches.',
+      lede: 'Software and a data steward settle which records are one patient. People name the things the business keeps track of, such as patients, visits and clinics. The clean row becomes one of them: a visit.',
       cards: [
         { h: 'Software scores each pair', p: 'sure ones join · close calls wait.' },
         { h: 'The data steward decides', p: 'it is the same patient.' },
@@ -933,8 +933,8 @@ var words$6 = {
     'the-data-steward-decides': { t: 'The data steward decides', s: 'it is the same patient' },
     'one-pair-slips-through': { t: 'One pair slips through', s: 'same patient, two records, never joined' },
     'silver-clean-and-matched': { t: 'Silver · clean and matched', s: 'our row is matched; not every row is' },
-    'people-choose-the-things': { t: 'People choose the things', s: 'a visit, a patient, a clinic, a lab order' },
-    'the-row-becomes-a-thing': { t: 'The row becomes a thing', s: 'one patient visit, known by one key' },
+    'people-choose-the-things': { t: 'People choose the things', s: 'what to track: patients, visits, clinics' },
+    'the-row-becomes-a-thing': { t: 'The row becomes a visit', s: 'a real event, not just a table row' },
     'linked-to-what-it-touches': { t: 'Linked to what it touches', s: 'its patient · its clinic · its lab order' },
     'this-map-is-the-ontology': { t: 'This map is the ontology', s: 'the kinds of things, and how they link' }
   }
@@ -1245,7 +1245,7 @@ var words$5 = {
     { tag: 'Stage 4 of 8', title: 'Storage',
       lede: 'The visit is stored with its row. Every other visit takes the same shape, because the ontology describes each kind once, not row by row.',
       cards: [
-        { h: 'Bound to its stored row', p: 'every thing points back to stored data.' },
+        { h: 'Bound to its stored row', p: 'every visit points back to stored data.' },
         { h: 'Described once, used by all', p: 'thousands of visits, one shape.' },
         { h: 'Described once, used by all', p: 'thousands of visits, one shape.' },
         { h: 'Described once, used by all', p: 'thousands of visits, one shape.' },
@@ -1253,7 +1253,7 @@ var words$5 = {
       ] }
   ],
   labels: {
-    'bound-to-its-stored-row': { t: 'Bound to its stored row', s: 'every thing points back to stored data' },
+    'bound-to-its-stored-row': { t: 'Bound to its stored row', s: 'every visit points back to stored data' },
     'described-once-used-by-all': { t: 'Described once, used by all', s: 'thousands of visits, one shape' }
   }
 };
@@ -1357,7 +1357,7 @@ var words$4 = {
     { tag: 'Stage 5 of 8', title: 'Management',
       lede: 'Access rules now sit on the visit itself: who may see it, and which of its fields. The same rules bind AI, which sees only what the person asking may see. A named owner answers for it.',
       cards: [
-        { h: 'Rules sit on the thing', p: 'who may see a visit, and which fields.' },
+        { h: 'Rules sit on the visit', p: 'who may see a visit, and which fields.' },
         { h: 'Each kind has an owner', p: 'the data owner answers for the visit.' },
         { h: 'The same rules bind AI', p: 'it sees only what the analyst may see.' },
         { h: 'Rules stop at the reading', p: 'they do not follow what AI writes next.' },
@@ -1365,7 +1365,7 @@ var words$4 = {
       ] }
   ],
   labels: {
-    'rules-sit-on-the-thing': { t: 'Rules sit on the thing', s: 'who may see a visit, and which fields' },
+    'rules-sit-on-the-thing': { t: 'Rules sit on the visit', s: 'who may see a visit, and which fields' },
     'each-kind-has-an-owner': { t: 'Each kind has an owner', s: 'the data owner answers for the visit' },
     'the-same-rules-bind-ai': { t: 'The same rules bind AI', s: 'it sees only what the analyst may see' },
     'rules-stop-at-the-reading': { t: 'Rules stop at the reading', s: 'they do not follow what AI writes next' }
@@ -1535,7 +1535,7 @@ var words$3 = {
       lede: 'AI asks about visits and clinics by name, using definitions people wrote. It also repeats any mistake in the data: here, one patient is stored as two. An analyst has to catch it.',
       cards: [
         { h: 'On raw tables, AI guesses', p: 'which column is the wait? which clinic?.' },
-        { h: 'On things, AI asks by name', p: 'visits at Clinic B, in November.' },
+        { h: 'AI asks for visits by name', p: 'visits at Clinic B, in November.' },
         { h: 'People wrote the meaning', p: 'a wait runs from arrival to being seen.' },
         { h: 'Clinic B: 45 minutes', p: 'our visit is one of those counted.' },
         { h: 'Visualization', p: 'The answer goes on to be shown.' }
@@ -1543,7 +1543,7 @@ var words$3 = {
   ],
   labels: {
     'on-raw-tables-ai-guesses': { t: 'On raw tables, AI guesses', s: 'which column is the wait? which clinic?' },
-    'on-things-ai-asks-by-name': { t: 'On things, AI asks by name', s: 'visits at Clinic B, in November' },
+    'on-things-ai-asks-by-name': { t: 'AI asks for visits by name', s: 'visits at Clinic B, in November' },
     'people-wrote-the-meaning': { t: 'People wrote the meaning', s: 'a wait runs from arrival to being seen' },
     'clinic-b-45-minutes': { t: 'Clinic B: 45 minutes', s: 'our visit is one of those counted' },
     'the-patient-count-is-wrong': { t: 'The patient count is wrong', s: 'one patient, stored as two, counted twice' },
@@ -1732,9 +1732,9 @@ var words$2 = {
   name: 'Visualization',
   parts: [
     { tag: 'Stage 7 of 8', title: 'Visualization',
-      lede: 'The dashboard reads the same things, so its numbers match the analysis. A fixed rule, not AI, still sends the alert to the operations director.',
+      lede: 'The dashboard reads the same visits, so its numbers match the analysis. A fixed rule, not AI, still sends the alert to the operations director.',
       cards: [
-        { h: 'The dashboard reads things', p: 'the same visit, clinic and wait.' },
+        { h: 'The dashboard reads visits', p: 'the same visit, clinic and wait.' },
         { h: 'The alert is still a rule', p: 'it reaches the operations director.' },
         { h: 'The alert is still a rule', p: 'it reaches the operations director.' },
         { h: 'The alert is still a rule', p: 'it reaches the operations director.' },
@@ -1742,7 +1742,7 @@ var words$2 = {
       ] }
   ],
   labels: {
-    'the-dashboard-reads-things': { t: 'The dashboard reads things', s: 'the same visit, clinic and wait' },
+    'the-dashboard-reads-things': { t: 'The dashboard reads visits', s: 'the same visit, clinic and wait' },
     'the-alert-is-still-a-rule': { t: 'The alert is still a rule', s: 'it reaches the operations director' }
   }
 };
